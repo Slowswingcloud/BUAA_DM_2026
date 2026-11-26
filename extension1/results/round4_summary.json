@@ -1,0 +1,119 @@
+{
+  "primary": {
+    "macro_auroc": 0.9909233404293886,
+    "macro_average_precision": 0.9269185534994057,
+    "macro_f1": 0.8793265993265994,
+    "macro_balanced_accuracy": 0.9586575849694755
+  },
+  "ablations": {
+    "2": {
+      "shared": {
+        "macro_auroc": 0.9910968852560172,
+        "macro_average_precision": 0.9279236966374032,
+        "macro_f1": 0.8659408120615018,
+        "macro_balanced_accuracy": 0.9457734242129742
+      },
+      "gmm": {
+        "macro_auroc": 0.9915114645640747,
+        "macro_average_precision": 0.9381515968987574,
+        "macro_f1": 0.8695951218866976,
+        "macro_balanced_accuracy": 0.9557773193301942
+      },
+      "image_min_p": 0.023255813953488372
+    },
+    "3": {
+      "shared": {
+        "macro_auroc": 0.9909233404293886,
+        "macro_average_precision": 0.9269185534994057,
+        "macro_f1": 0.8793265993265994,
+        "macro_balanced_accuracy": 0.9586575849694755
+      },
+      "gmm": {
+        "macro_auroc": 0.9913591307718117,
+        "macro_average_precision": 0.9271318100800134,
+        "macro_f1": 0.8662486938349008,
+        "macro_balanced_accuracy": 0.9542958249935403
+      },
+      "image_min_p": 0.034684412179874974
+    },
+    "5": {
+      "shared": {
+        "macro_auroc": 0.9907073735340283,
+        "macro_average_precision": 0.9256873333884457,
+        "macro_f1": 0.24296296296296296,
+        "macro_balanced_accuracy": 0.640949251636142
+      },
+      "gmm": {
+        "macro_auroc": 0.9919029045619151,
+        "macro_average_precision": 0.9366555563760008,
+        "macro_f1": 0.24188790560471976,
+        "macro_balanced_accuracy": 0.6408586226711249
+      },
+      "image_min_p": 0.05714285714285714
+    }
+  },
+  "comparisons": {
+    "single": {
+      "auroc": {
+        "point": 0.01220562940852088,
+        "ci95": [
+          0.0025464985643985916,
+          0.027687536456465274
+        ]
+      },
+      "average_precision": {
+        "point": 0.079007569027991,
+        "ci95": [
+          0.053747589767219564,
+          0.11337876780647534
+        ]
+      },
+      "f1": {
+        "point": 0.0753044079257672,
+        "ci95": [
+          0.030928089296759956,
+          0.1340380069567644
+        ]
+      },
+      "balanced_accuracy": {
+        "point": 0.02493846389689125,
+        "ci95": [
+          -0.009598774906092985,
+          0.06994627702960675
+        ]
+      }
+    },
+    "retrieved4": {
+      "auroc": {
+        "point": 0.0075528516307430404,
+        "ci95": [
+          0.0019403516789497735,
+          0.017587376807276584
+        ]
+      },
+      "average_precision": {
+        "point": 0.07691850978883041,
+        "ci95": [
+          0.047633151297918994,
+          0.11158865864520916
+        ]
+      },
+      "f1": {
+        "point": 0.0753044079257672,
+        "ci95": [
+          0.031074756710969532,
+          0.1326790352988152
+        ]
+      },
+      "balanced_accuracy": {
+        "point": 0.02493846389689125,
+        "ci95": [
+          -0.00960766003966465,
+          0.06771309376434152
+        ]
+      }
+    }
+  },
+  "cost_upper_usd": 0.6482681399999926,
+  "status": "exploratory; fixed K3; no claim of universal frontier superiority"
+}

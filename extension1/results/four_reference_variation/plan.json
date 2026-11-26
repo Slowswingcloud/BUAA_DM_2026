@@ -1,0 +1,24 @@
+{
+  "api_plan_hash": "ae7f29f17a80e111167657020b63b204acbc7b8674f6cc24fe865989e43de155",
+  "raw_four_reference_plan_hash": "10c0351d1c79609e52e077c7c71d95df6799591212ba32f3ec9823d31f3dbda6",
+  "recipes": [
+    "wide_resnet50_2_224_d256",
+    "wide_resnet50_2_448_d256",
+    "dinov2_small_448_d384"
+  ],
+  "rules": [
+    "raw",
+    "ratio_median",
+    "ratio_maximum",
+    "studentized",
+    "patch_local_ratio"
+  ],
+  "normal_reference_count": 4,
+  "top_fraction": 0.01,
+  "global_reference_scale": "leave one reference image out against remaining three, aggregate top1% patch score; use median, max, or IQR floor .1*median",
+  "local_patch_scale": "reference patch nearest distance to the other three reference images; candidate distance / radius of nearest reference patch, radius floor .1*median",
+  "selection": "none: all 15 feature/rule combinations reported; no test winner selected",
+  "status": "exploratory follow-up after raw same-four-reference outcomes observed",
+  "code_hash": "bbef2cca3dc27afee061e3cc832c8a0c3ba178a616cfc640d449b07932db3f6d",
+  "plan_hash": "976dd5cbc3e69619777fd98f04d8219d06d767b96db99c93bab75d7d12b4e43a"
+}

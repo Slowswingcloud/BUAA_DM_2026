@@ -1,0 +1,58 @@
+{
+  "safe_2mean_alpha005": {
+    "n": 47,
+    "n_anomaly": 15,
+    "auroc": 0.9979166666666667,
+    "average_precision": 0.9958333333333333,
+    "alpha": 0.05,
+    "precision": 0.8823529411764706,
+    "recall": 1.0,
+    "f1": 0.9375,
+    "balanced_accuracy": 0.96875,
+    "confusion_matrix_tn_fp_fn_tp": [
+      30,
+      2,
+      0,
+      15
+    ]
+  },
+  "safe_2mean_alpha010": {
+    "n": 47,
+    "n_anomaly": 15,
+    "auroc": 0.9979166666666667,
+    "average_precision": 0.9958333333333333,
+    "alpha": 0.1,
+    "precision": 0.7894736842105263,
+    "recall": 1.0,
+    "f1": 0.8823529411764706,
+    "balanced_accuracy": 0.9375,
+    "confusion_matrix_tn_fp_fn_tp": [
+      28,
+      4,
+      0,
+      15
+    ]
+  },
+  "naive_mean_alpha005_no_general_validity": {
+    "n": 47,
+    "n_anomaly": 15,
+    "auroc": 0.9979166666666667,
+    "average_precision": 0.9958333333333333,
+    "alpha": 0.05,
+    "precision": 0.7894736842105263,
+    "recall": 1.0,
+    "f1": 0.8823529411764706,
+    "balanced_accuracy": 0.9375,
+    "confusion_matrix_tn_fp_fn_tp": [
+      28,
+      4,
+      0,
+      15
+    ]
+  },
+  "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+  "p_value_ranking_auroc": 0.96875,
+  "freeze_hash": "3f8c1ebebf2c41005edb61b7eb6ab4ec6bd108f30b43a235fa90ea3d32ba5ca9",
+  "plan_hash": "28cea8979f05984b0e6be6b02a610f43858de49fa06a089e97feaae7c5ab1169",
+  "follow_up": true
+}

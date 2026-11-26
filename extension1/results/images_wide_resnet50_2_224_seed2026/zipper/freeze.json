@@ -1,0 +1,178 @@
+{
+  "domain": "zipper",
+  "backbone": "wide_resnet50_2",
+  "image_size": 224,
+  "seed": 2026,
+  "selected_labelled_validation": "fusion_local_weight0.75",
+  "normal_only": "patch_kcenter_top0.01",
+  "validation_results": [
+    {
+      "name": "fusion_local_weight0.75",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 1.0,
+        "average_precision": 1.0
+      }
+    },
+    {
+      "name": "patch_kcenter_top0",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 1.0,
+        "average_precision": 1.0
+      }
+    },
+    {
+      "name": "patch_kcenter_top0.01",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 1.0,
+        "average_precision": 1.0
+      }
+    },
+    {
+      "name": "patch_kcenter_top0.05",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 1.0,
+        "average_precision": 1.0
+      }
+    },
+    {
+      "name": "patch_kcenter_top0.1",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9986666666666667,
+        "average_precision": 0.9992078431372549
+      }
+    },
+    {
+      "name": "patch_random_top0",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9973333333333334,
+        "average_precision": 0.998446455505279
+      }
+    },
+    {
+      "name": "patch_random_top0.01",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9973333333333334,
+        "average_precision": 0.998446455505279
+      }
+    },
+    {
+      "name": "fusion_local_weight0.5",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9946666666666666,
+        "average_precision": 0.9971438596491228
+      }
+    },
+    {
+      "name": "patch_random_top0.05",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.994,
+        "average_precision": 0.996404597059773
+      }
+    },
+    {
+      "name": "patch_random_top0.1",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.992,
+        "average_precision": 0.9951457318115462
+      }
+    },
+    {
+      "name": "fusion_local_weight0.25",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.98,
+        "average_precision": 0.9896498882540696
+      }
+    },
+    {
+      "name": "global_density_knn",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.954,
+        "average_precision": 0.9759304048344126
+      }
+    },
+    {
+      "name": "global_iforest",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9453333333333332,
+        "average_precision": 0.9711190952366502
+      }
+    },
+    {
+      "name": "global_mahalanobis",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.944,
+        "average_precision": 0.9690778492803218
+      }
+    },
+    {
+      "name": "global_knn",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9433333333333332,
+        "average_precision": 0.9705003785848347
+      }
+    },
+    {
+      "name": "global_lof",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9433333333333332,
+        "average_precision": 0.9699254689260017
+      }
+    },
+    {
+      "name": "global_ocsvm",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.942,
+        "average_precision": 0.9680121194200835
+      }
+    },
+    {
+      "name": "global_gmm",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.918,
+        "average_precision": 0.9522964194935024
+      }
+    }
+  ],
+  "selection_uses_train_abnormal_labels": true,
+  "test_data_used": false,
+  "split_hash": "b9810bccaddacfeb62e9081f0eb5c62ab1e3323d4b01e123ac1c59433a18b723",
+  "seconds": 1.507058400005917,
+  "implementation_sha256": "d104e796ca772697403cf5bdee861cc5a61de014bbaff98b12926e7358cfec00",
+  "freeze_hash": "ac5a2424b95ed79095a68823df16b78b49c9a3ddcb100321140d36488f624c38"
+}

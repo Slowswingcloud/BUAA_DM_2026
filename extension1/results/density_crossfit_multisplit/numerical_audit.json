@@ -1,0 +1,10 @@
+{
+  "nonconverged": [
+    {
+      "fold_file": "results/density_crossfit_multisplit/seed2028/fold1.joblib",
+      "candidate": "gmm_robust_k10",
+      "iterations": 100
+    }
+  ],
+  "selected_candidates_affected": false
+}

@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "source": "unmodified delivered ZIP, clean delivery_v2 fixture",
+  "scope": "all102 images individually from original PNG and all1933 raw table vectors",
+  "checks": [
+    {
+      "domain": "hazelnut",
+      "n": 55,
+      "scores_close": true,
+      "changed_decisions": 0,
+      "max_score_difference": 0.0011428892612457275
+    },
+    {
+      "domain": "zipper",
+      "n": 47,
+      "scores_close": true,
+      "changed_decisions": 0,
+      "max_score_difference": 0.0016248226165771484
+    },
+    {
+      "domain": "thyroid",
+      "n": 1933,
+      "scores_close": true,
+      "changed_decisions": 0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "model": "deepseek-flash",
+  "plan_hash": "4081660d612b22edc83ca157657e39c835bc547d0fbfea7f302f2cc35874b221",
+  "generation_calls": 0,
+  "tasks": {
+    "development": 50,
+    "calibration": 342,
+    "holdout": 2035
+  },
+  "budget_cap_usd": 1.0,
+  "cost_accounting": "conservative peak cache-miss token costs; no keys logged"
+}

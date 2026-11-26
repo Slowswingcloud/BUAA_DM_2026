@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "domain": "hazelnut",
+      "close": true,
+      "same_decisions": true,
+      "expected_score": [
+        -0.04139084741473198
+      ],
+      "raw_input_score": [
+        -0.0417143851518631
+      ],
+      "expected_pvalue": [
+        1.0
+      ],
+      "raw_input_pvalue": [
+        1.0
+      ]
+    },
+    {
+      "domain": "zipper",
+      "close": true,
+      "same_decisions": true,
+      "expected_score": [
+        -0.6820970177650452
+      ],
+      "raw_input_score": [
+        -0.6817561984062195
+      ],
+      "expected_pvalue": [
+        1.0
+      ],
+      "raw_input_pvalue": [
+        1.0
+      ]
+    },
+    {
+      "domain": "thyroid_knn",
+      "close": true,
+      "same_decisions": true,
+      "expected_score": [
+        -0.5180631169728299,
+        0.10011245969237298,
+        -0.3166360405696647
+      ],
+      "raw_input_score": [
+        -0.5180631169728299,
+        0.10011245969237298,
+        -0.3166360405696647
+      ],
+      "expected_pvalue": [
+        1.0,
+        0.9538517839007455,
+        1.0
+      ],
+      "raw_input_pvalue": [
+        1.0,
+        0.9538517839007455,
+        1.0
+      ]
+    }
+  ]
+}

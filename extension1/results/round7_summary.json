@@ -1,0 +1,99 @@
+{
+  "same32_primary": {
+    "n": 1933,
+    "n_anomaly": 94,
+    "auroc": 0.9665926208739718,
+    "average_precision": 0.7062678202966763,
+    "alpha": 0.05,
+    "precision": 0.463855421686747,
+    "recall": 0.8191489361702128,
+    "f1": 0.5923076923076923,
+    "balanced_accuracy": 0.8853765344255088,
+    "confusion_matrix_tn_fp_fn_tp": [
+      1750,
+      89,
+      17,
+      77
+    ]
+  },
+  "same32_api": {
+    "pro": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9459089699536056,
+      "average_precision": 0.505926296696111,
+      "alpha": 0.05,
+      "precision": 0.46258503401360546,
+      "recall": 0.723404255319149,
+      "f1": 0.5643153526970954,
+      "balanced_accuracy": 0.8402230629504934,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1760,
+        79,
+        26,
+        68
+      ]
+    },
+    "flash": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9651290595027363,
+      "average_precision": 0.6165651330374669,
+      "alpha": 0.05,
+      "precision": 0.5689655172413793,
+      "recall": 0.7021276595744681,
+      "f1": 0.6285714285714286,
+      "balanced_accuracy": 0.8374694850346511,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1789,
+        50,
+        28,
+        66
+      ]
+    }
+  },
+  "fusion_selected_api_weight": 0.0,
+  "fusion_selected_macro": {
+    "auroc": 0.9896583914708502,
+    "average_precision": 0.9216027747363196,
+    "f1": 0.8407447744099481,
+    "balanced_accuracy": 0.9569979782027698
+  },
+  "fusion_all_macros": {
+    "0.0": {
+      "auroc": 0.9896583914708502,
+      "average_precision": 0.9216027747363196,
+      "f1": 0.8407447744099481,
+      "balanced_accuracy": 0.9569979782027698
+    },
+    "0.25": {
+      "auroc": 0.9895771387471606,
+      "average_precision": 0.922367828518824,
+      "f1": 0.86720737913486,
+      "balanced_accuracy": 0.969831039649208
+    },
+    "0.5": {
+      "auroc": 0.9899589373657438,
+      "average_precision": 0.9240845543533163,
+      "f1": 0.8807201800450112,
+      "balanced_accuracy": 0.9754018888426103
+    },
+    "0.75": {
+      "auroc": 0.9899705070208524,
+      "average_precision": 0.9248791615223539,
+      "f1": 0.8702947845804988,
+      "balanced_accuracy": 0.9580142398350939
+    },
+    "1.0": {
+      "auroc": 0.9831680198342454,
+      "average_precision": 0.852219501239691,
+      "f1": 0.8301587301587302,
+      "balanced_accuracy": 0.9072814950115503
+    }
+  },
+  "official_samples": 2035,
+  "new_api_calls": 0,
+  "cost_upper_usd": 0.8297240599999925,
+  "default_changed": false,
+  "evidence_replay_scope": "score-level; no new raw-image GPU extraction"
+}

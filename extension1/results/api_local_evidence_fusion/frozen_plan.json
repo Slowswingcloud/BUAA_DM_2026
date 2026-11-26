@@ -1,0 +1,24 @@
+{
+  "api_image_plan_hash": "ae7f29f17a80e111167657020b63b204acbc7b8674f6cc24fe865989e43de155",
+  "api_numeric_plan_hash": "1c3abff837642eaace8f4801f990b5fcdefc0d4e12b0f8023b3711b4137ef2f6",
+  "api_weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "selection": "shared weight by equal-domain development AUROC, AP tie-break, then lower API weight; calibration and official outcomes excluded",
+  "normalizer": "asinh with median/IQR of10 normal development scores per expert/domain; empirical tail calibration after weight freeze",
+  "image_local": "existing WRN448 normal-only kcenter2048,top1%; original140 fit normals,30 shared calibration,API20 train development per class",
+  "table_local": "1NN on1280 normal source-fit rows, same frozen standardization and3-decimal precision asAPI;282 shared calibration;API20 normal/synthetic development",
+  "calibration_policy": "same actual normal record IDs for both experts; excluded from local fitting. Current170-image K3 default is not reused as an expert because its fit core contains API calibration rows.",
+  "api_calls": 0,
+  "status": "exploratory after previous official outcomes observed; no independent-confirmatory claim",
+  "code_hash": "68f79d853d1ce022de802255d23bc1cf591862f1811136e9b8a93aa42df9fac6",
+  "source_freezes": {
+    "hazelnut": "43d31bb747510caf6e6e10d4052d46545dc46a73d22386c9dc80324f198d4d1c",
+    "zipper": "d171e131f3712bf52d6f167bb05b676435e4ad4313ab0070ca35077a5346e18b"
+  },
+  "plan_hash": "874bb7aad675bf3c5cbd9b7d36aaac3b2bfa16545f1430ff043050ce9f57ec4e"
+}

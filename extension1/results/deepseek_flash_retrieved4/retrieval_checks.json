@@ -1,0 +1,16 @@
+{
+  "plan_hash": "dc4e1baf5b9638dce93a5c82733650b2f5dc7d78ffae0c4a162e5620f99da79d",
+  "image_queries": 202,
+  "gallery_size_per_domain": {
+    "hazelnut": 140,
+    "zipper": 140
+  },
+  "references_per_query": 4,
+  "query_not_in_gallery": true,
+  "all_references_training_normal": true,
+  "pilot_query": "image:254",
+  "pilot_image_parts": 5,
+  "pilot_reserved_upper_usd": 0.0023223000000000002,
+  "user_text": "The first 4 images are known-normal hazelnut references retrieved from the same training-normal gallery. The final image is the candidate. Normal references illustrate acceptable appearance variation. Inspect all visible candidate areas for structural and surface defects. Judge the candidate, not the references. Return the required JSON.",
+  "new_paid_calls_so_far": 0
+}

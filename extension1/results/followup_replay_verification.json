@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "domain": "hazelnut",
+      "recipe": "wrn_baseline",
+      "max_score_difference": 0.0,
+      "pvalues_identical": true
+    },
+    {
+      "domain": "hazelnut",
+      "recipe": "dino",
+      "max_score_difference": 0.0,
+      "pvalues_identical": true
+    },
+    {
+      "domain": "hazelnut",
+      "recipe": "fusion_wrn0.25",
+      "max_score_difference": 0.0,
+      "pvalues_identical": true
+    },
+    {
+      "domain": "hazelnut",
+      "recipe": "fusion_wrn0.5",
+      "max_score_difference": 0.0,
+      "pvalues_identical": true
+    },
+    {
+      "domain": "hazelnut",
+      "recipe": "fusion_wrn0.75",
+      "max_score_difference": 0.0,
+      "pvalues_identical": true
+    },
+    {
+      "domain": "zipper",
+      "recipe": "wrn_baseline",
+      "max_score_difference": 0.0,
+      "pvalues_identical": true
+    },
+    {
+      "domain": "zipper",
+      "recipe": "dino",
+      "max_score_difference": 0.0,
+      "pvalues_identical": true
+    },
+    {
+      "domain": "zipper",
+      "recipe": "fusion_wrn0.25",
+      "max_score_difference": 0.0,
+      "pvalues_identical": true
+    },
+    {
+      "domain": "zipper",
+      "recipe": "fusion_wrn0.5",
+      "max_score_difference": 0.0,
+      "pvalues_identical": true
+    },
+    {
+      "domain": "zipper",
+      "recipe": "fusion_wrn0.75",
+      "max_score_difference": 0.0,
+      "pvalues_identical": true
+    }
+  ],
+  "named_experiment_raw_input_verified": true,
+  "independent_new_study": false
+}

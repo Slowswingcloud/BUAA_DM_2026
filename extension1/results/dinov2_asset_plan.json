@@ -1,0 +1,19 @@
+{
+  "model_id": "facebook/dinov2-small",
+  "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "files": [
+    {
+      "name": "config.json",
+      "expected_sha256": null
+    },
+    {
+      "name": "preprocessor_config.json",
+      "expected_sha256": null
+    },
+    {
+      "name": "model.safetensors",
+      "expected_sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+    }
+  ],
+  "source": "https://github.com/facebookresearch/dinov2"
+}

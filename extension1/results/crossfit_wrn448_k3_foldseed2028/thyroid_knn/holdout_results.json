@@ -1,0 +1,58 @@
+{
+  "safe_2mean_alpha005": {
+    "n": 1933,
+    "n_anomaly": 94,
+    "auroc": 0.9746335311744357,
+    "average_precision": 0.7860559224072098,
+    "alpha": 0.05,
+    "precision": 0.6230769230769231,
+    "recall": 0.8617021276595744,
+    "f1": 0.7232142857142857,
+    "balanced_accuracy": 0.9175286059722559,
+    "confusion_matrix_tn_fp_fn_tp": [
+      1790,
+      49,
+      13,
+      81
+    ]
+  },
+  "safe_2mean_alpha010": {
+    "n": 1933,
+    "n_anomaly": 94,
+    "auroc": 0.9746335311744357,
+    "average_precision": 0.7860559224072098,
+    "alpha": 0.1,
+    "precision": 0.5117647058823529,
+    "recall": 0.925531914893617,
+    "f1": 0.6590909090909091,
+    "balanced_accuracy": 0.9401993451575208,
+    "confusion_matrix_tn_fp_fn_tp": [
+      1756,
+      83,
+      7,
+      87
+    ]
+  },
+  "naive_mean_alpha005_no_general_validity": {
+    "n": 1933,
+    "n_anomaly": 94,
+    "auroc": 0.9746335311744357,
+    "average_precision": 0.7860559224072098,
+    "alpha": 0.05,
+    "precision": 0.5117647058823529,
+    "recall": 0.925531914893617,
+    "f1": 0.6590909090909091,
+    "balanced_accuracy": 0.9401993451575208,
+    "confusion_matrix_tn_fp_fn_tp": [
+      1756,
+      83,
+      7,
+      87
+    ]
+  },
+  "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+  "p_value_ranking_auroc": 0.9745554360024529,
+  "freeze_hash": "bfa10116c7348f3449f4eaa97ec40b76debc591a7387392af62a4f903b729ee5",
+  "plan_hash": "28cea8979f05984b0e6be6b02a610f43858de49fa06a089e97feaae7c5ab1169",
+  "follow_up": true
+}

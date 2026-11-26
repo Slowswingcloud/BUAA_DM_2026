@@ -1,0 +1,151 @@
+{
+  "passed": true,
+  "tested_archive_sha256": "3ff2ad374a9deac4c2b84073fc5f71d80d31c64e69adcf737affdee8e9d12ca3",
+  "fixture": "C:\\Users\\25580\\Desktop\\DM_2026_Dataset\\extension1\\clean_rebuild_fixture\\delivery_v2",
+  "initial_feature_cache_and_task_model_bundles_absent": true,
+  "credential_file_and_key_absent": true,
+  "published_frozen_training_coreset_positions_used": true,
+  "weights": "same hash-verified official public checkpoint; download not repeated",
+  "original_data": "same SHA256 archives; linked without modifying content",
+  "rebuild_verification": {
+    "passed": true,
+    "k": 3,
+    "installed": true,
+    "historical_results_unchanged": true,
+    "checks": [
+      {
+        "domain": "hazelnut",
+        "stage": "development",
+        "n": 80,
+        "scores_close": true,
+        "same_decisions": true,
+        "max_score_absolute_difference": 0.0011346936225891113
+      },
+      {
+        "domain": "hazelnut",
+        "stage": "holdout",
+        "n": 55,
+        "scores_close": true,
+        "same_decisions": true,
+        "max_score_absolute_difference": 0.0012550950050354004
+      },
+      {
+        "domain": "zipper",
+        "stage": "development",
+        "n": 80,
+        "scores_close": true,
+        "same_decisions": true,
+        "max_score_absolute_difference": 0.0009129121899604797
+      },
+      {
+        "domain": "zipper",
+        "stage": "holdout",
+        "n": 47,
+        "scores_close": true,
+        "same_decisions": true,
+        "max_score_absolute_difference": 0.0014597773551940918
+      },
+      {
+        "domain": "thyroid_knn",
+        "stage": "development",
+        "n": 3601,
+        "scores_close": true,
+        "same_decisions": true,
+        "max_score_absolute_difference": 0.0
+      },
+      {
+        "domain": "thyroid_knn",
+        "stage": "holdout",
+        "n": 1933,
+        "scores_close": true,
+        "same_decisions": true,
+        "max_score_absolute_difference": 0.0
+      },
+      {
+        "domain": "thyroid_gmm",
+        "stage": "development",
+        "n": 3601,
+        "scores_close": true,
+        "same_decisions": true,
+        "max_score_absolute_difference": 0.0
+      },
+      {
+        "domain": "thyroid_gmm",
+        "stage": "holdout",
+        "n": 1933,
+        "scores_close": true,
+        "same_decisions": true,
+        "max_score_absolute_difference": 0.0
+      }
+    ],
+    "plan_hash": "a76e77153298329b13d37f7d4249dcf748fe21eb6c7110dd5314dcccde16fede",
+    "input_metadata_full_digest": "f00e882add3767c577c1cd8ce1f0383ba1c5601efd75a86510e2d584c00e42db",
+    "frozen_training_coreset_positions_used": true
+  },
+  "raw_input_verification": {
+    "passed": true,
+    "checks": [
+      {
+        "domain": "hazelnut",
+        "close": true,
+        "same_decisions": true,
+        "expected_score": [
+          -0.04139084741473198
+        ],
+        "raw_input_score": [
+          -0.04192854091525078
+        ],
+        "expected_pvalue": [
+          1.0
+        ],
+        "raw_input_pvalue": [
+          1.0
+        ]
+      },
+      {
+        "domain": "zipper",
+        "close": true,
+        "same_decisions": true,
+        "expected_score": [
+          -0.6820970177650452
+        ],
+        "raw_input_score": [
+          -0.6820471882820129
+        ],
+        "expected_pvalue": [
+          1.0
+        ],
+        "raw_input_pvalue": [
+          1.0
+        ]
+      },
+      {
+        "domain": "thyroid_knn",
+        "close": true,
+        "same_decisions": true,
+        "expected_score": [
+          -0.5180631169728299,
+          0.10011245969237298,
+          -0.3166360405696647
+        ],
+        "raw_input_score": [
+          -0.5180631169728299,
+          0.10011245969237298,
+          -0.3166360405696647
+        ],
+        "expected_pvalue": [
+          1.0,
+          0.9538517839007455,
+          1.0
+        ],
+        "raw_input_pvalue": [
+          1.0,
+          0.9538517839007455,
+          1.0
+        ]
+      }
+    ]
+  },
+  "new_api_calls": 0,
+  "scope": "full default K3 pipeline from fresh feature cache and absent models in the delivered archive; same Python/GPU environment, not a cross-platform certification"
+}

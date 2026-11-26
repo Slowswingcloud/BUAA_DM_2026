@@ -1,0 +1,1924 @@
+{
+  "individual": [
+    {
+      "name": "gmm_quantile_k6",
+      "spec": {
+        "kind": "gmm",
+        "scale": "quantile",
+        "k": 6
+      },
+      "synthetic_macro_auroc": 0.968592814747749,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9475315627986519,
+          "average_precision": 0.9845080627579519
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9591962803681907,
+          "average_precision": 0.9897306448252056
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9990506010764045,
+          "average_precision": 0.9997602825876764
+        }
+      },
+      "seconds": 0.15278869999747258
+    },
+    {
+      "name": "gmm_robust_k6",
+      "spec": {
+        "kind": "gmm",
+        "scale": "robust",
+        "k": 6
+      },
+      "synthetic_macro_auroc": 0.9663927451670774,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9364814395654142,
+          "average_precision": 0.9797881827691615
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9645170011568833,
+          "average_precision": 0.9882947315236383
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9981797947789347,
+          "average_precision": 0.9994899018465704
+        }
+      },
+      "seconds": 0.08858179999515414
+    },
+    {
+      "name": "gmm_standard_k6",
+      "spec": {
+        "kind": "gmm",
+        "scale": "standard",
+        "k": 6
+      },
+      "synthetic_macro_auroc": 0.962786915480442,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9291503194004326,
+          "average_precision": 0.9763673353932415
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9628382626628439,
+          "average_precision": 0.9862718359649388
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9963721643780494,
+          "average_precision": 0.9983854762066372
+        }
+      },
+      "seconds": 0.0738878999982262
+    },
+    {
+      "name": "gmm_quantile_k3",
+      "spec": {
+        "kind": "gmm",
+        "scale": "quantile",
+        "k": 3
+      },
+      "synthetic_macro_auroc": 0.9583097555454957,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.926254967053971,
+          "average_precision": 0.9778735323078414
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9506359715306072,
+          "average_precision": 0.9869026138971431
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9980383280519087,
+          "average_precision": 0.9994912057108238
+        }
+      },
+      "seconds": 0.07048209999629762
+    },
+    {
+      "name": "gmm_standard_k3",
+      "spec": {
+        "kind": "gmm",
+        "scale": "standard",
+        "k": 3
+      },
+      "synthetic_macro_auroc": 0.9541490619184146,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9059246265278408,
+          "average_precision": 0.9696301730800423
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9587294401690056,
+          "average_precision": 0.9868367389402531
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9977931190583974,
+          "average_precision": 0.999371720530134
+        }
+      },
+      "seconds": 0.03896760000498034
+    },
+    {
+      "name": "gmm_robust_k3",
+      "spec": {
+        "kind": "gmm",
+        "scale": "robust",
+        "k": 3
+      },
+      "synthetic_macro_auroc": 0.953459542611874,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9038812182485791,
+          "average_precision": 0.9687392435209885
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9587231527589155,
+          "average_precision": 0.986814723544421
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9977742568281273,
+          "average_precision": 0.9993660558388195
+        }
+      },
+      "seconds": 0.042650900009903125
+    },
+    {
+      "name": "conditional_robust_k10",
+      "spec": {
+        "kind": "conditional",
+        "scale": "robust",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.952595023724494,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9224385091293194,
+          "average_precision": 0.9745057757329643
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.940675142095468,
+          "average_precision": 0.9787384229064622
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9946714199486947,
+          "average_precision": 0.9972803875046155
+        }
+      },
+      "seconds": 1.2215448999922955
+    },
+    {
+      "name": "gmm_quantile_k1",
+      "spec": {
+        "kind": "gmm",
+        "scale": "quantile",
+        "k": 1
+      },
+      "synthetic_macro_auroc": 0.9471349320121388,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8869177858256627,
+          "average_precision": 0.9692911405190984
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9574106559026206,
+          "average_precision": 0.9884688038822442
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9970763543081334,
+          "average_precision": 0.9991429140995569
+        }
+      },
+      "seconds": 0.024220200008130632
+    },
+    {
+      "name": "mahalanobis_quantile_k10",
+      "spec": {
+        "kind": "mahalanobis",
+        "scale": "quantile",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.9391132446389351,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8631388008651477,
+          "average_precision": 0.9616773122711882
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9570365550022635,
+          "average_precision": 0.9881433167793481
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.997164378049394,
+          "average_precision": 0.9991747197242312
+        }
+      },
+      "seconds": 0.018064500007312745
+    },
+    {
+      "name": "density_knn_standard_k30",
+      "spec": {
+        "kind": "density_knn",
+        "scale": "standard",
+        "k": 30
+      },
+      "synthetic_macro_auroc": 0.9189500444310313,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8071399828982446,
+          "average_precision": 0.9356453420379649
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9578586338715356,
+          "average_precision": 0.9871917476057019
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9918515165233138,
+          "average_precision": 0.9970489671856275
+        }
+      },
+      "seconds": 0.09122149999893736
+    },
+    {
+      "name": "lof_standard_k10",
+      "spec": {
+        "kind": "lof",
+        "scale": "standard",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.9150665207987525,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.802084905185856,
+          "average_precision": 0.9392648893866247
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9550984608420099,
+          "average_precision": 0.9873001316667056
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9880161963683919,
+          "average_precision": 0.9961434068277933
+        }
+      },
+      "seconds": 0.0632062000076985
+    },
+    {
+      "name": "gmm_robust_k1",
+      "spec": {
+        "kind": "gmm",
+        "scale": "robust",
+        "k": 1
+      },
+      "synthetic_macro_auroc": 0.9147228090471641,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8106294954982144,
+          "average_precision": 0.9399644598665747
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9382859262612544,
+          "average_precision": 0.9798647057836019
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9952530053820231,
+          "average_precision": 0.9978706938121155
+        }
+      },
+      "seconds": 0.015316300006816164
+    },
+    {
+      "name": "gmm_standard_k1",
+      "spec": {
+        "kind": "gmm",
+        "scale": "standard",
+        "k": 1
+      },
+      "synthetic_macro_auroc": 0.9147154737353923,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8106106332679442,
+          "average_precision": 0.9399534199606704
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9382827825562094,
+          "average_precision": 0.9798637752095462
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9952530053820231,
+          "average_precision": 0.9978706938121155
+        }
+      },
+      "seconds": 0.11167299999215174
+    },
+    {
+      "name": "density_knn_standard_k10",
+      "spec": {
+        "kind": "density_knn",
+        "scale": "standard",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.912711885720034,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8251219757557466,
+          "average_precision": 0.9389121742263005
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9358244052110054,
+          "average_precision": 0.9805774302849559
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9771892761933503,
+          "average_precision": 0.9924263800989487
+        }
+      },
+      "seconds": 0.061295400009839796
+    },
+    {
+      "name": "knn_standard_k1",
+      "spec": {
+        "kind": "knn",
+        "scale": "standard",
+        "k": 1
+      },
+      "synthetic_macro_auroc": 0.9124907784652013,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7811698355213521,
+          "average_precision": 0.9242279877659628
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.960216412655299,
+          "average_precision": 0.9874969903952766
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9960860872189529,
+          "average_precision": 0.9985191015558783
+        }
+      },
+      "seconds": 0.03480519998993259
+    },
+    {
+      "name": "knn_quantile_k1",
+      "spec": {
+        "kind": "knn",
+        "scale": "quantile",
+        "k": 1
+      },
+      "synthetic_macro_auroc": 0.9115387597874017,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8078095920728334,
+          "average_precision": 0.9379413676453082
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9295385669734924,
+          "average_precision": 0.9817209241821535
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9972681203158795,
+          "average_precision": 0.9993183292066292
+        }
+      },
+      "seconds": 0.04240130000107456
+    },
+    {
+      "name": "density_knn_quantile_k30",
+      "spec": {
+        "kind": "density_knn",
+        "scale": "quantile",
+        "k": 30
+      },
+      "synthetic_macro_auroc": 0.9107884621833241,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8051814546551985,
+          "average_precision": 0.9318659798978921
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.933358168603189,
+          "average_precision": 0.9788105229091939
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.993825763291585,
+          "average_precision": 0.9983081357070566
+        }
+      },
+      "seconds": 0.09471699999994598
+    },
+    {
+      "name": "knn_quantile_k5",
+      "spec": {
+        "kind": "knn",
+        "scale": "quantile",
+        "k": 5
+      },
+      "synthetic_macro_auroc": 0.9096326266284391,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7844487198833057,
+          "average_precision": 0.9252503098325793
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9476117272772998,
+          "average_precision": 0.9835400409618986
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.996837432724712,
+          "average_precision": 0.9991267279628475
+        }
+      },
+      "seconds": 0.05213500000536442
+    },
+    {
+      "name": "knn_robust_k1",
+      "spec": {
+        "kind": "knn",
+        "scale": "robust",
+        "k": 1
+      },
+      "synthetic_macro_auroc": 0.9055117532652616,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7610029676575625,
+          "average_precision": 0.9161895219790028
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9595813842362053,
+          "average_precision": 0.9836227328817577
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9959509079020171,
+          "average_precision": 0.9986624471808679
+        }
+      },
+      "seconds": 0.02828169999702368
+    },
+    {
+      "name": "lof_quantile_k30",
+      "spec": {
+        "kind": "lof",
+        "scale": "quantile",
+        "k": 30
+      },
+      "synthetic_macro_auroc": 0.9032875819459115,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7710345304562145,
+          "average_precision": 0.9228275294813101
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9430722171922941,
+          "average_precision": 0.9813857254210759
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9957559981892259,
+          "average_precision": 0.9987803671645692
+        }
+      },
+      "seconds": 0.09709929999371525
+    },
+    {
+      "name": "knn_quantile_k10",
+      "spec": {
+        "kind": "knn",
+        "scale": "quantile",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.9026357870999112,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7663944218097682,
+          "average_precision": 0.9159464696378053
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.945134487701826,
+          "average_precision": 0.9816225954470454
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9963784517881394,
+          "average_precision": 0.9989769191758572
+        }
+      },
+      "seconds": 0.05725910000910517
+    },
+    {
+      "name": "lof_standard_k30",
+      "spec": {
+        "kind": "lof",
+        "scale": "standard",
+        "k": 30
+      },
+      "synthetic_macro_auroc": 0.9023093657260701,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7504275438861224,
+          "average_precision": 0.9193603538217668
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9627156581660883,
+          "average_precision": 0.9887888896419189
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9937848951259997,
+          "average_precision": 0.99757703964714
+        }
+      },
+      "seconds": 0.09036240000568796
+    },
+    {
+      "name": "density_knn_robust_k30",
+      "spec": {
+        "kind": "density_knn",
+        "scale": "robust",
+        "k": 30
+      },
+      "synthetic_macro_auroc": 0.8999935030095735,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7822481263517931,
+          "average_precision": 0.9253741719926806
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9340985111412907,
+          "average_precision": 0.9806449834428467
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.983633871535637,
+          "average_precision": 0.9937431551069597
+        }
+      },
+      "seconds": 0.0745858999871416
+    },
+    {
+      "name": "lof_quantile_k10",
+      "spec": {
+        "kind": "lof",
+        "scale": "quantile",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8996607942256425,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.782754262864041,
+          "average_precision": 0.9250388980774247
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9255177682209144,
+          "average_precision": 0.9751672582337101
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9907103515919722,
+          "average_precision": 0.9974117451875868
+        }
+      },
+      "seconds": 0.06868260000192095
+    },
+    {
+      "name": "knn_standard_k5",
+      "spec": {
+        "kind": "knn",
+        "scale": "standard",
+        "k": 5
+      },
+      "synthetic_macro_auroc": 0.8993029358013515,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7437440269604145,
+          "average_precision": 0.9071570178506636
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9586665660681053,
+          "average_precision": 0.9857087867439125
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9954982143755343,
+          "average_precision": 0.996727693971935
+        }
+      },
+      "seconds": 0.04379580001113936
+    },
+    {
+      "name": "density_knn_quantile_k10",
+      "spec": {
+        "kind": "density_knn",
+        "scale": "quantile",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8987805568130377,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8100227604245259,
+          "average_precision": 0.9261807065606316
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9120501358080579,
+          "average_precision": 0.9596376890016708
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9742687742065289,
+          "average_precision": 0.9865863464910878
+        }
+      },
+      "seconds": 0.0683263000100851
+    },
+    {
+      "name": "density_knn_standard_k5",
+      "spec": {
+        "kind": "density_knn",
+        "scale": "standard",
+        "k": 5
+      },
+      "synthetic_macro_auroc": 0.8953932146270308,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8136474523414315,
+          "average_precision": 0.9258573358156679
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9121523062220209,
+          "average_precision": 0.9660481266206215
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.96037988531764,
+          "average_precision": 0.9714450263834274
+        }
+      },
+      "seconds": 0.05202699999790639
+    },
+    {
+      "name": "ocsvm_quantile_k10",
+      "spec": {
+        "kind": "ocsvm",
+        "scale": "quantile",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8947157461898295,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7434390875710477,
+          "average_precision": 0.9101578147013227
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9432828454303104,
+          "average_precision": 0.9832909813670715
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9974253055681302,
+          "average_precision": 0.9993133576978454
+        }
+      },
+      "seconds": 0.04127610000432469
+    },
+    {
+      "name": "pca_quantile_k4",
+      "spec": {
+        "kind": "pca",
+        "scale": "quantile",
+        "k": 4
+      },
+      "synthetic_macro_auroc": 0.8941152985262311,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8161121170967255,
+          "average_precision": 0.938809235250683
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.895328768673608,
+          "average_precision": 0.9700586303619871
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9709050098083597,
+          "average_precision": 0.9925670960403679
+        }
+      },
+      "seconds": 0.017994499998167157
+    },
+    {
+      "name": "lof_robust_k30",
+      "spec": {
+        "kind": "lof",
+        "scale": "robust",
+        "k": 30
+      },
+      "synthetic_macro_auroc": 0.8936599852455442,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7449669282229265,
+          "average_precision": 0.9159796889643923
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9464249786228056,
+          "average_precision": 0.9844044140634984
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9895880488909008,
+          "average_precision": 0.9955113386763219
+        }
+      },
+      "seconds": 0.07451760000549257
+    },
+    {
+      "name": "knn_robust_k5",
+      "spec": {
+        "kind": "knn",
+        "scale": "robust",
+        "k": 5
+      },
+      "synthetic_macro_auroc": 0.8935583387824221,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7267302952567778,
+          "average_precision": 0.897991436289493
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9589086313565716,
+          "average_precision": 0.9827648907418123
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9950360897339168,
+          "average_precision": 0.9971252249387867
+        }
+      },
+      "seconds": 0.03445960000681225
+    },
+    {
+      "name": "lof_robust_k10",
+      "spec": {
+        "kind": "lof",
+        "scale": "robust",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8926917240916789,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7792741813792063,
+          "average_precision": 0.9251798262685069
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9312377395503244,
+          "average_precision": 0.9793715409204786
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9675632513455059,
+          "average_precision": 0.9872934838378449
+        }
+      },
+      "seconds": 0.05014000000664964
+    },
+    {
+      "name": "density_knn_robust_k10",
+      "spec": {
+        "kind": "density_knn",
+        "scale": "robust",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8916647804436396,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7989600623711082,
+          "average_precision": 0.9242900830797707
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9140290981338967,
+          "average_precision": 0.9693259237327541
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9620051808259141,
+          "average_precision": 0.9755890280944105
+        }
+      },
+      "seconds": 0.0490779000101611
+    },
+    {
+      "name": "subspace_knn_quantile_k5",
+      "spec": {
+        "kind": "subspace_knn",
+        "scale": "quantile",
+        "k": 5
+      },
+      "synthetic_macro_auroc": 0.8911607397347551,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7357731628187718,
+          "average_precision": 0.8930020585934897
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.947195186358835,
+          "average_precision": 0.983513733857113
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9905138700266587,
+          "average_precision": 0.9970012082229535
+        }
+      },
+      "seconds": 0.04204449999087956
+    },
+    {
+      "name": "knn_standard_k10",
+      "spec": {
+        "kind": "knn",
+        "scale": "standard",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8902364904515198,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7220053065741159,
+          "average_precision": 0.8958881135334384
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9535989135355365,
+          "average_precision": 0.983486176006767
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9951052512449072,
+          "average_precision": 0.9959875642637654
+        }
+      },
+      "seconds": 0.04895320000650827
+    },
+    {
+      "name": "density_knn_quantile_k5",
+      "spec": {
+        "kind": "density_knn",
+        "scale": "quantile",
+        "k": 5
+      },
+      "synthetic_macro_auroc": 0.8895317765705949,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8003181429505558,
+          "average_precision": 0.91957296724691
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8962624490719782,
+          "average_precision": 0.9525256461084561
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.972014737689251,
+          "average_precision": 0.9776879629595374
+        }
+      },
+      "seconds": 0.05919749999884516
+    },
+    {
+      "name": "knn_quantile_k30",
+      "spec": {
+        "kind": "knn",
+        "scale": "quantile",
+        "k": 30
+      },
+      "synthetic_macro_auroc": 0.8884000427543887,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7303927116342236,
+          "average_precision": 0.8987935673138677
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9390482747346713,
+          "average_precision": 0.9781568193077345
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.995759141894271,
+          "average_precision": 0.9987739925768261
+        }
+      },
+      "seconds": 0.07620150000730064
+    },
+    {
+      "name": "mahalanobis_standard_k10",
+      "spec": {
+        "kind": "mahalanobis",
+        "scale": "standard",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8867406904414601,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7324235450933052,
+          "average_precision": 0.9070933191896478
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9334414767868819,
+          "average_precision": 0.9776296033331948
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9943570494441929,
+          "average_precision": 0.9972668554552897
+        }
+      },
+      "seconds": 0.008884599999873899
+    },
+    {
+      "name": "knn_robust_k10",
+      "spec": {
+        "kind": "knn",
+        "scale": "robust",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8848471321026775,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7063150746944319,
+          "average_precision": 0.8868764572873841
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.953683793571752,
+          "average_precision": 0.9800066260707547
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.994542528041849,
+          "average_precision": 0.9967899753357561
+        }
+      },
+      "seconds": 0.04045359999872744
+    },
+    {
+      "name": "pca_standard_k4",
+      "spec": {
+        "kind": "pca",
+        "scale": "standard",
+        "k": 4
+      },
+      "synthetic_macro_auroc": 0.8841418942709119,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.779239600623711,
+          "average_precision": 0.9248984530536903
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8934629797293899,
+          "average_precision": 0.9697554337171933
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9797231024596348,
+          "average_precision": 0.9946018754008701
+        }
+      },
+      "seconds": 0.008012399994186126
+    },
+    {
+      "name": "ocsvm_standard_k10",
+      "spec": {
+        "kind": "ocsvm",
+        "scale": "standard",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8830541723253358,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7193142950555808,
+          "average_precision": 0.9053715094012769
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9340293496303004,
+          "average_precision": 0.9821406139059505
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9958188722901262,
+          "average_precision": 0.998245400545795
+        }
+      },
+      "seconds": 0.030634199996711686
+    },
+    {
+      "name": "density_knn_robust_k5",
+      "spec": {
+        "kind": "density_knn",
+        "scale": "robust",
+        "k": 5
+      },
+      "synthetic_macro_auroc": 0.8790449004912563,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7868599416528343,
+          "average_precision": 0.9147039575197351
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8925575926764246,
+          "average_precision": 0.9590310249991769
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9577171671445099,
+          "average_precision": 0.9687831652362002
+        }
+      },
+      "seconds": 0.04185500000312459
+    },
+    {
+      "name": "ocsvm_robust_k10",
+      "spec": {
+        "kind": "ocsvm",
+        "scale": "robust",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8778345740489244,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.68752514964036,
+          "average_precision": 0.892786008007544
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9501156883456567,
+          "average_precision": 0.9819354116139678
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9958628841607565,
+          "average_precision": 0.9983284884005835
+        }
+      },
+      "seconds": 0.029720600010477938
+    },
+    {
+      "name": "knn_standard_k30",
+      "spec": {
+        "kind": "knn",
+        "scale": "standard",
+        "k": 30
+      },
+      "synthetic_macro_auroc": 0.8728748553895679,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.6836300990895829,
+          "average_precision": 0.8758603668330409
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.941536517277803,
+          "average_precision": 0.9776414352563836
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9934579498013179,
+          "average_precision": 0.9949102106247748
+        }
+      },
+      "seconds": 0.0722991000075126
+    },
+    {
+      "name": "mahalanobis_robust_k10",
+      "spec": {
+        "kind": "mahalanobis",
+        "scale": "robust",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8672423838505776,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.67782053216639,
+          "average_precision": 0.8790902543429158
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9315552537598711,
+          "average_precision": 0.973755376098278
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9923513656254715,
+          "average_precision": 0.9961123300502648
+        }
+      },
+      "seconds": 0.00897419999819249
+    },
+    {
+      "name": "knn_robust_k30",
+      "spec": {
+        "kind": "knn",
+        "scale": "robust",
+        "k": 30
+      },
+      "synthetic_macro_auroc": 0.8670328035142431,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.6688672601981791,
+          "average_precision": 0.8677938405297043
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9419923545093304,
+          "average_precision": 0.9700300332149993
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9902387958352196,
+          "average_precision": 0.9950884206727035
+        }
+      },
+      "seconds": 0.05900679998740088
+    },
+    {
+      "name": "pca_quantile_k2",
+      "spec": {
+        "kind": "pca",
+        "scale": "quantile",
+        "k": 2
+      },
+      "synthetic_macro_auroc": 0.8651471044380732,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7015460741411398,
+          "average_precision": 0.886880606120914
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9039299456767768,
+          "average_precision": 0.9694810299798067
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.989965293496303,
+          "average_precision": 0.9972630721209601
+        }
+      },
+      "seconds": 0.01744089998828713
+    },
+    {
+      "name": "pca_robust_k4",
+      "spec": {
+        "kind": "pca",
+        "scale": "robust",
+        "k": 4
+      },
+      "synthetic_macro_auroc": 0.8604750347903357,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.7742222473718626,
+          "average_precision": 0.9288192503814869
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8405701423469645,
+          "average_precision": 0.9597939390902576
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9666327146521805,
+          "average_precision": 0.9915138778322228
+        }
+      },
+      "seconds": 0.008261700000730343
+    },
+    {
+      "name": "pca_standard_k2",
+      "spec": {
+        "kind": "pca",
+        "scale": "standard",
+        "k": 2
+      },
+      "synthetic_macro_auroc": 0.8592196485756921,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.6674117247623359,
+          "average_precision": 0.8743606857062213
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9233533272974196,
+          "average_precision": 0.973754078165073
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9868938936673207,
+          "average_precision": 0.9946815726496457
+        }
+      },
+      "seconds": 0.008142700011376292
+    },
+    {
+      "name": "subspace_knn_quantile_k20",
+      "spec": {
+        "kind": "subspace_knn",
+        "scale": "quantile",
+        "k": 20
+      },
+      "synthetic_macro_auroc": 0.8583902343946482,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.6521647552939993,
+          "average_precision": 0.8530670802177698
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9326964186912128,
+          "average_precision": 0.9796752446303152
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9903095291987325,
+          "average_precision": 0.9970495056540447
+        }
+      },
+      "seconds": 0.05620639999688137
+    },
+    {
+      "name": "subspace_knn_standard_k5",
+      "spec": {
+        "kind": "subspace_knn",
+        "scale": "standard",
+        "k": 5
+      },
+      "synthetic_macro_auroc": 0.8544847048270544,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.6215482118605704,
+          "average_precision": 0.8341318432895961
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9508025878979931,
+          "average_precision": 0.9848458259255675
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9911033147225996,
+          "average_precision": 0.9926457494228912
+        }
+      },
+      "seconds": 0.03503129999444354
+    },
+    {
+      "name": "subspace_knn_standard_k20",
+      "spec": {
+        "kind": "subspace_knn",
+        "scale": "standard",
+        "k": 20
+      },
+      "synthetic_macro_auroc": 0.8356706780343041,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.5766655349328504,
+          "average_precision": 0.8303189825263995
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9442621095518333,
+          "average_precision": 0.9815709009529295
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9860843896182285,
+          "average_precision": 0.988348143508573
+        }
+      },
+      "seconds": 0.04890729999169707
+    },
+    {
+      "name": "pca_robust_k2",
+      "spec": {
+        "kind": "pca",
+        "scale": "robust",
+        "k": 2
+      },
+      "synthetic_macro_auroc": 0.8353285381352381,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.6393384387103265,
+          "average_precision": 0.8609377688518606
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8802028318495045,
+          "average_precision": 0.9637184963872962
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9864443438458831,
+          "average_precision": 0.9915385400385806
+        }
+      },
+      "seconds": 0.009622800003853627
+    },
+    {
+      "name": "subspace_knn_robust_k20",
+      "spec": {
+        "kind": "subspace_knn",
+        "scale": "robust",
+        "k": 20
+      },
+      "synthetic_macro_auroc": 0.8311364074577066,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.5706736331170464,
+          "average_precision": 0.8262181712864178
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9399929581006992,
+          "average_precision": 0.9733131611193733
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9827426311553744,
+          "average_precision": 0.9848482844338656
+        }
+      },
+      "seconds": 0.0460641000099713
+    },
+    {
+      "name": "subspace_knn_robust_k5",
+      "spec": {
+        "kind": "subspace_knn",
+        "scale": "robust",
+        "k": 5
+      },
+      "synthetic_macro_auroc": 0.8291621606894356,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.5488940445651628,
+          "average_precision": 0.8143025590520601
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9495891177506163,
+          "average_precision": 0.9838100858994481
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9890033197525276,
+          "average_precision": 0.9951370406990712
+        }
+      },
+      "seconds": 0.03441290000046138
+    },
+    {
+      "name": "iforest_quantile_k10",
+      "spec": {
+        "kind": "iforest",
+        "scale": "quantile",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.8138523171201985,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.5955403400231376,
+          "average_precision": 0.8187075241747424
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8519707886927216,
+          "average_precision": 0.933241577886004
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9940458226447362,
+          "average_precision": 0.9983057988120032
+        }
+      },
+      "seconds": 0.4009041000099387
+    },
+    {
+      "name": "iforest_robust_k10",
+      "spec": {
+        "kind": "iforest",
+        "scale": "robust",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.7954275858021896,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.5769704743222173,
+          "average_precision": 0.8156980512632573
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8192149539761582,
+          "average_precision": 0.9191691287826054
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9900973291081938,
+          "average_precision": 0.9966030236174086
+        }
+      },
+      "seconds": 0.37915539999085013
+    },
+    {
+      "name": "iforest_standard_k10",
+      "spec": {
+        "kind": "iforest",
+        "scale": "standard",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.7954275858021896,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.5769704743222173,
+          "average_precision": 0.8156980512632573
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8192149539761582,
+          "average_precision": 0.9191691287826054
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9900973291081938,
+          "average_precision": 0.9966030236174086
+        }
+      },
+      "seconds": 0.42784539998683613
+    },
+    {
+      "name": "marginal_tail_robust_k10",
+      "spec": {
+        "kind": "marginal_tail",
+        "scale": "robust",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.786176709756384,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.5301952869573965,
+          "average_precision": 0.7875821703951649
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8353547356772799,
+          "average_precision": 0.9352400053498935
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9929801066344752,
+          "average_precision": 0.9980910489329661
+        }
+      },
+      "seconds": 0.011925200000405312
+    },
+    {
+      "name": "marginal_tail_standard_k10",
+      "spec": {
+        "kind": "marginal_tail",
+        "scale": "standard",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.7860719195882165,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.5298306171721745,
+          "average_precision": 0.7874069747093322
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8354050349580001,
+          "average_precision": 0.9353045832099797
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9929801066344752,
+          "average_precision": 0.9980910489329661
+        }
+      },
+      "seconds": 0.013603699990198947
+    },
+    {
+      "name": "marginal_tail_quantile_k10",
+      "spec": {
+        "kind": "marginal_tail",
+        "scale": "quantile",
+        "k": 10
+      },
+      "synthetic_macro_auroc": 0.7806097320724982,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.5292333132136211,
+          "average_precision": 0.7870947896346256
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.8203765529902922,
+          "average_precision": 0.9255543372081474
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9922193300135809,
+          "average_precision": 0.9978327378352089
+        }
+      },
+      "seconds": 0.020624700002372265
+    }
+  ],
+  "ensembles": [
+    {
+      "name": "ensemble_top2_families",
+      "members": [
+        "gmm_quantile_k6",
+        "conditional_robust_k10"
+      ],
+      "synthetic_macro_auroc": 0.9676764247271264,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9439005834716565,
+          "average_precision": 0.9825455187958021
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.96123811679493,
+          "average_precision": 0.9883890163914061
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.997890573914793,
+          "average_precision": 0.9993379138862307
+        }
+      }
+    },
+    {
+      "name": "ensemble_top3_families",
+      "members": [
+        "gmm_quantile_k6",
+        "conditional_robust_k10",
+        "mahalanobis_quantile_k10"
+      ],
+      "synthetic_macro_auroc": 0.9634690994752108,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.929404959509079,
+          "average_precision": 0.9787914984787476
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9631054775916704,
+          "average_precision": 0.989481091708225
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.997896861324883,
+          "average_precision": 0.9993828085952414
+        }
+      }
+    },
+    {
+      "name": "ensemble_top5_families",
+      "members": [
+        "gmm_quantile_k6",
+        "conditional_robust_k10",
+        "mahalanobis_quantile_k10",
+        "density_knn_standard_k30",
+        "lof_standard_k10"
+      ],
+      "synthetic_macro_auroc": 0.960146203242627,
+      "family_metrics": {
+        "dependency_shuffle": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9127024546048992,
+          "average_precision": 0.9730327114207347
+        },
+        "coordinate_shift": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.970424022936472,
+          "average_precision": 0.9913010352013624
+        },
+        "uniform_box": {
+          "n": 1410,
+          "n_anomaly": 1128,
+          "auroc": 0.9973121321865097,
+          "average_precision": 0.9991374995521135
+        }
+      }
+    }
+  ]
+}

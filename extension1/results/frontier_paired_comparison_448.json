@@ -1,0 +1,290 @@
+{
+  "domains": {
+    "hazelnut": {
+      "local": {
+        "n": 55,
+        "n_anomaly": 15,
+        "auroc": 1.0,
+        "average_precision": 1.0,
+        "alpha": 0.05,
+        "precision": 1.0,
+        "recall": 0.8666666666666667,
+        "f1": 0.9285714285714286,
+        "balanced_accuracy": 0.9333333333333333,
+        "confusion_matrix_tn_fp_fn_tp": [
+          40,
+          0,
+          2,
+          13
+        ]
+      },
+      "deepseek_flash": {
+        "n": 55,
+        "n_anomaly": 15,
+        "auroc": 0.9891666666666666,
+        "average_precision": 0.9704545454545455,
+        "alpha": 0.05,
+        "precision": 1.0,
+        "recall": 0.8666666666666667,
+        "f1": 0.9285714285714286,
+        "balanced_accuracy": 0.9333333333333333,
+        "confusion_matrix_tn_fp_fn_tp": [
+          40,
+          0,
+          2,
+          13
+        ]
+      },
+      "paired_difference_local_minus_api": {
+        "auroc": {
+          "point": 0.010833333333333361,
+          "ci95": [
+            0.0,
+            0.037520833333333295
+          ]
+        },
+        "average_precision": {
+          "point": 0.02954545454545454,
+          "ci95": [
+            0.0,
+            0.09169642857142866
+          ]
+        },
+        "f1": {
+          "point": 0.0,
+          "ci95": [
+            -0.11936339522546424,
+            0.11936339522546424
+          ]
+        },
+        "balanced_accuracy": {
+          "point": 0.0,
+          "ci95": [
+            -0.09999999999999998,
+            0.09999999999999998
+          ]
+        }
+      },
+      "n_pairs": 55,
+      "same_reference_local": {
+        "n": 55,
+        "n_anomaly": 15,
+        "auroc": 0.85,
+        "average_precision": 0.7136362414535788,
+        "alpha": 0.05,
+        "precision": 0.8571428571428571,
+        "recall": 0.4,
+        "f1": 0.5454545454545454,
+        "balanced_accuracy": 0.6875,
+        "confusion_matrix_tn_fp_fn_tp": [
+          39,
+          1,
+          9,
+          6
+        ]
+      }
+    },
+    "zipper": {
+      "local": {
+        "n": 47,
+        "n_anomaly": 15,
+        "auroc": 0.9958333333333333,
+        "average_precision": 0.9921568627450981,
+        "alpha": 0.05,
+        "precision": 0.8823529411764706,
+        "recall": 1.0,
+        "f1": 0.9375,
+        "balanced_accuracy": 0.96875,
+        "confusion_matrix_tn_fp_fn_tp": [
+          30,
+          2,
+          0,
+          15
+        ]
+      },
+      "deepseek_flash": {
+        "n": 47,
+        "n_anomaly": 15,
+        "auroc": 0.98125,
+        "average_precision": 0.9633716475095785,
+        "alpha": 0.05,
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1": 0.9333333333333333,
+        "balanced_accuracy": 0.9510416666666667,
+        "confusion_matrix_tn_fp_fn_tp": [
+          31,
+          1,
+          1,
+          14
+        ]
+      },
+      "paired_difference_local_minus_api": {
+        "auroc": {
+          "point": 0.014583333333333393,
+          "ci95": [
+            0.0,
+            0.047916666666666614
+          ]
+        },
+        "average_precision": {
+          "point": 0.02878521523551958,
+          "ci95": [
+            0.0,
+            0.08893481182795686
+          ]
+        },
+        "f1": {
+          "point": 0.004166666666666652,
+          "ci95": [
+            -0.08042732179078532,
+            0.1105990783410139
+          ]
+        },
+        "balanced_accuracy": {
+          "point": 0.017708333333333326,
+          "ci95": [
+            -0.046875,
+            0.09999999999999998
+          ]
+        }
+      },
+      "n_pairs": 47,
+      "same_reference_local": {
+        "n": 47,
+        "n_anomaly": 15,
+        "auroc": 0.9520833333333334,
+        "average_precision": 0.8871867296789897,
+        "alpha": 0.05,
+        "precision": 0.75,
+        "recall": 0.8,
+        "f1": 0.7741935483870968,
+        "balanced_accuracy": 0.8375,
+        "confusion_matrix_tn_fp_fn_tp": [
+          28,
+          4,
+          3,
+          12
+        ]
+      }
+    },
+    "thyroid": {
+      "local": {
+        "n": 1933,
+        "n_anomaly": 94,
+        "auroc": 0.9729501463561371,
+        "average_precision": 0.7220493692197204,
+        "alpha": 0.05,
+        "precision": 0.4063926940639269,
+        "recall": 0.9468085106382979,
+        "f1": 0.5686900958466453,
+        "balanced_accuracy": 0.9380589589624333,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1709,
+          130,
+          5,
+          89
+        ]
+      },
+      "deepseek_flash": {
+        "n": 1933,
+        "n_anomaly": 94,
+        "auroc": 0.9657364663959366,
+        "average_precision": 0.6099067604501198,
+        "alpha": 0.05,
+        "precision": 0.3953488372093023,
+        "recall": 0.9042553191489362,
+        "f1": 0.5501618122977346,
+        "balanced_accuracy": 0.9167823632177525,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1709,
+          130,
+          9,
+          85
+        ]
+      },
+      "paired_difference_local_minus_api": {
+        "auroc": {
+          "point": 0.007213679960200503,
+          "ci95": [
+            -0.000296472412157464,
+            0.015030066641213393
+          ]
+        },
+        "average_precision": {
+          "point": 0.11214260876960058,
+          "ci95": [
+            0.030496089743073454,
+            0.19712334462731249
+          ]
+        },
+        "f1": {
+          "point": 0.018528283548910673,
+          "ci95": [
+            -0.026435920647668296,
+            0.06442040679003767
+          ]
+        },
+        "balanced_accuracy": {
+          "point": 0.02127659574468077,
+          "ci95": [
+            -0.007106732960790487,
+            0.051016394201288784
+          ]
+        }
+      },
+      "n_pairs": 1933
+    }
+  },
+  "equal_domain_macro": {
+    "local": {
+      "auroc": 0.9895944932298235,
+      "average_precision": 0.9047354106549395,
+      "f1": 0.8115871748060246,
+      "balanced_accuracy": 0.9467140974319221
+    },
+    "deepseek_flash": {
+      "auroc": 0.9787177110208677,
+      "average_precision": 0.8479109844714147,
+      "f1": 0.8040221914008322,
+      "balanced_accuracy": 0.9337191210725843
+    }
+  },
+  "macro_difference_local_minus_api": {
+    "auroc": {
+      "point": 0.010876782208955826,
+      "ci95": [
+        0.001712143305122671,
+        0.025242362822455847
+      ]
+    },
+    "average_precision": {
+      "point": 0.05682442618352479,
+      "ci95": [
+        0.026005840807649755,
+        0.09495390959106928
+      ]
+    },
+    "f1": {
+      "point": 0.007564983405192405,
+      "ci95": [
+        -0.04013226655891741,
+        0.05898148430112857
+      ]
+    },
+    "balanced_accuracy": {
+      "point": 0.012994976359337884,
+      "ci95": [
+        -0.025368202767365084,
+        0.053813516502666775
+      ]
+    }
+  },
+  "image_size": 448,
+  "study_status": "exploratory resolution follow-up; initial local test already observed; architecture frozen from train development before API score aggregation",
+  "coverage": "all 2035 official test samples, matched by original sample ID",
+  "bootstrap": "1000 paired stratified empirical resamples per domain; fixed training and calibration; descriptive intervals",
+  "training_information": "local primary images use 140 normal references and train anomaly validation; API uses one normal reference; table local uses more normal records than API context",
+  "cost_upper_usd": 0.4305041999999926,
+  "scope": "This verifies performance against the tested current DeepSeek Flash API and the separately evaluated AnomalyVFM-CLIP; it does not certify superiority to every frontier model or all datasets."
+}

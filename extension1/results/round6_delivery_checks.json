@@ -1,0 +1,17 @@
+{
+  "api_pro_test_count": 1933,
+  "api_flash_test_count": 1933,
+  "normal_calibration_count_each": 282,
+  "matched_protocol_verified": true,
+  "shared_cost_upper_usd": 0.8297240599999925,
+  "within_authorized_cap": true,
+  "unit_tests_passed": 19,
+  "python_compileall_passed": true,
+  "pdf_pages": 5,
+  "pdf_layout_warnings": [],
+  "pdf_visual_review_passed": true,
+  "pdf_sha256": "3bbb61f6d7734c29ac00ab9b3524d38aac4c1fec8ed853102fedbc46d5766200",
+  "default_model_changed": false,
+  "broad_frontier_claim_proven": false,
+  "source_release_verification": "separate SHA-bound sidecar; baseline default inference sources and frozen results unchanged"
+}

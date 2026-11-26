@@ -1,0 +1,7 @@
+{
+  "same_selected_method": true,
+  "max_absolute_score_difference": 0.0,
+  "pvalues_identical": true,
+  "score_match": true,
+  "scope": "fresh tagged rerun of same algorithm and split; reproducibility check, not a new independent test"
+}

@@ -1,0 +1,90 @@
+{
+  "same_four_reference": {
+    "wide_resnet50_2_224_d256": {
+      "local": {
+        "auroc": 0.9797916666666666,
+        "average_precision": 0.9561789002191479,
+        "f1": 0.8035714285714286,
+        "balanced_accuracy": 0.8609375
+      },
+      "api": {
+        "auroc": 0.9921875,
+        "average_precision": 0.9700466853408031,
+        "f1": 0.930952380952381,
+        "balanced_accuracy": 0.9421875
+      }
+    },
+    "wide_resnet50_2_448_d256": {
+      "local": {
+        "auroc": 0.9960416666666667,
+        "average_precision": 0.9917728758169935,
+        "f1": 0.7869318181818181,
+        "balanced_accuracy": 0.8510416666666667
+      },
+      "api": {
+        "auroc": 0.9921875,
+        "average_precision": 0.9700466853408031,
+        "f1": 0.930952380952381,
+        "balanced_accuracy": 0.9421875
+      }
+    },
+    "dinov2_small_448_d384": {
+      "local": {
+        "auroc": 0.9991666666666666,
+        "average_precision": 0.9979166666666667,
+        "f1": 0.8741554054054055,
+        "balanced_accuracy": 0.9328125
+      },
+      "api": {
+        "auroc": 0.9921875,
+        "average_precision": 0.9700466853408031,
+        "f1": 0.930952380952381,
+        "balanced_accuracy": 0.9421875
+      }
+    }
+  },
+  "density_primary": {
+    "name": "gmm_quantile_k20",
+    "metrics": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9643943864033415,
+      "average_precision": 0.6898275291803635,
+      "alpha": 0.05,
+      "precision": 0.5208333333333334,
+      "recall": 0.7978723404255319,
+      "f1": 0.6302521008403361,
+      "balanced_accuracy": 0.8801759744542015,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1770,
+        69,
+        19,
+        75
+      ]
+    }
+  },
+  "example_classifier": {
+    "auroc": 0.9661115256904192,
+    "average_precision": 0.878340223665024,
+    "f1": 0.7758736537906601,
+    "balanced_accuracy": 0.928486033498008
+  },
+  "full_conformal": {
+    "wide_resnet50_2_448_d256": {
+      "auroc": 0.9886703718487152,
+      "average_precision": 0.9232305710187387,
+      "f1": 0.7799427647132015,
+      "balanced_accuracy": 0.9214906825710859
+    },
+    "dinov2_small_448_d384": {
+      "auroc": 0.9907537051820485,
+      "average_precision": 0.9273264315851876,
+      "f1": 0.7789743321658215,
+      "balanced_accuracy": 0.9294767936821969
+    }
+  },
+  "development_test_f1_rank_correlation_descriptive": 0.12820164773296266,
+  "primary_promoted": false,
+  "cost_upper_usd": 0.6482681399999926,
+  "all_new_api_calls": 0
+}

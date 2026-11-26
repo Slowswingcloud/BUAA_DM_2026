@@ -1,0 +1,41 @@
+{
+  "tests_passed": true,
+  "test_count": 15,
+  "main_pdf_pages_reviewed": 5,
+  "division_pdf_pages_reviewed": 1,
+  "layout_warnings": [],
+  "pdf_files": {
+    "extension1-report.pdf": {
+      "sha256": "7d33079b2747b4cccae52966b2a466d7399dd9f9db4e3a6a06cb895af26d4fcc",
+      "bytes": 995335
+    },
+    "division-of-work.pdf": {
+      "sha256": "23d12f99d3a6f9f1570ac48e793b7cdec2d1016a025adaf0a8b925bad39234ca",
+      "bytes": 504545
+    }
+  },
+  "crossfit_rebuild": true,
+  "dino_replay": true,
+  "cost_upper_usd": 0.6482681399999926,
+  "new_api_calls_this_round": 0,
+  "student_identities": "names provided; student IDs not provided; division remains a proposal",
+  "repository_link": "pending; no external publish authorized or performed",
+  "team_members": [
+    "吴本昭",
+    "张栩涛",
+    "朱胥锦"
+  ],
+  "visual_QA": "All five final report pages and the named division page visually reviewed; no clipping or missing characters",
+  "clean_archive_recovery": {
+    "archive_sha256": "3ff2ad374a9deac4c2b84073fc5f71d80d31c64e69adcf737affdee8e9d12ca3",
+    "fresh_source_archive_restore_passed": true,
+    "all2035_raw_input_decisions_match": true,
+    "maximum_fresh_cached_score_difference": 0.0014597773551940918,
+    "maximum_raw_image_score_difference": 0.0016248226165771484,
+    "scope": "same Python/GPU environment; frozen learned normal coreset locations restored; scores within predeclared tolerance, not bitwise equal from newly extracted features",
+    "initial_failed_greedy_reselection_attempt_retained": true,
+    "new_api_calls": 0,
+    "cost_upper_usd": 0.6482681399999926
+  },
+  "frozen_coreset_indices_published": true
+}

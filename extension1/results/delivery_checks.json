@@ -1,0 +1,8 @@
+{
+  "pages": 3,
+  "pdf_sha256": "520442ea7d811404dc2f5956adf7de50e8c1a5aa3af2e74b07a906ceb1d22689",
+  "required_metric_strings_present": true,
+  "secret_scan": "passed; no key values in generated text",
+  "visual_qa": "all three final page renders inspected; no clipped text; readable CJK and plots",
+  "layout_warnings": []
+}

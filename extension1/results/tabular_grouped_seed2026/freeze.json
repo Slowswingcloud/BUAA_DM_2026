@@ -1,0 +1,40 @@
+{
+  "selection": {
+    "name": "gmm_standard_k6",
+    "spec": {
+      "kind": "gmm",
+      "scale": "standard",
+      "k": 6
+    },
+    "synthetic_macro_auroc": 0.9640118686111726,
+    "family_metrics": {
+      "dependency_shuffle": {
+        "n": 1385,
+        "n_anomaly": 1108,
+        "auroc": 0.9301698184519542,
+        "average_precision": 0.9761103842726063
+      },
+      "coordinate_shift": {
+        "n": 1385,
+        "n_anomaly": 1108,
+        "auroc": 0.9640944101969269,
+        "average_precision": 0.9887428867264034
+      },
+      "uniform_box": {
+        "n": 1385,
+        "n_anomaly": 1108,
+        "auroc": 0.9977713771846367,
+        "average_precision": 0.9993530133721029
+      }
+    },
+    "seconds": 0.1886681000032695
+  },
+  "seed": 2026,
+  "split_hash": "7b426b0d45c998d9cce0dceccc0945144c18eb56851d52e43fbd7e21e8e786ac",
+  "selection_data": "normal training data plus three training-derived synthetic anomaly families",
+  "test_data_used": false,
+  "n_candidates": 64,
+  "split_policy": "identical feature rows grouped; independent calibration reserved for final threshold",
+  "implementation_sha256": "36072672111eded03b2bd313cbe01b7ceab2b520657ff912c887518abbc27557",
+  "freeze_hash": "f62b3f00193cb2dbf7ea3eca6ee89c921af7cf9dd39ee2339ea8548c2cd66819"
+}

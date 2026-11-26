@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "k": 3,
+  "installed": true,
+  "historical_results_unchanged": true,
+  "checks": [
+    {
+      "domain": "hazelnut",
+      "stage": "development",
+      "n": 80,
+      "scores_close": true,
+      "same_decisions": true,
+      "max_score_absolute_difference": 0.0
+    },
+    {
+      "domain": "hazelnut",
+      "stage": "holdout",
+      "n": 55,
+      "scores_close": true,
+      "same_decisions": true,
+      "max_score_absolute_difference": 0.0
+    },
+    {
+      "domain": "zipper",
+      "stage": "development",
+      "n": 80,
+      "scores_close": true,
+      "same_decisions": true,
+      "max_score_absolute_difference": 0.0
+    },
+    {
+      "domain": "zipper",
+      "stage": "holdout",
+      "n": 47,
+      "scores_close": true,
+      "same_decisions": true,
+      "max_score_absolute_difference": 0.0
+    },
+    {
+      "domain": "thyroid_knn",
+      "stage": "development",
+      "n": 3601,
+      "scores_close": true,
+      "same_decisions": true,
+      "max_score_absolute_difference": 0.0
+    },
+    {
+      "domain": "thyroid_knn",
+      "stage": "holdout",
+      "n": 1933,
+      "scores_close": true,
+      "same_decisions": true,
+      "max_score_absolute_difference": 0.0
+    },
+    {
+      "domain": "thyroid_gmm",
+      "stage": "development",
+      "n": 3601,
+      "scores_close": true,
+      "same_decisions": true,
+      "max_score_absolute_difference": 0.0
+    },
+    {
+      "domain": "thyroid_gmm",
+      "stage": "holdout",
+      "n": 1933,
+      "scores_close": true,
+      "same_decisions": true,
+      "max_score_absolute_difference": 0.0
+    }
+  ],
+  "plan_hash": "a76e77153298329b13d37f7d4249dcf748fe21eb6c7110dd5314dcccde16fede",
+  "input_metadata_full_digest": "2ac1bb372030e02e9aab1122c036ed95fffa64d7343ac4cfa7e6dfc4d9076f21",
+  "frozen_training_coreset_positions_used": true
+}

@@ -1,0 +1,21 @@
+{
+  "api_plan_hash": "ae7f29f17a80e111167657020b63b204acbc7b8674f6cc24fe865989e43de155",
+  "recipes": [
+    "wide_resnet50_2_224_d256",
+    "wide_resnet50_2_448_d256",
+    "dinov2_small_448_d384"
+  ],
+  "top_fraction": 0.01,
+  "memory": "all patches of exactly the four API reference images for each query; no other reference vectors",
+  "retrieval": "use frozen API query-to-reference list, without re-ranking or labels",
+  "hyperparameter_selection": "none; report every predeclared feature recipe; no test winner selected",
+  "status": "follow-up after original API and crossfit outcomes observed",
+  "manifest_digest": "f5c9f1102514f4f1721205d744d926db9f8ceec1d805dafa3711d90e58487b1b",
+  "cache_metadata_digests": {
+    "wide_resnet50_2_224_d256": "d2386f25fe9bb22f5da60a90c8c362750caca4bd9698baa798793c1cfde0c4e1",
+    "wide_resnet50_2_448_d256": "2ac1bb372030e02e9aab1122c036ed95fffa64d7343ac4cfa7e6dfc4d9076f21",
+    "dinov2_small_448_d384": "bb7892805892218a8de49a4ba8236785d333d8e1053f42c27c006ab41115d927"
+  },
+  "code_hash": "aa7e1309650d101787032fe7fd97447758639596167d6e3adf24f0f176997ba1",
+  "plan_hash": "10c0351d1c79609e52e077c7c71d95df6799591212ba32f3ec9823d31f3dbda6"
+}

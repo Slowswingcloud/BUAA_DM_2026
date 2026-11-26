@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "recipe": "dino",
+      "domain": "hazelnut",
+      "normal_and_anomaly_train_development_samples": 2,
+      "scores_close": true,
+      "same_decisions": true,
+      "expected_scores": [
+        0.14179852604866028,
+        2.3593647480010986
+      ],
+      "raw_input_scores": [
+        0.1430291086435318,
+        2.3602168560028076
+      ]
+    },
+    {
+      "recipe": "dino",
+      "domain": "zipper",
+      "normal_and_anomaly_train_development_samples": 2,
+      "scores_close": true,
+      "same_decisions": true,
+      "expected_scores": [
+        -1.0703736543655396,
+        3.628647565841675
+      ],
+      "raw_input_scores": [
+        -1.0716427564620972,
+        3.6289119720458984
+      ]
+    },
+    {
+      "recipe": "fusion_wrn0.25",
+      "domain": "hazelnut",
+      "normal_and_anomaly_train_development_samples": 2,
+      "scores_close": true,
+      "same_decisions": true,
+      "expected_scores": [
+        0.07646858767814585,
+        1.6392021117031603
+      ],
+      "raw_input_scores": [
+        0.07724716422876819,
+        1.6394387943230475
+      ]
+    },
+    {
+      "recipe": "fusion_wrn0.25",
+      "domain": "zipper",
+      "normal_and_anomaly_train_development_samples": 2,
+      "scores_close": true,
+      "same_decisions": true,
+      "expected_scores": [
+        -0.954015248901282,
+        2.326325102022329
+      ],
+      "raw_input_scores": [
+        -0.9547455813881842,
+        2.3263866113222123
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "domain": "zipper",
+  "plan_hash": "a76e77153298329b13d37f7d4249dcf748fe21eb6c7110dd5314dcccde16fede",
+  "development": {
+    "safe_2mean_alpha005": {
+      "n": 80,
+      "n_anomaly": 50,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.05,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix_tn_fp_fn_tp": [
+        30,
+        0,
+        0,
+        50
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 80,
+      "n_anomaly": 50,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.1,
+      "precision": 0.9803921568627451,
+      "recall": 1.0,
+      "f1": 0.9900990099009901,
+      "balanced_accuracy": 0.9833333333333334,
+      "confusion_matrix_tn_fp_fn_tp": [
+        29,
+        1,
+        0,
+        50
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 80,
+      "n_anomaly": 50,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.05,
+      "precision": 0.9803921568627451,
+      "recall": 1.0,
+      "f1": 0.9900990099009901,
+      "balanced_accuracy": 0.9833333333333334,
+      "confusion_matrix_tn_fp_fn_tp": [
+        29,
+        1,
+        0,
+        50
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 1.0,
+    "calibration_counts": [
+      57,
+      57,
+      56
+    ],
+    "minimum_possible_merged_p": 0.034684412179874974,
+    "detection_possible_at_alpha005": true,
+    "development_data": "reserved train normals + labelled train image anomalies / three train-derived synthetic table families"
+  },
+  "test_used_for_selection": false,
+  "freeze_hash": "374bf2475c825c600d57d42d521ad1a2f0609ef75864b88bff53acb723810d8b"
+}

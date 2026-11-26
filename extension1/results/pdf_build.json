@@ -1,0 +1,7 @@
+{
+  "pdf": "C:\\Users\\25580\\Desktop\\DM_2026_Dataset\\extension1\\report\\extension1-report.pdf",
+  "compiler": "D:\\LaTex\\texlive\\2023\\bin\\windows\\pdflatex.EXE",
+  "warnings": [],
+  "template": "provided course-report-template.zip styles, fonts and bibliography style",
+  "method": "pdfLaTeX + BibTeX + two pdfLaTeX passes; no shell escape"
+}

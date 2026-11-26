@@ -1,0 +1,86 @@
+# Credentials and local configuration
+.env
+.env.*
+*.local.env
+*.local.json
+!.env.example
+!.env.template
+!*.env.example
+!*.env.template
+
+# Original course datasets and archives (keep source PDFs and report documents)
+/*.zip
+/weather.csv
+/Cluster/
+/Image_Anomaly_Detection/
+/thyroid/
+/FinanceQA/
+/data/
+/datasets/
+/extension1/data/
+
+# Downloaded weights, feature caches and serialized fitted models
+/extension1/cache/
+/extension1/weights/
+*.partial
+*.partial.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.joblib
+*.pkl
+*.pickle
+
+# Python environments and tooling caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.conda/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+*.egg-info/
+build/
+dist/
+.coverage
+.coverage.*
+htmlcov/
+
+# Logs and temporary files; keep experiment JSON/JSONL and prediction NPZ files
+/extension1/logs/
+/extension1/results/.api-budget.lock
+/extension1/report/qa/
+/extension1/deliverables/
+/extension1/clean_rebuild_fixture/
+/extension1/report/latex/fonts/
+/extension1/report/latex/styles/
+/tmp/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# LaTeX build products; keep .tex/.bib sources and final PDF reports
+build-course-report/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# OS and editor-local metadata
+.DS_Store
+__MACOSX/
+Thumbs.db
+Desktop.ini
+.idea/

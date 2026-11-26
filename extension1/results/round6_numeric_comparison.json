@@ -1,0 +1,284 @@
+{
+  "n_pairs": 1933,
+  "domain": "thyroid numeric only",
+  "models": {
+    "local_k3": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9748533546214987,
+      "average_precision": 0.7849223271648836,
+      "alpha": 0.05,
+      "precision": 0.6259541984732825,
+      "recall": 0.8723404255319149,
+      "f1": 0.7288888888888889,
+      "balanced_accuracy": 0.9228477549084262,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1790,
+        49,
+        12,
+        82
+      ]
+    },
+    "pro_batch20": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9459089699536056,
+      "average_precision": 0.505926296696111,
+      "alpha": 0.05,
+      "precision": 0.46258503401360546,
+      "recall": 0.723404255319149,
+      "f1": 0.5643153526970954,
+      "balanced_accuracy": 0.8402230629504934,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1760,
+        79,
+        26,
+        68
+      ]
+    },
+    "flash_batch20": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9651290595027363,
+      "average_precision": 0.6165651330374669,
+      "alpha": 0.05,
+      "precision": 0.5689655172413793,
+      "recall": 0.7021276595744681,
+      "f1": 0.6285714285714286,
+      "balanced_accuracy": 0.8374694850346511,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1789,
+        50,
+        28,
+        66
+      ]
+    },
+    "flash_original_single": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9657364663959366,
+      "average_precision": 0.6099067604501198,
+      "alpha": 0.05,
+      "precision": 0.3953488372093023,
+      "recall": 0.9042553191489362,
+      "f1": 0.5501618122977346,
+      "balanced_accuracy": 0.9167823632177525,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1709,
+        130,
+        9,
+        85
+      ]
+    }
+  },
+  "paired_differences": {
+    "local_k3_minus_pro_batch20": {
+      "auroc": {
+        "point": 0.028944384667893064,
+        "ci95": [
+          0.014383395230988128,
+          0.04742502863489639
+        ]
+      },
+      "average_precision": {
+        "point": 0.27899603046877264,
+        "ci95": [
+          0.2027648950527562,
+          0.3507059239747377
+        ]
+      },
+      "f1": {
+        "point": 0.1645735361917935,
+        "ci95": [
+          0.10083682129984883,
+          0.2316133017529233
+        ]
+      },
+      "balanced_accuracy": {
+        "point": 0.08262469195793276,
+        "ci95": [
+          0.04088036398134975,
+          0.1270878888850322
+        ]
+      }
+    },
+    "local_k3_minus_flash_original_single": {
+      "auroc": {
+        "point": 0.009116888225562114,
+        "ci95": [
+          0.004398927492971582,
+          0.014690714194809922
+        ]
+      },
+      "average_precision": {
+        "point": 0.17501556671476381,
+        "ci95": [
+          0.12676635624352997,
+          0.22125484916413093
+        ]
+      },
+      "f1": {
+        "point": 0.17872707659115428,
+        "ci95": [
+          0.1319954135311431,
+          0.224858933258946
+        ]
+      },
+      "balanced_accuracy": {
+        "point": 0.0060653916906736605,
+        "ci95": [
+          -0.016183127393472423,
+          0.028548991704557308
+        ]
+      }
+    },
+    "pro_batch20_minus_flash_batch20": {
+      "auroc": {
+        "point": -0.01922008954913068,
+        "ci95": [
+          -0.03483550842849362,
+          -0.007367990235210996
+        ]
+      },
+      "average_precision": {
+        "point": -0.11063883634135585,
+        "ci95": [
+          -0.18342950053561075,
+          -0.029315318662963337
+        ]
+      },
+      "f1": {
+        "point": -0.06425607587433313,
+        "ci95": [
+          -0.13359327260881615,
+          0.007281492238799357
+        ]
+      },
+      "balanced_accuracy": {
+        "point": 0.002753577915842298,
+        "ci95": [
+          -0.05098848240833932,
+          0.05800837064547104
+        ]
+      }
+    },
+    "local_k3_minus_flash_batch20": {
+      "auroc": {
+        "point": 0.009724295118762383,
+        "ci95": [
+          0.00248125715872409,
+          0.016981939768375535
+        ]
+      },
+      "average_precision": {
+        "point": 0.1683571941274168,
+        "ci95": [
+          0.10887558991449667,
+          0.22622239953702541
+        ]
+      },
+      "f1": {
+        "point": 0.10031746031746036,
+        "ci95": [
+          0.03861307230064138,
+          0.16575442846987476
+        ]
+      },
+      "balanced_accuracy": {
+        "point": 0.08537826987377506,
+        "ci95": [
+          0.04785874608077932,
+          0.12587878761584112
+        ]
+      }
+    },
+    "flash_batch20_minus_flash_original_single": {
+      "auroc": {
+        "point": -0.0006074068932002685,
+        "ci95": [
+          -0.00597001434637239,
+          0.005321607487880711
+        ]
+      },
+      "average_precision": {
+        "point": 0.006658372587347028,
+        "ci95": [
+          -0.0541286159091374,
+          0.06681190008689891
+        ]
+      },
+      "f1": {
+        "point": 0.07840961627369392,
+        "ci95": [
+          0.006651495406268261,
+          0.1360594532580595
+        ]
+      },
+      "balanced_accuracy": {
+        "point": -0.0793128781831014,
+        "ci95": [
+          -0.12200888260270969,
+          -0.03865609778672496
+        ]
+      }
+    }
+  },
+  "flash_updated_multimodal_followup": {
+    "coverage": 2035,
+    "local_equal_domain_macro": {
+      "auroc": 0.9909233404293886,
+      "average_precision": 0.9269185534994057,
+      "f1": 0.8793265993265994,
+      "balanced_accuracy": 0.9586575849694755
+    },
+    "flash_equal_domain_macro": {
+      "auroc": 0.9831680198342454,
+      "average_precision": 0.852219501239691,
+      "f1": 0.8301587301587302,
+      "balanced_accuracy": 0.9072814950115503
+    },
+    "difference_local_minus_flash": {
+      "auroc": {
+        "point": 0.007755320595143167,
+        "ci95": [
+          0.0015980104049764677,
+          0.017988939048164374
+        ]
+      },
+      "average_precision": {
+        "point": 0.07469905225971463,
+        "ci95": [
+          0.041470575748033395,
+          0.11340416066567613
+        ]
+      },
+      "f1": {
+        "point": 0.049167869167869194,
+        "ci95": [
+          0.0011188264162977192,
+          0.10675872299214784
+        ]
+      },
+      "balanced_accuracy": {
+        "point": 0.0513760899579252,
+        "ci95": [
+          0.01594449934004759,
+          0.0958546648849398
+        ]
+      }
+    },
+    "scope": "Flash four-reference image answers reused; new Flash batch20 numeric answers. Same provider/model family, different per-modality prompts; exploratory protocol follow-up, not a new independent experiment or selected winner."
+  },
+  "plan_hashes": {
+    "pro": "06d87359fb508d9236a6ef3e648194d5b7ce4cd7992418cf1831bce5fb707e87",
+    "flash": "1c3abff837642eaace8f4801f990b5fcdefc0d4e12b0f8023b3711b4137ef2f6"
+  },
+  "shared_cost_upper_usd": 0.8297240599999925,
+  "bootstrap": "1000 paired class-stratified resamples; fixed training/calibration and batch responses; descriptive only. Correlation induced by API batches is not included in these intervals.",
+  "limits": [
+    "Pro has no vision; non-thinking budget setting is not its default/high-effort maximum capability.",
+    "Local has 1562 normal core rows; API prompt has32 normal references. Unequal information budget.",
+    "Original official outcomes were observed before this follow-up; no independent confirmatory claim.",
+    "Batch context can affect scores. No formal row-wise conformal guarantee or clinical interpretation."
+  ]
+}

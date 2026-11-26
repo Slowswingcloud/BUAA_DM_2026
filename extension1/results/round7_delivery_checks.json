@@ -1,0 +1,37 @@
+{
+  "api_full_official_sample_count": 2035,
+  "same32_numeric_test_count": 1933,
+  "same32_configurations": 12,
+  "fusion_configurations": 5,
+  "fusion_development_selected_weight": 0,
+  "unit_tests_passed": 24,
+  "unit_test_source_hashes": {
+    "test_api_budget.py": "2e6fcc5aa9ef612c072462af8521fb68b45a6df7897f90b33e952573dd7ab89a",
+    "test_batched_numeric.py": "6207a1a55549eb97b3bf7363c09efa048ee0d46f2dade9d36ded9e3990b40bf6",
+    "test_cache_provenance.py": "a5ce20dde59e68703a8344519f40c5e41f78141465ff2710223f113f85ebdf1a",
+    "test_crossfit.py": "93aab2f89079426c3113f4434be81885008c47fc8fa0a5e1781baae3673ea519",
+    "test_density_detectors.py": "e7de1b8b3970bb1e7c30c41fdd4a8f68c01a1f91ea7ac5d7c8e0563484307b89",
+    "test_evidence_fusion.py": "6ed040b55035fa626b03308cf7f16b23544aaee7db16379a42a6455dda32a44f",
+    "test_full_conformal.py": "781a3ec0dace3faa5c32a7129dca7f4b831b4d8d8ac94293d5c43f49953378b9",
+    "test_protocol.py": "da0e0022f5cdb8636d403ed0d0c70ec81a2e3033c519dbd0b13afd8966ad3968",
+    "test_shared_reference_numeric.py": "6a13ac891bfcd43e6fec283772a094b1ba50074c60ed80a5384685674058b2dc",
+    "test_thinking_numeric.py": "4000b9252357d2e3e025566199fa2ff9457e9c7b15139b0f0c87e0da5b6728b3"
+  },
+  "python_compileall_passed": true,
+  "pdf_pages": 5,
+  "pdf_layout_warnings": [],
+  "pdf_visual_review_passed": true,
+  "pdf_sha256": "8a8e768821730e7df8705196c09b092c3917e33068a6bfd01b5143414e9b5fe2",
+  "division_pdf_pages": 1,
+  "named_team_confirmed": [
+    "吴本昭",
+    "张栩涛",
+    "朱胥锦"
+  ],
+  "score_evidence_replay_passed": true,
+  "new_api_calls": 0,
+  "cost_upper_usd": 0.8297240599999925,
+  "default_model_changed": false,
+  "accepted_benchmark": "DeepSeek official API; explicit user confirmation2026-11-26",
+  "universal_sota_claim": false
+}

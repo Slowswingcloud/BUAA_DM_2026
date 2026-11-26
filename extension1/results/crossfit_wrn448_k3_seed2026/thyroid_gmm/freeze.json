@@ -1,0 +1,69 @@
+{
+  "domain": "thyroid_gmm",
+  "plan_hash": "a76e77153298329b13d37f7d4249dcf748fe21eb6c7110dd5314dcccde16fede",
+  "development": {
+    "safe_2mean_alpha005": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.972042296046258,
+      "average_precision": 0.9974305845659387,
+      "alpha": 0.05,
+      "precision": 0.9980974124809742,
+      "recall": 0.7891095066185319,
+      "f1": 0.8813844086021505,
+      "balanced_accuracy": 0.8855294825511432,
+      "confusion_matrix_tn_fp_fn_tp": [
+        272,
+        5,
+        701,
+        2623
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.972042296046258,
+      "average_precision": 0.9974305845659387,
+      "alpha": 0.1,
+      "precision": 0.9954703832752613,
+      "recall": 0.8595066185318893,
+      "f1": 0.9225056506296416,
+      "balanced_accuracy": 0.9062876052948254,
+      "confusion_matrix_tn_fp_fn_tp": [
+        264,
+        13,
+        467,
+        2857
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.972042296046258,
+      "average_precision": 0.9974305845659387,
+      "alpha": 0.05,
+      "precision": 0.9954703832752613,
+      "recall": 0.8595066185318893,
+      "f1": 0.9225056506296416,
+      "balanced_accuracy": 0.9062876052948254,
+      "confusion_matrix_tn_fp_fn_tp": [
+        264,
+        13,
+        467,
+        2857
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 0.9705793550461146,
+    "calibration_counts": [
+      522,
+      518,
+      522
+    ],
+    "minimum_possible_merged_p": 0.0038339160345371727,
+    "detection_possible_at_alpha005": true,
+    "development_data": "reserved train normals + labelled train image anomalies / three train-derived synthetic table families"
+  },
+  "test_used_for_selection": false,
+  "freeze_hash": "09769aa58d199b2efcad61925879976a823fa35249cf37364080aea41a297221"
+}

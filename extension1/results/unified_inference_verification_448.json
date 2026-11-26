@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "image_size": 448,
+  "checks": [
+    {
+      "domain": "hazelnut",
+      "source": "training development normal sample",
+      "expected_score": [
+        -0.2707309713040953
+      ],
+      "raw_input_score": [
+        -0.27045432150764814
+      ],
+      "close": true,
+      "decision_agrees": true
+    },
+    {
+      "domain": "zipper",
+      "source": "training development normal sample",
+      "expected_score": [
+        -0.3414533202778082
+      ],
+      "raw_input_score": [
+        -0.34129883325386473
+      ],
+      "close": true,
+      "decision_agrees": true
+    },
+    {
+      "domain": "thyroid",
+      "source": "three training development normal samples",
+      "close": true
+    }
+  ]
+}

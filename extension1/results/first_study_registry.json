@@ -1,0 +1,21 @@
+{
+  "utc_frozen": "2026-11-25T11:56:31Z",
+  "policy": "evaluate all registered methods; primary selections read from validation freeze records; no holdout-driven model selection",
+  "primary_table": "tabular_round2_seed2026",
+  "primary_image": "images_wide_resnet50_2_224_seed2026",
+  "image_backbone_selection": "training-labelled development validation; fixed normal-memory baselines also reported separately for each backbone",
+  "experiments": {
+    "tabular_grouped_seed2026": "f62b3f00193cb2dbf7ea3eca6ee89c921af7cf9dd39ee2339ea8548c2cd66819",
+    "tabular_grouped_seed2027": "5818b06a492564093d4692eb870c22b4b7aaa3112d708c7a4a709fbc9940e54e",
+    "tabular_grouped_seed2028": "f2b861a350e5965a9d07aa3fabbbe6e99b44d18785f06be63a6dde4ce0ba8e36",
+    "tabular_round2_seed2026": "88131ed02b7d622bc4efa8f82a7bc16a89de9c92125a5e159e44eb44c9add710",
+    "tabular_round2_seed2027": "9621e0a6f7e9efbebbc57fd7791816bbd9dae1d0bac66f93f80edf43637cb6e0",
+    "tabular_round2_seed2028": "3aabcd62c4acc02644c247957380c51aab25e835e552bcfcdf8ea59492e2c53f",
+    "images_resnet18_224_seed2026/hazelnut": "b088a9068a8902f93372824b06c87411c71449416aca9ccdbb0187ae294c7d80",
+    "images_resnet18_224_seed2026/zipper": "7db3c957b1576103075bff7a2f29aa43c0a20edd2641f0f536ae00f73b977fa7",
+    "images_wide_resnet50_2_224_seed2026/hazelnut": "b7337835cdfe9acdfe670b105f24c5a90b94750495ed1b4a3a529b424a02e7ab",
+    "images_wide_resnet50_2_224_seed2026/zipper": "ac5a2424b95ed79095a68823df16b78b49c9a3ddcb100321140d36488f624c38"
+  },
+  "generative_MLLM_comparison": "pending; AnomalyVFM is an anomaly-specialist foundation-model comparator, not a generative MLLM",
+  "registry_hash": "6785361fc04d5f5710b7eaa2c653df0615603d674016bd80dd0dfbe65295f821"
+}

@@ -1,0 +1,314 @@
+{
+  "plan_hash": "874bb7aad675bf3c5cbd9b7d36aaac3b2bfa16545f1430ff043050ce9f57ec4e",
+  "selected_api_weight": 0.0,
+  "results": {
+    "0.0": {
+      "domains": {
+        "hazelnut": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104,
+          "balanced_accuracy": 0.9666666666666667,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            0,
+            1,
+            14
+          ]
+        },
+        "zipper": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 0.9979166666666667,
+          "average_precision": 0.9958333333333333,
+          "alpha": 0.05,
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1": 0.9375,
+          "balanced_accuracy": 0.96875,
+          "confusion_matrix_tn_fp_fn_tp": [
+            30,
+            2,
+            0,
+            15
+          ]
+        },
+        "thyroid": {
+          "n": 1933,
+          "n_anomaly": 94,
+          "auroc": 0.971058507745884,
+          "average_precision": 0.7689749908756256,
+          "alpha": 0.05,
+          "precision": 0.46524064171123,
+          "recall": 0.925531914893617,
+          "f1": 0.6192170818505338,
+          "balanced_accuracy": 0.9355772679416426,
+          "confusion_matrix_tn_fp_fn_tp": [
+            1739,
+            100,
+            7,
+            87
+          ]
+        }
+      },
+      "macro": {
+        "auroc": 0.9896583914708502,
+        "average_precision": 0.9216027747363196,
+        "f1": 0.8407447744099481,
+        "balanced_accuracy": 0.9569979782027698
+      }
+    },
+    "0.25": {
+      "domains": {
+        "hazelnut": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            0,
+            0,
+            15
+          ]
+        },
+        "zipper": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 0.9958333333333333,
+          "average_precision": 0.9913888888888889,
+          "alpha": 0.05,
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1": 0.9375,
+          "balanced_accuracy": 0.96875,
+          "confusion_matrix_tn_fp_fn_tp": [
+            30,
+            2,
+            0,
+            15
+          ]
+        },
+        "thyroid": {
+          "n": 1933,
+          "n_anomaly": 94,
+          "auroc": 0.9728980829081485,
+          "average_precision": 0.775714596667583,
+          "alpha": 0.05,
+          "precision": 0.5178571428571429,
+          "recall": 0.925531914893617,
+          "f1": 0.6641221374045801,
+          "balanced_accuracy": 0.9407431189476241,
+          "confusion_matrix_tn_fp_fn_tp": [
+            1758,
+            81,
+            7,
+            87
+          ]
+        }
+      },
+      "macro": {
+        "auroc": 0.9895771387471606,
+        "average_precision": 0.922367828518824,
+        "f1": 0.86720737913486,
+        "balanced_accuracy": 0.969831039649208
+      }
+    },
+    "0.5": {
+      "domains": {
+        "hazelnut": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            0,
+            0,
+            15
+          ]
+        },
+        "zipper": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 0.9958333333333333,
+          "average_precision": 0.9913888888888889,
+          "alpha": 0.05,
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.967741935483871,
+          "balanced_accuracy": 0.984375,
+          "confusion_matrix_tn_fp_fn_tp": [
+            31,
+            1,
+            0,
+            15
+          ]
+        },
+        "thyroid": {
+          "n": 1933,
+          "n_anomaly": 94,
+          "auroc": 0.9740434787638983,
+          "average_precision": 0.7808647741710598,
+          "alpha": 0.05,
+          "precision": 0.5304878048780488,
+          "recall": 0.925531914893617,
+          "f1": 0.6744186046511628,
+          "balanced_accuracy": 0.9418306665278308,
+          "confusion_matrix_tn_fp_fn_tp": [
+            1762,
+            77,
+            7,
+            87
+          ]
+        }
+      },
+      "macro": {
+        "auroc": 0.9899589373657438,
+        "average_precision": 0.9240845543533163,
+        "f1": 0.8807201800450112,
+        "balanced_accuracy": 0.9754018888426103
+      }
+    },
+    "0.75": {
+      "domains": {
+        "hazelnut": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            0,
+            0,
+            15
+          ]
+        },
+        "zipper": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 0.9958333333333333,
+          "average_precision": 0.9913888888888889,
+          "alpha": 0.05,
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1": 0.9333333333333333,
+          "balanced_accuracy": 0.9510416666666667,
+          "confusion_matrix_tn_fp_fn_tp": [
+            31,
+            1,
+            1,
+            14
+          ]
+        },
+        "thyroid": {
+          "n": 1933,
+          "n_anomaly": 94,
+          "auroc": 0.9740781877292237,
+          "average_precision": 0.783248595678173,
+          "alpha": 0.05,
+          "precision": 0.5496688741721855,
+          "recall": 0.8829787234042553,
+          "f1": 0.6775510204081633,
+          "balanced_accuracy": 0.9230010528386149,
+          "confusion_matrix_tn_fp_fn_tp": [
+            1771,
+            68,
+            11,
+            83
+          ]
+        }
+      },
+      "macro": {
+        "auroc": 0.9899705070208524,
+        "average_precision": 0.9248791615223539,
+        "f1": 0.8702947845804988,
+        "balanced_accuracy": 0.9580142398350939
+      }
+    },
+    "1.0": {
+      "domains": {
+        "hazelnut": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1": 0.9285714285714286,
+          "balanced_accuracy": 0.9333333333333333,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            0,
+            2,
+            13
+          ]
+        },
+        "zipper": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 0.984375,
+          "average_precision": 0.9400933706816061,
+          "alpha": 0.05,
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1": 0.9333333333333333,
+          "balanced_accuracy": 0.9510416666666667,
+          "confusion_matrix_tn_fp_fn_tp": [
+            31,
+            1,
+            1,
+            14
+          ]
+        },
+        "thyroid": {
+          "n": 1933,
+          "n_anomaly": 94,
+          "auroc": 0.9651290595027363,
+          "average_precision": 0.6165651330374669,
+          "alpha": 0.05,
+          "precision": 0.5689655172413793,
+          "recall": 0.7021276595744681,
+          "f1": 0.6285714285714286,
+          "balanced_accuracy": 0.8374694850346511,
+          "confusion_matrix_tn_fp_fn_tp": [
+            1789,
+            50,
+            28,
+            66
+          ]
+        }
+      },
+      "macro": {
+        "auroc": 0.9831680198342454,
+        "average_precision": 0.852219501239691,
+        "f1": 0.8301587301587302,
+        "balanced_accuracy": 0.9072814950115503
+      }
+    }
+  },
+  "coverage": 2035,
+  "api_calls": 0,
+  "interpretation": "This local140/1280 normal-fit fusion is distinct from current170/1562 K3 default. Shared normal calibration is disjoint from fitting; score normalization and shared weight use training development only. Historical exploration still limits confirmatory claims."
+}

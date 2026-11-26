@@ -1,0 +1,19 @@
+{
+  "secret_value_findings": [],
+  "text_files_scanned": 242,
+  "api_full_coverage": true,
+  "new_image_generation_attempts": 206,
+  "new_image_successes": 202,
+  "new_image_failures_charged": 4,
+  "unchanged_table_outputs_reused": 2225,
+  "shared_cost_upper_usd": 0.6482681399999926,
+  "crossfit_raw_inference": true,
+  "dino_raw_inference": true,
+  "unit_tests": true,
+  "pdf_sha256": "8c1dee56d2b808013aeb474f82a81d84aab81c178fe67769e5de9fea92b3e13c",
+  "pdf_pages_visually_reviewed": 4,
+  "pdf_layout_warnings": [],
+  "pdf_visual_qa": "All final four page PNGs reviewed: no clipping, overlapping or missing characters",
+  "latest_docs_include_partition_and_dino_ablation": true,
+  "code_compile_check": true
+}

@@ -1,0 +1,14 @@
+{
+  "model": "deepseek-flash",
+  "plan_hash": "dc4e1baf5b9638dce93a5c82733650b2f5dc7d78ffae0c4a162e5620f99da79d",
+  "generation_calls": 0,
+  "tasks": {
+    "development": 50,
+    "calibration": 342,
+    "holdout": 2035
+  },
+  "budget_cap_usd": 1.0,
+  "global_upper_spend_usd": 0.4305041999999926,
+  "new_image_calls": 202,
+  "cost_accounting": "one shared account budget across experiment folders; no keys logged"
+}

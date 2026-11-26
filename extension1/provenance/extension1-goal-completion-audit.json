@@ -1,0 +1,200 @@
+{
+  "user_confirmed_benchmark": {
+    "date": "2026-11-26",
+    "source": "explicit user reply in this conversation",
+    "question": "目前已完成你提供的 DeepSeek 官方 API 全量对照，本地三域宏 AUROC/F1 更高。你希望达到前沿主流水平的验收以该实测对照为准，还是还需指定其他旗舰模型进行比较？",
+    "answer": "以 DeepSeek 官方 API 实测为准",
+    "accepted_scope": "provided course datasets, full same-sample official DeepSeek API comparison; preserves exploration and information-budget limitations",
+    "api_cumulative_cap_usd": 1.0,
+    "external_repository_publication_authorized": false
+  },
+  "requirements": [
+    {
+      "requirement": "任务分析与统一框架",
+      "verified": true,
+      "evidence": [
+        {
+          "path": "docs/design.md",
+          "sha256": "b301d575e38ade86348643aabdde17add6c25da77efc5ead91087ac2fda41963"
+        },
+        {
+          "path": "docs/protocol.md",
+          "sha256": "aeb96ba1f7162ff71edf2c607637f2abb4548be85020d2b914e7980d0d085691"
+        },
+        {
+          "path": "scripts/unified_crossfit_detector.py",
+          "sha256": "dc7a17e96e26112fff970ca5911a05dc1857f85a4ec50d3335bca7a39650b847"
+        }
+      ]
+    },
+    {
+      "requirement": "检索适用方法家族及可行性边界",
+      "verified": true,
+      "evidence": [
+        {
+          "path": "docs/research.md",
+          "sha256": "9ae19821c51fc2ca5c544093a437d861cd916f67d65421b77328811efc82c5ab"
+        }
+      ]
+    },
+    {
+      "requirement": "组合与启发式实现",
+      "verified": true,
+      "evidence": [
+        {
+          "path": "scripts/detectors.py",
+          "sha256": "a21f954eff2debbb3ae84b175ee409be47995987dd9fc356c7a3f85e602172e7"
+        },
+        {
+          "path": "scripts/patch_memory.py",
+          "sha256": "2857c84f16ec25d00faa4b15a1ff7fbb5d0c9a649e355dc1edaf4e419da33770"
+        },
+        {
+          "path": "scripts/run_crossfit.py",
+          "sha256": "da65c6a53815417d47d5ab9124e758ff7b4b4ff820f217b7dbccb5c5ecbde63c"
+        },
+        {
+          "path": "scripts/run_dino_crossfit.py",
+          "sha256": "79e1a47f56c0fd91571d77fe10e2deec5724e3892c8969179f2707fc4d4f9b8f"
+        },
+        {
+          "path": "scripts/run_api_local_fusion.py",
+          "sha256": "92be54976dee770e28c11d773650e7baf7ea2614bb2bdd2460514c95771dbe3e"
+        }
+      ]
+    },
+    {
+      "requirement": "提供数据集的完整测试",
+      "verified": true,
+      "evidence": [
+        {
+          "path": "results/data_audit.json",
+          "sha256": "e881e611a7f9761ae9a6c91919dabe45412029fecbd0a62d061aebb076f54b8f"
+        },
+        {
+          "path": "results/crossfit_wrn448_k3_seed2026/thyroid_knn/holdout_predictions.npz",
+          "sha256": "f7b9d4e51256e856ed9f080c2244d1d4b4979b37d404f9981d6fc47460881c9f"
+        },
+        {
+          "path": "results/round6_numeric_comparison.json",
+          "sha256": "21d492e2ec0baae4d85a1c14d5de900bd574522ecda751fc50a0e9777480f1cc"
+        }
+      ]
+    },
+    {
+      "requirement": "依据结果多轮迭代并保留失败",
+      "verified": true,
+      "evidence": [
+        {
+          "path": "docs/lab-notebook.md",
+          "sha256": "6708bb058bf7a9450fb33467c7a9b8a96c1acb626b1166c93f09b7b627c6b362"
+        },
+        {
+          "path": "docs/round4-results.md",
+          "sha256": "20840b3304d20a28f45f97d26fed05e1a6a4a8ccce0f48151026eab42070ef3a"
+        },
+        {
+          "path": "docs/round5-results.md",
+          "sha256": "f5616194d29165f1a925dcb674a7563b76db31a01d4160cf89363a6bd423c675"
+        },
+        {
+          "path": "docs/round6-api-followup.md",
+          "sha256": "9c7ce5f3edf5b74ba59af7cc536dc019e113e5fb425e818e304d800473da6e16"
+        },
+        {
+          "path": "docs/round7-reference-fusion.md",
+          "sha256": "991d7b3fed9ebcd8f87ff895227b3567d5c5a7328a08b53890ce985245c510c7"
+        }
+      ]
+    },
+    {
+      "requirement": "达到用户确认的DeepSeek实测标准",
+      "verified": true,
+      "evidence": [
+        {
+          "path": "results/user_acceptance.json",
+          "sha256": "9a685693beccf1b52f782057a4b1b874f59f1acbf710240fe35c25b7079d3c50"
+        },
+        {
+          "path": "results/round6_numeric_comparison.json",
+          "sha256": "21d492e2ec0baae4d85a1c14d5de900bd574522ecda751fc50a0e9777480f1cc"
+        }
+      ]
+    },
+    {
+      "requirement": "维护过程文档并解释最终结果",
+      "verified": true,
+      "evidence": [
+        {
+          "path": "docs/current-results.md",
+          "sha256": "2de6f0f727efc9514b092b7ebc4d1a1906d5edd4bc0a9d63595f8984db1dccab"
+        },
+        {
+          "path": "docs/submission-readiness.md",
+          "sha256": "481ee855d4d0f78041953db8612f56b8e5f4bf5174b82976fbe81bee711954b6"
+        },
+        {
+          "path": "report/extension1-report.pdf",
+          "sha256": "8a8e768821730e7df8705196c09b092c3917e33068a6bfd01b5143414e9b5fe2"
+        }
+      ]
+    },
+    {
+      "requirement": "三人建议分工",
+      "verified": true,
+      "evidence": [
+        {
+          "path": "report/division-of-work.pdf",
+          "sha256": "23d12f99d3a6f9f1570ac48e793b7cdec2d1016a025adaf0a8b925bad39234ca"
+        }
+      ]
+    },
+    {
+      "requirement": "复现与预算约束",
+      "verified": true,
+      "evidence": [
+        {
+          "path": "results/round7_delivery_checks.json",
+          "sha256": "9246884cfb029656797a36955425821cd35fec0cc7548070a577a9f40f0227f7"
+        },
+        {
+          "path": "scripts/api_budget.py",
+          "sha256": "154ec332d639dbfd0b219c6a40864bb006aa6f5a63248d18a04d2c4fdca3273d"
+        },
+        {
+          "path": "scripts/replay_evidence_fusion.py",
+          "sha256": "457a9bf217f59e26aa3518f7c9ae7d9bb9815f2fab9562bbd48e0ea471d349e6"
+        }
+      ]
+    }
+  ],
+  "local_equal_domain_macro": {
+    "auroc": 0.9909233404293886,
+    "average_precision": 0.9269185534994057,
+    "f1": 0.8793265993265994,
+    "balanced_accuracy": 0.9586575849694755
+  },
+  "deepseek_flash_equal_domain_macro": {
+    "auroc": 0.9831680198342454,
+    "average_precision": 0.852219501239691,
+    "f1": 0.8301587301587302,
+    "balanced_accuracy": 0.9072814950115503
+  },
+  "official_pairs": 2035,
+  "research_acceptance_met": true,
+  "api_cost_upper_usd": 0.8297240599999925,
+  "method_search_scope": "Systematic feasible method-family survey with primary sources, implementations and explicit deferred/inapplicable routes; not mathematical exhaustion of every algorithm combination.",
+  "limits": [
+    "Unequal normal reference budgets in the full-data comparison; same-reference image/numeric checks reported separately.",
+    "Repeated official-test exploration; intervals conditional on fixed fitting/calibration, not independent confirmatory validation.",
+    "No universal SOTA or untested provider claims. Non-selected higher-score candidates remain exploratory."
+  ],
+  "course_formal_submission_pending": [
+    "Team repository URL and publication destination; no external repository created or pushed.",
+    "Student IDs if required, and actual contribution confirmation."
+  ],
+  "research_goal_scope": "Extension1 design, research, implemented iterations, experiments, documentation and accepted DeepSeek task-level comparison; course upload/publication remains a team submission step.",
+  "release_certificate": "deliverables/extension1-review-package-round7.verification.json",
+  "final_archive_sha256": "7bc7c787c0dfb914248feeec7bdce28d41f6ce4075887ab1c47b033f851bdcb9",
+  "release_verified": true
+}

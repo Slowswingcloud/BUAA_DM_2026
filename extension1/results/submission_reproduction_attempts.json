@@ -1,0 +1,20 @@
+{
+  "attempts": [
+    {
+      "tag": "delivery_v1",
+      "status": "failed_before_fix",
+      "reason": "small GPU encoder rounding amplified by greedy coreset reselection",
+      "first8_feature_max_absolute_difference": 0.001953125,
+      "development_score_max_absolute_difference": 0.1392902135848999,
+      "hazelnut_holdout_changed_decisions": 1
+    },
+    {
+      "tag": "delivery_v1_frozen_positions",
+      "status": "passed_rebuild_gate",
+      "restoration": "original learned training coreset positions",
+      "maximum_score_difference": 0.0014597773551940918,
+      "all_development_and_holdout_decisions_identical": true
+    }
+  ],
+  "independent_new_performance_study": false
+}

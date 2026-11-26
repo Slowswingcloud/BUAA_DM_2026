@@ -1,0 +1,28 @@
+{
+  "hazelnut": {
+    "selected": "patch_kcenter_top0.05",
+    "normal_only": "patch_kcenter_top0.01",
+    "best_validation": {
+      "name": "patch_kcenter_top0.05",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 1.0,
+        "average_precision": 1.0
+      }
+    }
+  },
+  "zipper": {
+    "selected": "fusion_local_weight0.75",
+    "normal_only": "patch_kcenter_top0.01",
+    "best_validation": {
+      "name": "fusion_local_weight0.75",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 1.0,
+        "average_precision": 1.0
+      }
+    }
+  }
+}

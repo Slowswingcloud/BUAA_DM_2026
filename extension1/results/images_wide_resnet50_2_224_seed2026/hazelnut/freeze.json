@@ -1,0 +1,178 @@
+{
+  "domain": "hazelnut",
+  "backbone": "wide_resnet50_2",
+  "image_size": 224,
+  "seed": 2026,
+  "selected_labelled_validation": "patch_kcenter_top0.05",
+  "normal_only": "patch_kcenter_top0.01",
+  "validation_results": [
+    {
+      "name": "patch_kcenter_top0.05",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 1.0,
+        "average_precision": 1.0
+      }
+    },
+    {
+      "name": "fusion_local_weight0.75",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9993333333333333,
+        "average_precision": 0.9996078431372549
+      }
+    },
+    {
+      "name": "patch_kcenter_top0.01",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9986666666666667,
+        "average_precision": 0.9992078431372549
+      }
+    },
+    {
+      "name": "patch_kcenter_top0",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9973333333333334,
+        "average_precision": 0.9984226059654631
+      }
+    },
+    {
+      "name": "patch_kcenter_top0.1",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9973333333333334,
+        "average_precision": 0.9984226059654631
+      }
+    },
+    {
+      "name": "patch_random_top0.01",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9946666666666667,
+        "average_precision": 0.9967827800727398
+      }
+    },
+    {
+      "name": "patch_random_top0.05",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9946666666666667,
+        "average_precision": 0.9967011803307626
+      }
+    },
+    {
+      "name": "patch_random_top0",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9933333333333334,
+        "average_precision": 0.995988929618512
+      }
+    },
+    {
+      "name": "patch_random_top0.1",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9913333333333334,
+        "average_precision": 0.9949958479413967
+      }
+    },
+    {
+      "name": "fusion_local_weight0.5",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9866666666666667,
+        "average_precision": 0.9923408054341938
+      }
+    },
+    {
+      "name": "fusion_local_weight0.25",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.948,
+        "average_precision": 0.9697394921797785
+      }
+    },
+    {
+      "name": "global_knn",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.8426666666666667,
+        "average_precision": 0.8966069544569595
+      }
+    },
+    {
+      "name": "global_density_knn",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.8346666666666667,
+        "average_precision": 0.9002309990870203
+      }
+    },
+    {
+      "name": "global_lof",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.8253333333333334,
+        "average_precision": 0.8872404891916708
+      }
+    },
+    {
+      "name": "global_mahalanobis",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.8133333333333334,
+        "average_precision": 0.8848812124685387
+      }
+    },
+    {
+      "name": "global_ocsvm",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.8006666666666666,
+        "average_precision": 0.8815193421517011
+      }
+    },
+    {
+      "name": "global_iforest",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.7906666666666666,
+        "average_precision": 0.8710702437420039
+      }
+    },
+    {
+      "name": "global_gmm",
+      "validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.7633333333333333,
+        "average_precision": 0.8469977953631964
+      }
+    }
+  ],
+  "selection_uses_train_abnormal_labels": true,
+  "test_data_used": false,
+  "split_hash": "b3f229087dedc371660c9163f04855f911fdd523af2e6960373d2d24fb5c896c",
+  "seconds": 2.090401399997063,
+  "implementation_sha256": "d104e796ca772697403cf5bdee861cc5a61de014bbaff98b12926e7358cfec00",
+  "freeze_hash": "b7337835cdfe9acdfe670b105f24c5a90b94750495ed1b4a3a529b424a02e7ab"
+}

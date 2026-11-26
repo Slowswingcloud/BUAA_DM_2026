@@ -1,0 +1,55 @@
+{
+  "archive_sha256": "7bc7c787c0dfb914248feeec7bdce28d41f6ce4075887ab1c47b033f851bdcb9",
+  "baseline_sha256": "3ff2ad374a9deac4c2b84073fc5f71d80d31c64e69adcf737affdee8e9d12ca3",
+  "zip_crc_verified": true,
+  "existing_default_inference_sources_and_frozen_results_byte_identical": true,
+  "changed_baseline_entries": [
+    "extension1/docs/api-comparison.md",
+    "extension1/docs/current-results.md",
+    "extension1/docs/lab-notebook.md",
+    "extension1/docs/research.md",
+    "extension1/docs/submission-readiness.md",
+    "extension1/README.md",
+    "extension1/report/extension1-report.pdf",
+    "extension1/report/latex/extension1-report.tex",
+    "extension1/results/events.jsonl",
+    "extension1/results/round5_delivery_checks.json",
+    "extension1/scripts/build_pdf_report.py",
+    "extension1/scripts/package_submission.py"
+  ],
+  "new_clean_gpu_restore_performed": false,
+  "default_restore_evidence": "Unchanged default code, frozen selection/results and requirements relative to SHA-bound clean-restored baseline; new work only adds API experiments and updates report/packaging.",
+  "api_full_coverage": {
+    "pro": {
+      "test": 1933,
+      "normal_calibration": 282,
+      "metrics_recomputed": true
+    },
+    "flash": {
+      "test": 1933,
+      "normal_calibration": 282,
+      "metrics_recomputed": true
+    }
+  },
+  "matched_pro_flash_protocol_verified": true,
+  "accepted_deepseek_full2035_comparison_met": true,
+  "recomputed_equal_domain_macro": {
+    "local": {
+      "auroc": 0.9909233404293886,
+      "average_precision": 0.9269185534994057,
+      "f1": 0.8793265993265994,
+      "balanced_accuracy": 0.9586575849694755
+    },
+    "flash": {
+      "auroc": 0.9831680198342454,
+      "average_precision": 0.852219501239691,
+      "f1": 0.8301587301587302,
+      "balanced_accuracy": 0.9072814950115503
+    }
+  },
+  "same32_all12_prediction_metrics_verified": true,
+  "fusion_all5_weights_and2035_score_replay_verified": true,
+  "delivered_budget_receipts_sum_usd": 0.8297240599999929,
+  "shared_budget_receipts_complete": true,
+  "scope": "Does not extend the original same-environment clean GPU restoration claim to all hardware, or to non-default exploratory detectors."
+}

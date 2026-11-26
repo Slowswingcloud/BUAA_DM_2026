@@ -1,0 +1,47 @@
+{
+  "model_id": "MaticFuc/anomalyvfm_clip",
+  "revision": "557839ccb972b5d4fc7982ef6d9e129b1d1e6913",
+  "stage": "holdout",
+  "domains": {
+    "hazelnut": {
+      "n": 55,
+      "n_anomaly": 15,
+      "auroc": 0.8458333333333333,
+      "average_precision": 0.734522417153996,
+      "alpha": 0.05,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "confusion_matrix_tn_fp_fn_tp": [
+        40,
+        0,
+        15,
+        0
+      ]
+    },
+    "zipper": {
+      "n": 47,
+      "n_anomaly": 15,
+      "auroc": 0.8677083333333334,
+      "average_precision": 0.7942700077700078,
+      "alpha": 0.05,
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1": 0.5714285714285714,
+      "balanced_accuracy": 0.7,
+      "confusion_matrix_tn_fp_fn_tp": [
+        32,
+        0,
+        9,
+        6
+      ]
+    }
+  },
+  "input_size": 672,
+  "dtype": "FP32 checkpoint weights; bfloat16 autocast",
+  "seconds": 18.640112499997485,
+  "all_checkpoint_keys_loaded": true,
+  "provenance_digest": "dc6bd2acf5e6736059f20d61f556c49c84783986e4c7422211ef228953462abc",
+  "score_definition": "official predictor(summary).sigmoid; decoder mask max is descriptive only"
+}

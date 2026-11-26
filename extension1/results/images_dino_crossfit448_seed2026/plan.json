@@ -1,0 +1,23 @@
+{
+  "source_plan_hash": "a76e77153298329b13d37f7d4249dcf748fe21eb6c7110dd5314dcccde16fede",
+  "dino_metadata_digest": "bb7892805892218a8de49a4ba8236785d333d8e1053f42c27c006ab41115d927",
+  "candidates": [
+    "wrn_baseline",
+    "dino",
+    "fusion_wrn0.25",
+    "fusion_wrn0.5",
+    "fusion_wrn0.75"
+  ],
+  "k": 3,
+  "seed": 2026,
+  "same_folds_as_wrn": true,
+  "patch_memory": "2048 kcenter; nearest neighbour; top fraction .01",
+  "selection": "single common image recipe by mean train-development balanced accuracy over two image domains; ties retain registered candidate order",
+  "fusion_normalization": "asinh using reserved development NORMAL median/IQR; fold calibration remains separate from this normalization",
+  "decision": "2mean fold p values; alpha.05; same original table k3 knn unchanged",
+  "selection_uses_train_image_anomaly_labels": true,
+  "test_used_for_selection": false,
+  "status": "exploratory after WRN crossfit official test observed; no independent test claim",
+  "implementation_hash": "d522241431f8cf15a30d825cf9129f7b40b9ed1bca68773a2b10a13e0d765c69",
+  "plan_hash": "4c92f178a0b7f9639db6b21a150677ade95c0075410eefab65ef3355d79d9fa1"
+}

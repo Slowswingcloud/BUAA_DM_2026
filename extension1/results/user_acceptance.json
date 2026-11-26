@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-26",
+  "source": "explicit user reply in this conversation",
+  "question": "目前已完成你提供的 DeepSeek 官方 API 全量对照，本地三域宏 AUROC/F1 更高。你希望达到前沿主流水平的验收以该实测对照为准，还是还需指定其他旗舰模型进行比较？",
+  "answer": "以 DeepSeek 官方 API 实测为准",
+  "accepted_scope": "provided course datasets, full same-sample official DeepSeek API comparison; preserves exploration and information-budget limitations",
+  "api_cumulative_cap_usd": 1.0,
+  "external_repository_publication_authorized": false
+}

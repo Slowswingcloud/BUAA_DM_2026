@@ -1,0 +1,246 @@
+{
+  "hazelnut": {
+    "safe_2mean_alpha005": {
+      "n": 55,
+      "n_anomaly": 15,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.05,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix_tn_fp_fn_tp": [
+        40,
+        0,
+        0,
+        15
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 55,
+      "n_anomaly": 15,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.1,
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "balanced_accuracy": 0.9875,
+      "confusion_matrix_tn_fp_fn_tp": [
+        39,
+        1,
+        0,
+        15
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 55,
+      "n_anomaly": 15,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.05,
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "balanced_accuracy": 0.9875,
+      "confusion_matrix_tn_fp_fn_tp": [
+        39,
+        1,
+        0,
+        15
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 1.0,
+    "freeze_hash": "345fc908ecc73a548a49e1fc6eca8bc1cfb7ccd5dc2e0b3cb6df32c4646098c7",
+    "plan_hash": "f07745069e789e142bfc7ee7d440b7cef0e7aa9f738552934cc2b9e6da62ac74",
+    "follow_up": true
+  },
+  "zipper": {
+    "safe_2mean_alpha005": {
+      "n": 47,
+      "n_anomaly": 15,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.05,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "balanced_accuracy": 0.953125,
+      "confusion_matrix_tn_fp_fn_tp": [
+        29,
+        3,
+        0,
+        15
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 47,
+      "n_anomaly": 15,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.1,
+      "precision": 0.7894736842105263,
+      "recall": 1.0,
+      "f1": 0.8823529411764706,
+      "balanced_accuracy": 0.9375,
+      "confusion_matrix_tn_fp_fn_tp": [
+        28,
+        4,
+        0,
+        15
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 47,
+      "n_anomaly": 15,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.05,
+      "precision": 0.7894736842105263,
+      "recall": 1.0,
+      "f1": 0.8823529411764706,
+      "balanced_accuracy": 0.9375,
+      "confusion_matrix_tn_fp_fn_tp": [
+        28,
+        4,
+        0,
+        15
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 0.96875,
+    "freeze_hash": "282c2b3f50298ca46ef949e7a047456775013ce974eca75e2e645d3def400d82",
+    "plan_hash": "f07745069e789e142bfc7ee7d440b7cef0e7aa9f738552934cc2b9e6da62ac74",
+    "follow_up": true
+  },
+  "thyroid_knn": {
+    "safe_2mean_alpha005": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9753277104809506,
+      "average_precision": 0.7901534486179832,
+      "alpha": 0.05,
+      "precision": 0.6222222222222222,
+      "recall": 0.8936170212765957,
+      "f1": 0.7336244541484717,
+      "balanced_accuracy": 0.9329422789906633,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1788,
+        51,
+        10,
+        84
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9753277104809506,
+      "average_precision": 0.7901534486179832,
+      "alpha": 0.1,
+      "precision": 0.4860335195530726,
+      "recall": 0.925531914893617,
+      "f1": 0.6373626373626373,
+      "balanced_accuracy": 0.9377523631020559,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1747,
+        92,
+        7,
+        87
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9753277104809506,
+      "average_precision": 0.7901534486179832,
+      "alpha": 0.05,
+      "precision": 0.4860335195530726,
+      "recall": 0.925531914893617,
+      "f1": 0.6373626373626373,
+      "balanced_accuracy": 0.9377523631020559,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1747,
+        92,
+        7,
+        87
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 0.9750673932410076,
+    "freeze_hash": "fc10839aec230ba7005b587122964ef38877959d693a3c554b36fcbee4984f4d",
+    "plan_hash": "f07745069e789e142bfc7ee7d440b7cef0e7aa9f738552934cc2b9e6da62ac74",
+    "follow_up": true
+  },
+  "thyroid_gmm": {
+    "safe_2mean_alpha005": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9768722594379462,
+      "average_precision": 0.79609057203835,
+      "alpha": 0.05,
+      "precision": 0.6090225563909775,
+      "recall": 0.8617021276595744,
+      "f1": 0.7136563876651982,
+      "balanced_accuracy": 0.916712945287101,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1787,
+        52,
+        13,
+        81
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9768722594379462,
+      "average_precision": 0.79609057203835,
+      "alpha": 0.1,
+      "precision": 0.4810810810810811,
+      "recall": 0.9468085106382979,
+      "f1": 0.6379928315412187,
+      "balanced_accuracy": 0.9473031133941897,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1743,
+        96,
+        5,
+        89
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 1933,
+      "n_anomaly": 94,
+      "auroc": 0.9768722594379462,
+      "average_precision": 0.79609057203835,
+      "alpha": 0.05,
+      "precision": 0.4810810810810811,
+      "recall": 0.9468085106382979,
+      "f1": 0.6379928315412187,
+      "balanced_accuracy": 0.9473031133941897,
+      "confusion_matrix_tn_fp_fn_tp": [
+        1743,
+        96,
+        5,
+        89
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 0.9772135642636494,
+    "freeze_hash": "e73e49359d2c0dec5cb7be3d1936c09efe14663868e6c4084acf77855c35106b",
+    "plan_hash": "f07745069e789e142bfc7ee7d440b7cef0e7aa9f738552934cc2b9e6da62ac74",
+    "follow_up": true
+  },
+  "shared_nearest_neighbor": {
+    "macro_auroc": 0.9917759034936502,
+    "macro_average_precision": 0.9300511495393278,
+    "macro_f1": 0.8809051210797936,
+    "macro_balanced_accuracy": 0.9620224263302211
+  },
+  "gmm_expert_ablation": {
+    "macro_auroc": 0.992290753145982,
+    "macro_average_precision": 0.93203019067945,
+    "macro_f1": 0.8742490989187024,
+    "macro_balanced_accuracy": 0.9566126484290337
+  }
+}

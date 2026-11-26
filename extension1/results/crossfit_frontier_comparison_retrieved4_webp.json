@@ -1,0 +1,255 @@
+{
+  "domains": {
+    "hazelnut": {
+      "crossfit": {
+        "n": 55,
+        "n_anomaly": 15,
+        "auroc": 1.0,
+        "average_precision": 1.0,
+        "alpha": 0.05,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix_tn_fp_fn_tp": [
+          40,
+          0,
+          0,
+          15
+        ]
+      },
+      "api": {
+        "n": 55,
+        "n_anomaly": 15,
+        "auroc": 1.0,
+        "average_precision": 1.0,
+        "alpha": 0.05,
+        "precision": 1.0,
+        "recall": 0.8666666666666667,
+        "f1": 0.9285714285714286,
+        "balanced_accuracy": 0.9333333333333333,
+        "confusion_matrix_tn_fp_fn_tp": [
+          40,
+          0,
+          2,
+          13
+        ]
+      },
+      "n_pairs": 55,
+      "paired_difference": {
+        "auroc": {
+          "point": 0.0,
+          "ci95": [
+            -1.1102230246251565e-16,
+            0.0
+          ]
+        },
+        "average_precision": {
+          "point": 0.0,
+          "ci95": [
+            -1.1102230246251565e-16,
+            0.0
+          ]
+        },
+        "f1": {
+          "point": 0.0714285714285714,
+          "ci95": [
+            0.0,
+            0.19999999999999996
+          ]
+        },
+        "balanced_accuracy": {
+          "point": 0.06666666666666665,
+          "ci95": [
+            0.0,
+            0.16666666666666674
+          ]
+        }
+      }
+    },
+    "zipper": {
+      "crossfit": {
+        "n": 47,
+        "n_anomaly": 15,
+        "auroc": 0.9979166666666667,
+        "average_precision": 0.9958333333333333,
+        "alpha": 0.05,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "balanced_accuracy": 0.953125,
+        "confusion_matrix_tn_fp_fn_tp": [
+          29,
+          3,
+          0,
+          15
+        ]
+      },
+      "api": {
+        "n": 47,
+        "n_anomaly": 15,
+        "auroc": 0.984375,
+        "average_precision": 0.9400933706816061,
+        "alpha": 0.05,
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1": 0.9333333333333333,
+        "balanced_accuracy": 0.9510416666666667,
+        "confusion_matrix_tn_fp_fn_tp": [
+          31,
+          1,
+          1,
+          14
+        ]
+      },
+      "n_pairs": 47,
+      "paired_difference": {
+        "auroc": {
+          "point": 0.013541666666666674,
+          "ci95": [
+            0.0,
+            0.041692708333333384
+          ]
+        },
+        "average_precision": {
+          "point": 0.055739962651727204,
+          "ci95": [
+            0.0,
+            0.15294440144478844
+          ]
+        },
+        "f1": {
+          "point": -0.024242424242424288,
+          "ci95": [
+            -0.11764705882352944,
+            0.07889064900153614
+          ]
+        },
+        "balanced_accuracy": {
+          "point": 0.002083333333333326,
+          "ci95": [
+            -0.0625,
+            0.08437499999999998
+          ]
+        }
+      }
+    },
+    "thyroid": {
+      "crossfit": {
+        "n": 1933,
+        "n_anomaly": 94,
+        "auroc": 0.9748533546214987,
+        "average_precision": 0.7849223271648836,
+        "alpha": 0.05,
+        "precision": 0.6259541984732825,
+        "recall": 0.8723404255319149,
+        "f1": 0.7288888888888889,
+        "balanced_accuracy": 0.9228477549084262,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1790,
+          49,
+          12,
+          82
+        ]
+      },
+      "api": {
+        "n": 1933,
+        "n_anomaly": 94,
+        "auroc": 0.9657364663959366,
+        "average_precision": 0.6099067604501198,
+        "alpha": 0.05,
+        "precision": 0.3953488372093023,
+        "recall": 0.9042553191489362,
+        "f1": 0.5501618122977346,
+        "balanced_accuracy": 0.9167823632177525,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1709,
+          130,
+          9,
+          85
+        ]
+      },
+      "n_pairs": 1933,
+      "paired_difference": {
+        "auroc": {
+          "point": 0.009116888225562114,
+          "ci95": [
+            0.00424844966621539,
+            0.014284546990154044
+          ]
+        },
+        "average_precision": {
+          "point": 0.17501556671476381,
+          "ci95": [
+            0.13244103900416151,
+            0.22208631701120926
+          ]
+        },
+        "f1": {
+          "point": 0.17872707659115428,
+          "ci95": [
+            0.13262468799173224,
+            0.22605150736705013
+          ]
+        },
+        "balanced_accuracy": {
+          "point": 0.0060653916906736605,
+          "ci95": [
+            -0.018484476415258053,
+            0.02925199287309244
+          ]
+        }
+      }
+    }
+  },
+  "equal_domain_macro": {
+    "crossfit": {
+      "auroc": 0.9909233404293886,
+      "average_precision": 0.9269185534994057,
+      "f1": 0.8793265993265994,
+      "balanced_accuracy": 0.9586575849694755
+    },
+    "api": {
+      "auroc": 0.9833704887986455,
+      "average_precision": 0.8500000437105752,
+      "f1": 0.8040221914008322,
+      "balanced_accuracy": 0.9337191210725843
+    }
+  },
+  "macro_difference": {
+    "auroc": {
+      "point": 0.0075528516307430404,
+      "ci95": [
+        0.0019403516789497735,
+        0.017587376807276584
+      ]
+    },
+    "average_precision": {
+      "point": 0.07691850978883041,
+      "ci95": [
+        0.047633151297918994,
+        0.11158865864520916
+      ]
+    },
+    "f1": {
+      "point": 0.0753044079257672,
+      "ci95": [
+        0.031074756710969532,
+        0.1326790352988152
+      ]
+    },
+    "balanced_accuracy": {
+      "point": 0.02493846389689125,
+      "ci95": [
+        -0.00960766003966465,
+        0.06771309376434152
+      ]
+    }
+  },
+  "study_status": "fixed K=3 normal-only shared nearest-neighbour follow-up; original holdout observed before design; descriptive intervals conditional on fitted models, no correction for exploration",
+  "information_budget": "crossfit each-fold image fit 113/114 normals; union train/cal170; API4 gallery140 or API1 single normal; thyroid local1562 normal core vs32 prompt reference rows. This is a task-performance comparison with unequal context, not an isolated architecture experiment.",
+  "api_experiment": "deepseek_flash_retrieved4_webp",
+  "api_plan_hash": "ae7f29f17a80e111167657020b63b204acbc7b8674f6cc24fe865989e43de155",
+  "crossfit_plan_hash": "a76e77153298329b13d37f7d4249dcf748fe21eb6c7110dd5314dcccde16fede",
+  "bootstrap": "1000 paired stratified sample resamples per domain; equal-domain macro"
+}

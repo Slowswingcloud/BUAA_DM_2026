@@ -1,0 +1,12 @@
+{
+  "stage": "development",
+  "spent": 0.4351487999999926,
+  "reserved": 0.0,
+  "completed": 2,
+  "errors": 2,
+  "budget_skipped": 0,
+  "halt_reason": null,
+  "consecutive_errors": 2,
+  "budget_cap_usd": 1.0,
+  "plan_hash": "dc4e1baf5b9638dce93a5c82733650b2f5dc7d78ffae0c4a162e5620f99da79d"
+}

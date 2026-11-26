@@ -1,0 +1,11 @@
+{
+  "plan_hash": "983297120f305d4963331d5c00563f443746e7b664f63f476f7ac5b979cdc10d",
+  "model": "deepseek-v4-pro",
+  "generation_calls": 0,
+  "requests": 124,
+  "max_request_reserve_usd": 0.006138000000000001,
+  "all_requests_all_miss_preflight_sum_usd": 0.7473628800000008,
+  "shared_spent_usd": 0.6482681399999926,
+  "shared_cap_usd": 1.0,
+  "note": "sum of conservative token-byte reserves is not expected invoice; every request is separately bounded before sending"
+}

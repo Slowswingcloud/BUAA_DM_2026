@@ -1,0 +1,369 @@
+{
+  "plan_hash": "10c0351d1c79609e52e077c7c71d95df6799591212ba32f3ec9823d31f3dbda6",
+  "recipes": {
+    "wide_resnet50_2_224_d256": {
+      "hazelnut": {
+        "local": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 0.995,
+          "average_precision": 0.9877124183006536,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "balanced_accuracy": 0.8,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            0,
+            6,
+            9
+          ]
+        },
+        "api": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1": 0.9285714285714286,
+          "balanced_accuracy": 0.9333333333333333,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            0,
+            2,
+            13
+          ]
+        },
+        "matched_test_n": 55
+      },
+      "zipper": {
+        "local": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 0.9645833333333333,
+          "average_precision": 0.9246453821376421,
+          "alpha": 0.05,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571,
+          "balanced_accuracy": 0.921875,
+          "confusion_matrix_tn_fp_fn_tp": [
+            27,
+            5,
+            0,
+            15
+          ]
+        },
+        "api": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 0.984375,
+          "average_precision": 0.9400933706816061,
+          "alpha": 0.05,
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1": 0.9333333333333333,
+          "balanced_accuracy": 0.9510416666666667,
+          "confusion_matrix_tn_fp_fn_tp": [
+            31,
+            1,
+            1,
+            14
+          ]
+        },
+        "matched_test_n": 47
+      },
+      "image_equal_domain_macro": {
+        "local": {
+          "auroc": 0.9797916666666666,
+          "average_precision": 0.9561789002191479,
+          "f1": 0.8035714285714286,
+          "balanced_accuracy": 0.8609375
+        },
+        "api": {
+          "auroc": 0.9921875,
+          "average_precision": 0.9700466853408031,
+          "f1": 0.930952380952381,
+          "balanced_accuracy": 0.9421875
+        }
+      },
+      "image_macro_difference": {
+        "auroc": {
+          "point": -0.012395833333333384,
+          "ci95": [
+            -0.03876302083333334,
+            0.007088541666666714
+          ]
+        },
+        "average_precision": {
+          "point": -0.013867785121655207,
+          "ci95": [
+            -0.07579766708752786,
+            0.04074148506578846
+          ]
+        },
+        "f1": {
+          "point": -0.12738095238095237,
+          "ci95": [
+            -0.26213692631732805,
+            -0.004245754245754241
+          ]
+        },
+        "balanced_accuracy": {
+          "point": -0.08124999999999993,
+          "ci95": [
+            -0.16458333333333336,
+            0.009895833333333326
+          ]
+        }
+      }
+    },
+    "wide_resnet50_2_448_d256": {
+      "hazelnut": {
+        "local": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 0.9983333333333333,
+          "average_precision": 0.9958333333333333,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364,
+          "balanced_accuracy": 0.7333333333333334,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            0,
+            8,
+            7
+          ]
+        },
+        "api": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1": 0.9285714285714286,
+          "balanced_accuracy": 0.9333333333333333,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            0,
+            2,
+            13
+          ]
+        },
+        "matched_test_n": 55
+      },
+      "zipper": {
+        "local": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 0.99375,
+          "average_precision": 0.9877124183006536,
+          "alpha": 0.05,
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1": 0.9375,
+          "balanced_accuracy": 0.96875,
+          "confusion_matrix_tn_fp_fn_tp": [
+            30,
+            2,
+            0,
+            15
+          ]
+        },
+        "api": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 0.984375,
+          "average_precision": 0.9400933706816061,
+          "alpha": 0.05,
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1": 0.9333333333333333,
+          "balanced_accuracy": 0.9510416666666667,
+          "confusion_matrix_tn_fp_fn_tp": [
+            31,
+            1,
+            1,
+            14
+          ]
+        },
+        "matched_test_n": 47
+      },
+      "image_equal_domain_macro": {
+        "local": {
+          "auroc": 0.9960416666666667,
+          "average_precision": 0.9917728758169935,
+          "f1": 0.7869318181818181,
+          "balanced_accuracy": 0.8510416666666667
+        },
+        "api": {
+          "auroc": 0.9921875,
+          "average_precision": 0.9700466853408031,
+          "f1": 0.930952380952381,
+          "balanced_accuracy": 0.9421875
+        }
+      },
+      "image_macro_difference": {
+        "auroc": {
+          "point": 0.003854166666666714,
+          "ci95": [
+            -0.005208333333333315,
+            0.017187499999999967
+          ]
+        },
+        "average_precision": {
+          "point": 0.0217261904761904,
+          "ci95": [
+            -0.008333333333333415,
+            0.06618034055727545
+          ]
+        },
+        "f1": {
+          "point": -0.14402056277056285,
+          "ci95": [
+            -0.29889162411096504,
+            -0.02192184098190774
+          ]
+        },
+        "balanced_accuracy": {
+          "point": -0.09114583333333326,
+          "ci95": [
+            -0.17447916666666669,
+            -0.007786458333333303
+          ]
+        }
+      }
+    },
+    "dinov2_small_448_d384": {
+      "hazelnut": {
+        "local": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 0.9983333333333333,
+          "average_precision": 0.9958333333333333,
+          "alpha": 0.05,
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1": 0.9375,
+          "balanced_accuracy": 0.975,
+          "confusion_matrix_tn_fp_fn_tp": [
+            38,
+            2,
+            0,
+            15
+          ]
+        },
+        "api": {
+          "n": 55,
+          "n_anomaly": 15,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1": 0.9285714285714286,
+          "balanced_accuracy": 0.9333333333333333,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            0,
+            2,
+            13
+          ]
+        },
+        "matched_test_n": 55
+      },
+      "zipper": {
+        "local": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 0.6818181818181818,
+          "recall": 1.0,
+          "f1": 0.8108108108108109,
+          "balanced_accuracy": 0.890625,
+          "confusion_matrix_tn_fp_fn_tp": [
+            25,
+            7,
+            0,
+            15
+          ]
+        },
+        "api": {
+          "n": 47,
+          "n_anomaly": 15,
+          "auroc": 0.984375,
+          "average_precision": 0.9400933706816061,
+          "alpha": 0.05,
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1": 0.9333333333333333,
+          "balanced_accuracy": 0.9510416666666667,
+          "confusion_matrix_tn_fp_fn_tp": [
+            31,
+            1,
+            1,
+            14
+          ]
+        },
+        "matched_test_n": 47
+      },
+      "image_equal_domain_macro": {
+        "local": {
+          "auroc": 0.9991666666666666,
+          "average_precision": 0.9979166666666667,
+          "f1": 0.8741554054054055,
+          "balanced_accuracy": 0.9328125
+        },
+        "api": {
+          "auroc": 0.9921875,
+          "average_precision": 0.9700466853408031,
+          "f1": 0.930952380952381,
+          "balanced_accuracy": 0.9421875
+        }
+      },
+      "image_macro_difference": {
+        "auroc": {
+          "point": 0.006979166666666647,
+          "ci95": [
+            -0.0025000000000000022,
+            0.023963541666666633
+          ]
+        },
+        "average_precision": {
+          "point": 0.027869981325863602,
+          "ci95": [
+            -0.0062499999999999795,
+            0.08165623925008597
+          ]
+        },
+        "f1": {
+          "point": -0.05679697554697549,
+          "ci95": [
+            -0.13074994404789197,
+            0.035340926821657015
+          ]
+        },
+        "balanced_accuracy": {
+          "point": -0.009374999999999911,
+          "ci95": [
+            -0.06773437499999999,
+            0.05730468750000001
+          ]
+        }
+      }
+    }
+  },
+  "scope": "image-only: same four actual normal reference image IDs and same retrieval gallery; image resolution/encoder and spatial context processing differ. Table not added to this controlled comparison.",
+  "selection": "none; all three feature recipes retained; no reference-budget superiority claim from unequal-budget primary",
+  "new_api_calls": 0,
+  "bootstrap": "1000 paired stratified conditional resamples; descriptive, exploration not corrected"
+}

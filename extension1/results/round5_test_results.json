@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "tests": 15,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 5.032977104187012,
+  "output": "test_all_experiments_and_orphans_are_charged_once (test_api_budget.BudgetTests) ... ok\ntest_parallel_account_lock_is_rejected_and_releases (test_api_budget.BudgetTests) ... ok\ntest_frozen_registry_allows_runtime_variation_but_rejects_weight_change (test_cache_provenance.CacheProvenanceTests) ... ok\ntest_runtime_change_does_not_disguise_recipe_change (test_cache_provenance.CacheProvenanceTests) ... ok\ntest_duplicate_groups_stay_together (test_crossfit.CrossfitTests) ... ok\ntest_merge_caps_at_one_and_rejects_invalid_inputs (test_crossfit.CrossfitTests) ... ok\ntest_small_folds_cannot_reject_at_five_percent (test_crossfit.CrossfitTests) ... ok\ntest_constant_features_and_out_of_support_queries_are_finite (test_density_detectors.DensityTests) ... ok\ntest_query_batch_does_not_change_fitted_distribution_or_score (test_density_detectors.DensityTests) ... ok\ntest_nn_matches_brute_force_with_duplicates_and_is_batch_independent (test_full_conformal.FullConformalTests) ... ok\ntest_retrieval_updates_equal_recomputing_all_augmented_rows (test_full_conformal.FullConformalTests) ... ok\ntest_conformal_scores_keep_ties_conservative_and_have_resolution (test_protocol.ProtocolTests) ... ok\ntest_identical_records_cannot_cross_internal_splits (test_protocol.ProtocolTests) ... ok\ntest_normalization_retains_unseen_tail_order (test_protocol.ProtocolTests) ... ok\ntest_score_direction_on_heldout_clear_outliers (test_protocol.ProtocolTests) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.493s\n\nOK\n"
+}

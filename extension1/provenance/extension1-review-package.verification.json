@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "3ff2ad374a9deac4c2b84073fc5f71d80d31c64e69adcf737affdee8e9d12ca3",
+  "fresh_source_archive_restore_passed": true,
+  "all2035_raw_input_decisions_match": true,
+  "maximum_fresh_cached_score_difference": 0.0014597773551940918,
+  "maximum_raw_image_score_difference": 0.0016248226165771484,
+  "scope": "same Python/GPU environment; frozen learned normal coreset locations restored; scores within predeclared tolerance, not bitwise equal from newly extracted features",
+  "initial_failed_greedy_reselection_attempt_retained": true,
+  "new_api_calls": 0,
+  "cost_upper_usd": 0.6482681399999926
+}

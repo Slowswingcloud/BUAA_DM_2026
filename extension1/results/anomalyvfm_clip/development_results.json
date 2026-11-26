@@ -1,0 +1,127 @@
+{
+  "model_id": "MaticFuc/anomalyvfm_clip",
+  "revision": "557839ccb972b5d4fc7982ef6d9e129b1d1e6913",
+  "stage": "development",
+  "domains": {
+    "hazelnut": {
+      "official_score_validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.8366666666666667,
+        "average_precision": 0.900739016894278,
+        "alpha": 0.05,
+        "precision": 1.0,
+        "recall": 0.06,
+        "f1": 0.11320754716981132,
+        "balanced_accuracy": 0.53,
+        "confusion_matrix_tn_fp_fn_tp": [
+          30,
+          0,
+          47,
+          3
+        ]
+      },
+      "maskmax_validation_descriptive": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.49166666666666664,
+        "average_precision": 0.6348196815612146
+      },
+      "calibration_scores": [
+        0.43359375,
+        0.349609375,
+        0.337890625,
+        0.3671875,
+        0.443359375,
+        0.6484375,
+        0.451171875,
+        0.40234375,
+        0.490234375,
+        0.32421875,
+        0.474609375,
+        0.44140625,
+        0.46875,
+        0.4921875,
+        0.56640625,
+        0.37109375,
+        0.3984375,
+        0.431640625,
+        0.474609375,
+        0.279296875,
+        0.3984375,
+        0.37890625,
+        0.515625,
+        0.345703125,
+        0.359375,
+        0.43359375,
+        0.458984375,
+        0.416015625,
+        0.482421875,
+        0.26171875
+      ]
+    },
+    "zipper": {
+      "official_score_validation": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9223333333333333,
+        "average_precision": 0.9546589353523623,
+        "alpha": 0.05,
+        "precision": 1.0,
+        "recall": 0.54,
+        "f1": 0.7012987012987013,
+        "balanced_accuracy": 0.77,
+        "confusion_matrix_tn_fp_fn_tp": [
+          30,
+          0,
+          23,
+          27
+        ]
+      },
+      "maskmax_validation_descriptive": {
+        "n": 80,
+        "n_anomaly": 50,
+        "auroc": 0.9293333333333333,
+        "average_precision": 0.9613401623214995
+      },
+      "calibration_scores": [
+        0.3359375,
+        0.30078125,
+        0.291015625,
+        0.33203125,
+        0.294921875,
+        0.294921875,
+        0.294921875,
+        0.306640625,
+        0.296875,
+        0.333984375,
+        0.279296875,
+        0.287109375,
+        0.287109375,
+        0.294921875,
+        0.30078125,
+        0.291015625,
+        0.328125,
+        0.3046875,
+        0.314453125,
+        0.3125,
+        0.298828125,
+        0.29296875,
+        0.345703125,
+        0.30859375,
+        0.31640625,
+        0.287109375,
+        0.2890625,
+        0.3125,
+        0.32421875,
+        0.435546875
+      ]
+    }
+  },
+  "input_size": 672,
+  "dtype": "FP32 checkpoint weights; bfloat16 autocast",
+  "seconds": 39.50397609999345,
+  "all_checkpoint_keys_loaded": true,
+  "provenance_digest": "dc6bd2acf5e6736059f20d61f556c49c84783986e4c7422211ef228953462abc",
+  "score_definition": "official predictor(summary).sigmoid; decoder mask max is descriptive only"
+}

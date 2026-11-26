@@ -1,0 +1,40 @@
+{
+  "selection": {
+    "name": "gmm_quantile_k6",
+    "spec": {
+      "kind": "gmm",
+      "scale": "quantile",
+      "k": 6
+    },
+    "synthetic_macro_auroc": 0.968592814747749,
+    "family_metrics": {
+      "dependency_shuffle": {
+        "n": 1410,
+        "n_anomaly": 1128,
+        "auroc": 0.9475315627986519,
+        "average_precision": 0.9845080627579519
+      },
+      "coordinate_shift": {
+        "n": 1410,
+        "n_anomaly": 1128,
+        "auroc": 0.9591962803681907,
+        "average_precision": 0.9897306448252056
+      },
+      "uniform_box": {
+        "n": 1410,
+        "n_anomaly": 1128,
+        "auroc": 0.9990506010764045,
+        "average_precision": 0.9997602825876764
+      }
+    },
+    "seconds": 0.15278869999747258
+  },
+  "seed": 2028,
+  "split_hash": "523848ca8cdf1d9a496435020a1283482a76ca7ce89c261ac316f9712161d436",
+  "selection_data": "normal training data plus three training-derived synthetic anomaly families",
+  "test_data_used": false,
+  "n_candidates": 64,
+  "split_policy": "identical feature rows grouped; independent calibration reserved for final threshold",
+  "implementation_sha256": "36072672111eded03b2bd313cbe01b7ceab2b520657ff912c887518abbc27557",
+  "freeze_hash": "f2b861a350e5965a9d07aa3fabbbe6e99b44d18785f06be63a6dde4ce0ba8e36"
+}

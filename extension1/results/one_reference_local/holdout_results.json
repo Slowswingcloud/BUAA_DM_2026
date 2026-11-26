@@ -1,0 +1,39 @@
+{
+  "freeze_hash": "ea75b72d56cb7b83bce071d0dcb7b75b607adbd1757bb76e1a23f53cc90ae3e4",
+  "domains": {
+    "hazelnut": {
+      "n": 55,
+      "n_anomaly": 15,
+      "auroc": 0.85,
+      "average_precision": 0.7136362414535788,
+      "alpha": 0.05,
+      "precision": 0.8571428571428571,
+      "recall": 0.4,
+      "f1": 0.5454545454545454,
+      "balanced_accuracy": 0.6875,
+      "confusion_matrix_tn_fp_fn_tp": [
+        39,
+        1,
+        9,
+        6
+      ]
+    },
+    "zipper": {
+      "n": 47,
+      "n_anomaly": 15,
+      "auroc": 0.9520833333333334,
+      "average_precision": 0.8871867296789897,
+      "alpha": 0.05,
+      "precision": 0.75,
+      "recall": 0.8,
+      "f1": 0.7741935483870968,
+      "balanced_accuracy": 0.8375,
+      "confusion_matrix_tn_fp_fn_tp": [
+        28,
+        4,
+        3,
+        12
+      ]
+    }
+  }
+}

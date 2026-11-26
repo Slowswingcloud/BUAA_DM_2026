@@ -1,0 +1,22 @@
+{
+  "rules": [
+    "mean2",
+    "order2",
+    "maximum",
+    "bonferroni"
+  ],
+  "alpha": 0.05,
+  "source_plan_hash": "a76e77153298329b13d37f7d4249dcf748fe21eb6c7110dd5314dcccde16fede",
+  "domains": [
+    "hazelnut",
+    "zipper",
+    "thyroid_knn"
+  ],
+  "primary_choice": "one shared merger, highest equal-domain development balanced accuracy; thyroid averages three synthetic families; ties retain registered rule order",
+  "selection_uses": "reserved train normals, labelled TRAIN image anomalies, TRAIN-derived synthetic table anomalies",
+  "holdout_used_for_rule_selection": false,
+  "status": "exploratory after original K3 holdout observed; no independent-validation or unconditional-coverage claim",
+  "source": "Vovk & Wang 2019 manuscript introduction, Ruger fixed-order K/r*p_(r), Bonferroni and 2mean",
+  "code_hash": "ecffd6857e7f29a88ea522beb88a16e8fb638cd6dc00f11d469dd95bdb4d4931",
+  "plan_hash": "79d7759ee807b13bd6b1cb91dd1a8508215d191ed88887742ae12f7ae8fcdf04"
+}

@@ -1,0 +1,71 @@
+{
+  "domain": "thyroid_gmm",
+  "plan_hash": "ae5d98e1671dff211c25a747f9a9c99d2f0205b2c0c1dfc4d1e05280273c2e16",
+  "development": {
+    "safe_2mean_alpha005": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.9703349885093424,
+      "average_precision": 0.9970814728824795,
+      "alpha": 0.05,
+      "precision": 0.9974522292993631,
+      "recall": 0.7066787003610109,
+      "f1": 0.8272583201267829,
+      "balanced_accuracy": 0.8425090252707581,
+      "confusion_matrix_tn_fp_fn_tp": [
+        271,
+        6,
+        975,
+        2349
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.9703349885093424,
+      "average_precision": 0.9970814728824795,
+      "alpha": 0.1,
+      "precision": 0.9961240310077519,
+      "recall": 0.8504813477737665,
+      "f1": 0.9175592340149302,
+      "balanced_accuracy": 0.9053850782190132,
+      "confusion_matrix_tn_fp_fn_tp": [
+        266,
+        11,
+        497,
+        2827
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.9703349885093424,
+      "average_precision": 0.9970814728824795,
+      "alpha": 0.05,
+      "precision": 0.9961240310077519,
+      "recall": 0.8504813477737665,
+      "f1": 0.9175592340149302,
+      "balanced_accuracy": 0.9053850782190132,
+      "confusion_matrix_tn_fp_fn_tp": [
+        266,
+        11,
+        497,
+        2827
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 0.9688161147241157,
+    "calibration_counts": [
+      313,
+      316,
+      308,
+      308,
+      317
+    ],
+    "minimum_possible_merged_p": 0.006382573402289487,
+    "detection_possible_at_alpha005": true,
+    "development_data": "reserved train normals + labelled train image anomalies / three train-derived synthetic table families"
+  },
+  "test_used_for_selection": false,
+  "freeze_hash": "21f35f2d5880122cd412027d33e373aac980c85e0177a8f89d8da5ec2fbba1bd"
+}

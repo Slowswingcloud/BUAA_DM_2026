@@ -1,0 +1,86 @@
+{
+  "python": "3.10.18",
+  "archives": {
+    "Image_Anomaly_Detection.zip": {
+      "sha256": "8eae56c3fed9bf45ce352b5576f9261de235c4143ed7402d02929714ec91b87a",
+      "bytes": 497955342
+    },
+    "thyroid.zip": {
+      "sha256": "154f0138392866c4e8c3a22bc4fb1dc7ab1788db439a5684d733a09d521d196f",
+      "bytes": 79477
+    }
+  },
+  "images": {
+    "counts": [
+      {
+        "domain": "hazelnut",
+        "split": "test",
+        "label": 0,
+        "n": 40
+      },
+      {
+        "domain": "hazelnut",
+        "split": "test",
+        "label": 1,
+        "n": 15
+      },
+      {
+        "domain": "hazelnut",
+        "split": "train",
+        "label": 0,
+        "n": 200
+      },
+      {
+        "domain": "hazelnut",
+        "split": "train",
+        "label": 1,
+        "n": 50
+      },
+      {
+        "domain": "zipper",
+        "split": "test",
+        "label": 0,
+        "n": 32
+      },
+      {
+        "domain": "zipper",
+        "split": "test",
+        "label": 1,
+        "n": 15
+      },
+      {
+        "domain": "zipper",
+        "split": "train",
+        "label": 0,
+        "n": 200
+      },
+      {
+        "domain": "zipper",
+        "split": "train",
+        "label": 1,
+        "n": 50
+      }
+    ],
+    "duplicate_groups": []
+  },
+  "thyroid": {
+    "train": {
+      "n": 1839,
+      "features": 6,
+      "labels": {
+        "normal_by_design": 1839
+      },
+      "duplicate_rows": 57
+    },
+    "test": {
+      "n": 1933,
+      "features": 6,
+      "labels": {
+        "0.0": 1839,
+        "1.0": 94
+      },
+      "duplicate_rows": 23
+    },
+    "train_test_identical_feature_vectors": 36
+  }
+}

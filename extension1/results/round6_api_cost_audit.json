@@ -1,0 +1,71 @@
+{
+  "experiments": {
+    "deepseek_flash": {
+      "attempts": 2476,
+      "valid_requests": 2427,
+      "cost_upper_usd": 0.4305041999999926,
+      "returned_models": {
+        "deepseek-flash": 2427
+      }
+    },
+    "deepseek_flash_batch20_complete": {
+      "attempts": 124,
+      "valid_requests": 124,
+      "cost_upper_usd": 0.03221258399999999,
+      "returned_models": {
+        "deepseek-flash": 124
+      }
+    },
+    "deepseek_flash_retrieved4": {
+      "attempts": 2227,
+      "valid_requests": 2225,
+      "cost_upper_usd": 0.0046446000000000005,
+      "returned_models": {
+        "deepseek-flash": 2225
+      }
+    },
+    "deepseek_flash_retrieved4_webp": {
+      "attempts": 2431,
+      "valid_requests": 2427,
+      "cost_upper_usd": 0.2131193399999999,
+      "returned_models": {
+        "deepseek-flash": 2427
+      }
+    },
+    "deepseek_pro_batch100_nonthinking": {
+      "attempts": 3,
+      "valid_requests": 1,
+      "cost_upper_usd": 0.008504408,
+      "returned_models": {
+        "deepseek-v4-pro": 3
+      }
+    },
+    "deepseek_pro_batch100_thinking_low": {
+      "attempts": 1,
+      "valid_requests": 0,
+      "cost_upper_usd": 0.011450824,
+      "returned_models": {
+        "deepseek-v4-pro": 1
+      }
+    },
+    "deepseek_pro_batch20_complete": {
+      "attempts": 125,
+      "valid_requests": 124,
+      "cost_upper_usd": 0.12484234400000022,
+      "returned_models": {
+        "deepseek-v4-pro": 125
+      }
+    },
+    "deepseek_pro_batched20": {
+      "attempts": 2,
+      "valid_requests": 2,
+      "cost_upper_usd": 0.00444576,
+      "returned_models": {
+        "deepseek-v4-pro": 2
+      }
+    }
+  },
+  "shared_total_upper_usd": 0.8297240599999925,
+  "cap_usd": 1.0,
+  "within_cap": true
+}

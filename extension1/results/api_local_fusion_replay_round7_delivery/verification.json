@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "plan_hash": "874bb7aad675bf3c5cbd9b7d36aaac3b2bfa16545f1430ff043050ce9f57ec4e",
+  "selected_api_weight": 0.0,
+  "checks": [
+    {
+      "domain": "hazelnut",
+      "api_weight": 0.0,
+      "n": 55,
+      "same_decisions": true
+    },
+    {
+      "domain": "zipper",
+      "api_weight": 0.0,
+      "n": 47,
+      "same_decisions": true
+    },
+    {
+      "domain": "thyroid",
+      "api_weight": 0.0,
+      "n": 1933,
+      "same_decisions": true
+    },
+    {
+      "domain": "hazelnut",
+      "api_weight": 0.25,
+      "n": 55,
+      "same_decisions": true
+    },
+    {
+      "domain": "zipper",
+      "api_weight": 0.25,
+      "n": 47,
+      "same_decisions": true
+    },
+    {
+      "domain": "thyroid",
+      "api_weight": 0.25,
+      "n": 1933,
+      "same_decisions": true
+    },
+    {
+      "domain": "hazelnut",
+      "api_weight": 0.5,
+      "n": 55,
+      "same_decisions": true
+    },
+    {
+      "domain": "zipper",
+      "api_weight": 0.5,
+      "n": 47,
+      "same_decisions": true
+    },
+    {
+      "domain": "thyroid",
+      "api_weight": 0.5,
+      "n": 1933,
+      "same_decisions": true
+    },
+    {
+      "domain": "hazelnut",
+      "api_weight": 0.75,
+      "n": 55,
+      "same_decisions": true
+    },
+    {
+      "domain": "zipper",
+      "api_weight": 0.75,
+      "n": 47,
+      "same_decisions": true
+    },
+    {
+      "domain": "thyroid",
+      "api_weight": 0.75,
+      "n": 1933,
+      "same_decisions": true
+    },
+    {
+      "domain": "hazelnut",
+      "api_weight": 1.0,
+      "n": 55,
+      "same_decisions": true
+    },
+    {
+      "domain": "zipper",
+      "api_weight": 1.0,
+      "n": 47,
+      "same_decisions": true
+    },
+    {
+      "domain": "thyroid",
+      "api_weight": 1.0,
+      "n": 1933,
+      "same_decisions": true
+    }
+  ],
+  "api_calls": 0,
+  "ignored_fitted_models_required": false,
+  "scope": "Published local/API score evidence replay only; no fresh image feature extraction or raw-query API inference."
+}

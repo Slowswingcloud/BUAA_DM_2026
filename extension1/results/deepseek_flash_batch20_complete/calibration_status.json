@@ -1,0 +1,9 @@
+{
+  "spent": 0.8036059879999927,
+  "reserved": 2.168404344971009e-19,
+  "completed": 15,
+  "errors": 0,
+  "budget_skipped": 0,
+  "consecutive_errors": 0,
+  "halt_reason": null
+}

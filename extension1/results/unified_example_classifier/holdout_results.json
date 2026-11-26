@@ -1,0 +1,178 @@
+{
+  "freeze_hash": "976b2506fefe8407257c9bfb3c65d0e1e4ebbcfd5ceba9c2f3a240af8a4250c4",
+  "selected": {
+    "view": "dino_cls_stats",
+    "classifier": "svm_c10",
+    "development_ba": 0.9200378707439655,
+    "development_auroc": 0.9829832216820638
+  },
+  "domains": {
+    "hazelnut": {
+      "official": {
+        "n": 55,
+        "n_anomaly": 15,
+        "auroc": 0.9966666666666666,
+        "average_precision": 0.9913888888888889,
+        "alpha": 0.05,
+        "precision": 0.7894736842105263,
+        "recall": 1.0,
+        "f1": 0.8823529411764706,
+        "balanced_accuracy": 0.95,
+        "confusion_matrix_tn_fp_fn_tp": [
+          36,
+          4,
+          0,
+          15
+        ]
+      },
+      "alpha010": {
+        "n": 55,
+        "n_anomaly": 15,
+        "auroc": 0.9966666666666666,
+        "average_precision": 0.9913888888888889,
+        "alpha": 0.1,
+        "precision": 0.6818181818181818,
+        "recall": 1.0,
+        "f1": 0.8108108108108109,
+        "balanced_accuracy": 0.9125,
+        "confusion_matrix_tn_fp_fn_tp": [
+          33,
+          7,
+          0,
+          15
+        ]
+      },
+      "native_classifier_threshold": {
+        "n": 55,
+        "n_anomaly": 15,
+        "auroc": 0.9966666666666666,
+        "average_precision": 0.9913888888888889,
+        "alpha": 0.05,
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1": 0.9333333333333333,
+        "balanced_accuracy": 0.9541666666666666,
+        "confusion_matrix_tn_fp_fn_tp": [
+          39,
+          1,
+          1,
+          14
+        ]
+      }
+    },
+    "zipper": {
+      "official": {
+        "n": 47,
+        "n_anomaly": 15,
+        "auroc": 0.9958333333333333,
+        "average_precision": 0.9921568627450981,
+        "alpha": 0.05,
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "balanced_accuracy": 0.9666666666666667,
+        "confusion_matrix_tn_fp_fn_tp": [
+          32,
+          0,
+          1,
+          14
+        ]
+      },
+      "alpha010": {
+        "n": 47,
+        "n_anomaly": 15,
+        "auroc": 0.9958333333333333,
+        "average_precision": 0.9921568627450981,
+        "alpha": 0.1,
+        "precision": 0.625,
+        "recall": 1.0,
+        "f1": 0.7692307692307693,
+        "balanced_accuracy": 0.859375,
+        "confusion_matrix_tn_fp_fn_tp": [
+          23,
+          9,
+          0,
+          15
+        ]
+      },
+      "native_classifier_threshold": {
+        "n": 47,
+        "n_anomaly": 15,
+        "auroc": 0.9958333333333333,
+        "average_precision": 0.9921568627450981,
+        "alpha": 0.05,
+        "precision": 1.0,
+        "recall": 0.8666666666666667,
+        "f1": 0.9285714285714286,
+        "balanced_accuracy": 0.9333333333333333,
+        "confusion_matrix_tn_fp_fn_tp": [
+          32,
+          0,
+          2,
+          13
+        ]
+      }
+    },
+    "thyroid": {
+      "official": {
+        "n": 1933,
+        "n_anomaly": 94,
+        "auroc": 0.9058345770712575,
+        "average_precision": 0.6514749193610848,
+        "alpha": 0.05,
+        "precision": 0.3392070484581498,
+        "recall": 0.8191489361702128,
+        "f1": 0.4797507788161994,
+        "balanced_accuracy": 0.8687914338273577,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1689,
+          150,
+          17,
+          77
+        ]
+      },
+      "alpha010": {
+        "n": 1933,
+        "n_anomaly": 94,
+        "auroc": 0.9058345770712575,
+        "average_precision": 0.6514749193610848,
+        "alpha": 0.1,
+        "precision": 0.22554347826086957,
+        "recall": 0.8829787234042553,
+        "f1": 0.3593073593073593,
+        "balanced_accuracy": 0.864001596612405,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1554,
+          285,
+          11,
+          83
+        ]
+      },
+      "native_classifier_threshold": {
+        "n": 1933,
+        "n_anomaly": 94,
+        "auroc": 0.9058345770712575,
+        "average_precision": 0.6514749193610848,
+        "alpha": 0.05,
+        "precision": 0.55,
+        "recall": 0.7021276595744681,
+        "f1": 0.616822429906542,
+        "balanced_accuracy": 0.8363819374544446,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1785,
+          54,
+          28,
+          66
+        ]
+      }
+    }
+  },
+  "macro": {
+    "auroc": 0.9661115256904192,
+    "average_precision": 0.878340223665024,
+    "f1": 0.7758736537906601,
+    "balanced_accuracy": 0.928486033498008
+  },
+  "test_used_for_selection": false,
+  "follow_up": true
+}

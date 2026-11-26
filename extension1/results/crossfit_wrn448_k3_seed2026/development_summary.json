@@ -1,0 +1,254 @@
+{
+  "hazelnut": {
+    "safe_2mean_alpha005": {
+      "n": 80,
+      "n_anomaly": 50,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.05,
+      "precision": 1.0,
+      "recall": 0.98,
+      "f1": 0.98989898989899,
+      "balanced_accuracy": 0.99,
+      "confusion_matrix_tn_fp_fn_tp": [
+        30,
+        0,
+        1,
+        49
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 80,
+      "n_anomaly": 50,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.1,
+      "precision": 1.0,
+      "recall": 0.98,
+      "f1": 0.98989898989899,
+      "balanced_accuracy": 0.99,
+      "confusion_matrix_tn_fp_fn_tp": [
+        30,
+        0,
+        1,
+        49
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 80,
+      "n_anomaly": 50,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.05,
+      "precision": 1.0,
+      "recall": 0.98,
+      "f1": 0.98989898989899,
+      "balanced_accuracy": 0.99,
+      "confusion_matrix_tn_fp_fn_tp": [
+        30,
+        0,
+        1,
+        49
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 1.0,
+    "calibration_counts": [
+      57,
+      57,
+      56
+    ],
+    "minimum_possible_merged_p": 0.034684412179874974,
+    "detection_possible_at_alpha005": true,
+    "development_data": "reserved train normals + labelled train image anomalies / three train-derived synthetic table families"
+  },
+  "zipper": {
+    "safe_2mean_alpha005": {
+      "n": 80,
+      "n_anomaly": 50,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.05,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix_tn_fp_fn_tp": [
+        30,
+        0,
+        0,
+        50
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 80,
+      "n_anomaly": 50,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.1,
+      "precision": 0.9803921568627451,
+      "recall": 1.0,
+      "f1": 0.9900990099009901,
+      "balanced_accuracy": 0.9833333333333334,
+      "confusion_matrix_tn_fp_fn_tp": [
+        29,
+        1,
+        0,
+        50
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 80,
+      "n_anomaly": 50,
+      "auroc": 1.0,
+      "average_precision": 1.0,
+      "alpha": 0.05,
+      "precision": 0.9803921568627451,
+      "recall": 1.0,
+      "f1": 0.9900990099009901,
+      "balanced_accuracy": 0.9833333333333334,
+      "confusion_matrix_tn_fp_fn_tp": [
+        29,
+        1,
+        0,
+        50
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 1.0,
+    "calibration_counts": [
+      57,
+      57,
+      56
+    ],
+    "minimum_possible_merged_p": 0.034684412179874974,
+    "detection_possible_at_alpha005": true,
+    "development_data": "reserved train normals + labelled train image anomalies / three train-derived synthetic table families"
+  },
+  "thyroid_knn": {
+    "safe_2mean_alpha005": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.9168849674395165,
+      "average_precision": 0.9922695093314007,
+      "alpha": 0.05,
+      "precision": 0.997344662772172,
+      "recall": 0.5649819494584838,
+      "f1": 0.7213366621855195,
+      "balanced_accuracy": 0.7734657039711191,
+      "confusion_matrix_tn_fp_fn_tp": [
+        272,
+        5,
+        1446,
+        1878
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.9168849674395165,
+      "average_precision": 0.9922695093314007,
+      "alpha": 0.1,
+      "precision": 0.996742671009772,
+      "recall": 0.644404332129964,
+      "f1": 0.7827516901151106,
+      "balanced_accuracy": 0.8095667870036101,
+      "confusion_matrix_tn_fp_fn_tp": [
+        270,
+        7,
+        1182,
+        2142
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.9168849674395165,
+      "average_precision": 0.9922695093314007,
+      "alpha": 0.05,
+      "precision": 0.996742671009772,
+      "recall": 0.644404332129964,
+      "f1": 0.7827516901151106,
+      "balanced_accuracy": 0.8095667870036101,
+      "confusion_matrix_tn_fp_fn_tp": [
+        270,
+        7,
+        1182,
+        2142
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 0.9122903335114494,
+    "calibration_counts": [
+      522,
+      518,
+      522
+    ],
+    "minimum_possible_merged_p": 0.0038339160345371727,
+    "detection_possible_at_alpha005": true,
+    "development_data": "reserved train normals + labelled train image anomalies / three train-derived synthetic table families"
+  },
+  "thyroid_gmm": {
+    "safe_2mean_alpha005": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.972042296046258,
+      "average_precision": 0.9974305845659387,
+      "alpha": 0.05,
+      "precision": 0.9980974124809742,
+      "recall": 0.7891095066185319,
+      "f1": 0.8813844086021505,
+      "balanced_accuracy": 0.8855294825511432,
+      "confusion_matrix_tn_fp_fn_tp": [
+        272,
+        5,
+        701,
+        2623
+      ]
+    },
+    "safe_2mean_alpha010": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.972042296046258,
+      "average_precision": 0.9974305845659387,
+      "alpha": 0.1,
+      "precision": 0.9954703832752613,
+      "recall": 0.8595066185318893,
+      "f1": 0.9225056506296416,
+      "balanced_accuracy": 0.9062876052948254,
+      "confusion_matrix_tn_fp_fn_tp": [
+        264,
+        13,
+        467,
+        2857
+      ]
+    },
+    "naive_mean_alpha005_no_general_validity": {
+      "n": 3601,
+      "n_anomaly": 3324,
+      "auroc": 0.972042296046258,
+      "average_precision": 0.9974305845659387,
+      "alpha": 0.05,
+      "precision": 0.9954703832752613,
+      "recall": 0.8595066185318893,
+      "f1": 0.9225056506296416,
+      "balanced_accuracy": 0.9062876052948254,
+      "confusion_matrix_tn_fp_fn_tp": [
+        264,
+        13,
+        467,
+        2857
+      ]
+    },
+    "ranking": "mean asinh fold score normalized by each fold normal calibration median/IQR",
+    "p_value_ranking_auroc": 0.9705793550461146,
+    "calibration_counts": [
+      522,
+      518,
+      522
+    ],
+    "minimum_possible_merged_p": 0.0038339160345371727,
+    "detection_possible_at_alpha005": true,
+    "development_data": "reserved train normals + labelled train image anomalies / three train-derived synthetic table families"
+  }
+}

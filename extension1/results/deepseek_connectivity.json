@@ -1,0 +1,10 @@
+{
+  "connected": true,
+  "http_status": 200,
+  "base_url": "https://api.deepseek.com",
+  "models": [
+    "deepseek-flash",
+    "deepseek-v4-pro"
+  ],
+  "generation_requests": 0
+}

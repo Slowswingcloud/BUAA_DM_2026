@@ -1,0 +1,12 @@
+{
+  "stage": "calibration",
+  "spent": 0.6482681399999926,
+  "reserved": 0.0,
+  "completed": 4,
+  "errors": 0,
+  "budget_skipped": 0,
+  "halt_reason": null,
+  "consecutive_errors": 0,
+  "budget_cap_usd": 1.0,
+  "plan_hash": "ae7f29f17a80e111167657020b63b204acbc7b8674f6cc24fe865989e43de155"
+}

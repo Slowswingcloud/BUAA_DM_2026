@@ -1,0 +1,392 @@
+{
+  "plan_hash": "79d7759ee807b13bd6b1cb91dd1a8508215d191ed88887742ae12f7ae8fcdf04",
+  "selected_rule": "order2",
+  "development_results": [
+    {
+      "rule": "mean2",
+      "development_macro_balanced_accuracy": 0.9211552346570397,
+      "domains": {
+        "hazelnut": {
+          "n": 80,
+          "n_anomaly": 50,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 0.98,
+          "f1": 0.98989898989899,
+          "balanced_accuracy": 0.99,
+          "confusion_matrix_tn_fp_fn_tp": [
+            30,
+            0,
+            1,
+            49
+          ]
+        },
+        "zipper": {
+          "n": 80,
+          "n_anomaly": 50,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix_tn_fp_fn_tp": [
+            30,
+            0,
+            0,
+            50
+          ]
+        },
+        "thyroid_knn": {
+          "synthetic_families": [
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.7892973973334724,
+              "average_precision": 0.9240390243959136,
+              "alpha": 0.05,
+              "precision": 0.9523809523809523,
+              "recall": 0.09025270758122744,
+              "f1": 0.16488046166529266,
+              "balanced_accuracy": 0.5361010830324909,
+              "confusion_matrix_tn_fp_fn_tp": [
+                272,
+                5,
+                1008,
+                100
+              ]
+            },
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.963120202270328,
+              "average_precision": 0.9888703594601662,
+              "alpha": 0.05,
+              "precision": 0.9927325581395349,
+              "recall": 0.6164259927797834,
+              "f1": 0.7605790645879733,
+              "balanced_accuracy": 0.799187725631769,
+              "confusion_matrix_tn_fp_fn_tp": [
+                272,
+                5,
+                425,
+                683
+              ]
+            },
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.9982373027147494,
+              "average_precision": 0.9995185228442071,
+              "alpha": 0.05,
+              "precision": 0.9954545454545455,
+              "recall": 0.9882671480144405,
+              "f1": 0.9918478260869565,
+              "balanced_accuracy": 0.9851083032490975,
+              "confusion_matrix_tn_fp_fn_tp": [
+                272,
+                5,
+                13,
+                1095
+              ]
+            }
+          ],
+          "mean_balanced_accuracy": 0.7734657039711191
+        }
+      }
+    },
+    {
+      "rule": "order2",
+      "development_macro_balanced_accuracy": 0.9243642198154833,
+      "domains": {
+        "hazelnut": {
+          "n": 80,
+          "n_anomaly": 50,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 0.98,
+          "f1": 0.98989898989899,
+          "balanced_accuracy": 0.99,
+          "confusion_matrix_tn_fp_fn_tp": [
+            30,
+            0,
+            1,
+            49
+          ]
+        },
+        "zipper": {
+          "n": 80,
+          "n_anomaly": 50,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix_tn_fp_fn_tp": [
+            30,
+            0,
+            0,
+            50
+          ]
+        },
+        "thyroid_knn": {
+          "synthetic_families": [
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.7892973973334724,
+              "average_precision": 0.9240390243959136,
+              "alpha": 0.05,
+              "precision": 0.948905109489051,
+              "recall": 0.11732851985559567,
+              "f1": 0.20883534136546184,
+              "balanced_accuracy": 0.546028880866426,
+              "confusion_matrix_tn_fp_fn_tp": [
+                270,
+                7,
+                978,
+                130
+              ]
+            },
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.963120202270328,
+              "average_precision": 0.9888703594601662,
+              "alpha": 0.05,
+              "precision": 0.990578734858681,
+              "recall": 0.6642599277978339,
+              "f1": 0.7952458130740141,
+              "balanced_accuracy": 0.8194945848375451,
+              "confusion_matrix_tn_fp_fn_tp": [
+                270,
+                7,
+                372,
+                736
+              ]
+            },
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.9982373027147494,
+              "average_precision": 0.9995185228442071,
+              "alpha": 0.05,
+              "precision": 0.993676603432701,
+              "recall": 0.9927797833935018,
+              "f1": 0.9932279909706546,
+              "balanced_accuracy": 0.983754512635379,
+              "confusion_matrix_tn_fp_fn_tp": [
+                270,
+                7,
+                8,
+                1100
+              ]
+            }
+          ],
+          "mean_balanced_accuracy": 0.7830926594464499
+        }
+      }
+    },
+    {
+      "rule": "maximum",
+      "development_macro_balanced_accuracy": 0.921466105094264,
+      "domains": {
+        "hazelnut": {
+          "n": 80,
+          "n_anomaly": 50,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 1.0,
+          "recall": 0.98,
+          "f1": 0.98989898989899,
+          "balanced_accuracy": 0.99,
+          "confusion_matrix_tn_fp_fn_tp": [
+            30,
+            0,
+            1,
+            49
+          ]
+        },
+        "zipper": {
+          "n": 80,
+          "n_anomaly": 50,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 0.9803921568627451,
+          "recall": 1.0,
+          "f1": 0.9900990099009901,
+          "balanced_accuracy": 0.9833333333333334,
+          "confusion_matrix_tn_fp_fn_tp": [
+            29,
+            1,
+            0,
+            50
+          ]
+        },
+        "thyroid_knn": {
+          "synthetic_families": [
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.7892973973334724,
+              "average_precision": 0.9240390243959136,
+              "alpha": 0.05,
+              "precision": 0.9617834394904459,
+              "recall": 0.13628158844765342,
+              "f1": 0.23873517786561266,
+              "balanced_accuracy": 0.5573104693140795,
+              "confusion_matrix_tn_fp_fn_tp": [
+                271,
+                6,
+                957,
+                151
+              ]
+            },
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.963120202270328,
+              "average_precision": 0.9888703594601662,
+              "alpha": 0.05,
+              "precision": 0.9921052631578947,
+              "recall": 0.6805054151624549,
+              "f1": 0.8072805139186295,
+              "balanced_accuracy": 0.8294223826714802,
+              "confusion_matrix_tn_fp_fn_tp": [
+                271,
+                6,
+                354,
+                754
+              ]
+            },
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.9982373027147494,
+              "average_precision": 0.9995185228442071,
+              "alpha": 0.05,
+              "precision": 0.9945848375451264,
+              "recall": 0.9945848375451264,
+              "f1": 0.9945848375451264,
+              "balanced_accuracy": 0.9864620938628159,
+              "confusion_matrix_tn_fp_fn_tp": [
+                271,
+                6,
+                6,
+                1102
+              ]
+            }
+          ],
+          "mean_balanced_accuracy": 0.7910649819494585
+        }
+      }
+    },
+    {
+      "rule": "bonferroni",
+      "development_macro_balanced_accuracy": 0.5922583233052547,
+      "domains": {
+        "hazelnut": {
+          "n": 80,
+          "n_anomaly": 50,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "confusion_matrix_tn_fp_fn_tp": [
+            30,
+            0,
+            50,
+            0
+          ]
+        },
+        "zipper": {
+          "n": 80,
+          "n_anomaly": 50,
+          "auroc": 1.0,
+          "average_precision": 1.0,
+          "alpha": 0.05,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "confusion_matrix_tn_fp_fn_tp": [
+            30,
+            0,
+            50,
+            0
+          ]
+        },
+        "thyroid_knn": {
+          "synthetic_families": [
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.7892973973334724,
+              "average_precision": 0.9240390243959136,
+              "alpha": 0.05,
+              "precision": 0.956140350877193,
+              "recall": 0.0983754512635379,
+              "f1": 0.1783960720130933,
+              "balanced_accuracy": 0.5401624548736462,
+              "confusion_matrix_tn_fp_fn_tp": [
+                272,
+                5,
+                999,
+                109
+              ]
+            },
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.963120202270328,
+              "average_precision": 0.9888703594601662,
+              "alpha": 0.05,
+              "precision": 0.9928469241773963,
+              "recall": 0.6263537906137184,
+              "f1": 0.7681239623685667,
+              "balanced_accuracy": 0.8041516245487365,
+              "confusion_matrix_tn_fp_fn_tp": [
+                272,
+                5,
+                414,
+                694
+              ]
+            },
+            {
+              "n": 1385,
+              "n_anomaly": 1108,
+              "auroc": 0.9982373027147494,
+              "average_precision": 0.9995185228442071,
+              "alpha": 0.05,
+              "precision": 0.9954627949183303,
+              "recall": 0.990072202166065,
+              "f1": 0.9927601809954751,
+              "balanced_accuracy": 0.9860108303249098,
+              "confusion_matrix_tn_fp_fn_tp": [
+                272,
+                5,
+                11,
+                1097
+              ]
+            }
+          ],
+          "mean_balanced_accuracy": 0.7767749699157642
+        }
+      }
+    }
+  ],
+  "test_used_for_selection": false,
+  "freeze_hash": "0cb197d3a486daf3506dfe97982ac71d1d1c15782d5b7774f1a4b0045fa1b342"
+}

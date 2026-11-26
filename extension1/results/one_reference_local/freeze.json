@@ -1,0 +1,15 @@
+{
+  "api_plan_hash": "4081660d612b22edc83ca157657e39c835bc547d0fbfea7f302f2cc35874b221",
+  "reference_indices": {
+    "hazelnut": 159,
+    "zipper": 456
+  },
+  "top_fraction": 0.01,
+  "backbone": "wide_resnet50_2",
+  "image_size": 224,
+  "normal_reference_count_per_category": 1,
+  "tuning": "none; fixed previously declared aggregation",
+  "scope": "follow-up after initial local holdout observation; frozen before API holdout",
+  "api_holdout_predictions_seen": false,
+  "freeze_hash": "ea75b72d56cb7b83bce071d0dcb7b75b607adbd1757bb76e1a23f53cc90ae3e4"
+}
