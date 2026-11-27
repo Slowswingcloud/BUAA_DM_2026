@@ -1,0 +1,237 @@
+{
+  "design": "training images only; 160 normal bank, 40 normal + 50 bad validation per seed; no test images",
+  "categories": {
+    "hazelnut": [
+      {
+        "category": "hazelnut",
+        "seed": 42,
+        "topk": 1,
+        "ranking": {
+          "auroc": 0.9985,
+          "ap": 0.9988307692307692
+        },
+        "classification": {
+          "threshold": 0.32434409856796265,
+          "precision": 0.9615384615384616,
+          "recall": 1.0,
+          "f1": 0.9803921568627451,
+          "tp": 50,
+          "fp": 2,
+          "fn": 0,
+          "tn": 38
+        }
+      },
+      {
+        "category": "hazelnut",
+        "seed": 42,
+        "topk": 3,
+        "ranking": {
+          "auroc": 0.999,
+          "ap": 0.9992307692307691
+        },
+        "classification": {
+          "threshold": 0.3245455026626587,
+          "precision": 1.0,
+          "recall": 0.98,
+          "f1": 0.98989898989899,
+          "tp": 49,
+          "fp": 0,
+          "fn": 1,
+          "tn": 40
+        }
+      },
+      {
+        "category": "hazelnut",
+        "seed": 43,
+        "topk": 1,
+        "ranking": {
+          "auroc": 0.997,
+          "ap": 0.9976754475375057
+        },
+        "classification": {
+          "threshold": 0.3178442120552063,
+          "precision": 0.9433962264150944,
+          "recall": 1.0,
+          "f1": 0.970873786407767,
+          "tp": 50,
+          "fp": 3,
+          "fn": 0,
+          "tn": 37
+        }
+      },
+      {
+        "category": "hazelnut",
+        "seed": 43,
+        "topk": 3,
+        "ranking": {
+          "auroc": 1.0,
+          "ap": 1.0
+        },
+        "classification": {
+          "threshold": 0.3086877763271332,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 50,
+          "fp": 0,
+          "fn": 0,
+          "tn": 40
+        }
+      },
+      {
+        "category": "hazelnut",
+        "seed": 44,
+        "topk": 1,
+        "ranking": {
+          "auroc": 0.996,
+          "ap": 0.9969342047930283
+        },
+        "classification": {
+          "threshold": 0.333313524723053,
+          "precision": 0.9607843137254902,
+          "recall": 0.98,
+          "f1": 0.9702970297029702,
+          "tp": 49,
+          "fp": 2,
+          "fn": 1,
+          "tn": 38
+        }
+      },
+      {
+        "category": "hazelnut",
+        "seed": 44,
+        "topk": 3,
+        "ranking": {
+          "auroc": 0.998,
+          "ap": 0.9985185185185185
+        },
+        "classification": {
+          "threshold": 0.32371625304222107,
+          "precision": 1.0,
+          "recall": 0.98,
+          "f1": 0.98989898989899,
+          "tp": 49,
+          "fp": 0,
+          "fn": 1,
+          "tn": 40
+        }
+      }
+    ],
+    "zipper": [
+      {
+        "category": "zipper",
+        "seed": 42,
+        "topk": 1,
+        "ranking": {
+          "auroc": 0.9605,
+          "ap": 0.9714966130640758
+        },
+        "classification": {
+          "threshold": 0.13374614715576172,
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "tp": 45,
+          "fp": 5,
+          "fn": 5,
+          "tn": 35
+        }
+      },
+      {
+        "category": "zipper",
+        "seed": 42,
+        "topk": 5,
+        "ranking": {
+          "auroc": 0.981,
+          "ap": 0.9861963147183755
+        },
+        "classification": {
+          "threshold": 0.10614510625600815,
+          "precision": 0.94,
+          "recall": 0.94,
+          "f1": 0.94,
+          "tp": 47,
+          "fp": 3,
+          "fn": 3,
+          "tn": 37
+        }
+      },
+      {
+        "category": "zipper",
+        "seed": 43,
+        "topk": 1,
+        "ranking": {
+          "auroc": 0.9655,
+          "ap": 0.9693717201391222
+        },
+        "classification": {
+          "threshold": 0.11912238597869873,
+          "precision": 0.9215686274509803,
+          "recall": 0.94,
+          "f1": 0.9306930693069307,
+          "tp": 47,
+          "fp": 4,
+          "fn": 3,
+          "tn": 36
+        }
+      },
+      {
+        "category": "zipper",
+        "seed": 43,
+        "topk": 5,
+        "ranking": {
+          "auroc": 0.978,
+          "ap": 0.9811419801379957
+        },
+        "classification": {
+          "threshold": 0.08463595062494278,
+          "precision": 0.8928571428571429,
+          "recall": 1.0,
+          "f1": 0.9433962264150945,
+          "tp": 50,
+          "fp": 6,
+          "fn": 0,
+          "tn": 34
+        }
+      },
+      {
+        "category": "zipper",
+        "seed": 44,
+        "topk": 1,
+        "ranking": {
+          "auroc": 0.9555,
+          "ap": 0.9691688675052461
+        },
+        "classification": {
+          "threshold": 0.13455063104629517,
+          "precision": 0.9361702127659575,
+          "recall": 0.88,
+          "f1": 0.9072164948453608,
+          "tp": 44,
+          "fp": 3,
+          "fn": 6,
+          "tn": 37
+        }
+      },
+      {
+        "category": "zipper",
+        "seed": 44,
+        "topk": 5,
+        "ranking": {
+          "auroc": 0.9815,
+          "ap": 0.9866863774046546
+        },
+        "classification": {
+          "threshold": 0.10780731588602066,
+          "precision": 0.9583333333333334,
+          "recall": 0.92,
+          "f1": 0.9387755102040817,
+          "tp": 46,
+          "fp": 2,
+          "fn": 4,
+          "tn": 38
+        }
+      }
+    ]
+  }
+}

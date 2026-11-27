@@ -1,0 +1,78 @@
+\section{任务二：图像异常检测}
+\label{sec:task2}
+
+\subsection{问题的形式化描述（2.0）}
+\label{sec:task2-problem}
+数据包含 hazelnut 与 zipper 两类工业图像。每类训练集有正常图像 200 张、异常图像 50 张；测试集分别有 55 张（正常 40、异常 15）和 47 张（正常 32、异常 15）。令类别为 $c$ 的输入图像为 $x$，目标是计算图像级异常分数 $s_c(x)$，使异常图像获得较高分数。给定仅由验证集确定的阈值 $\tau_c$，预测标签为
+\begin{equation}
+  \hat y_c(x)=\mathbb{I}\bigl[s_c(x)\geq\tau_c\bigr],
+  \qquad y=1\ \text{表示异常}.
+  \label{eq:image-decision}
+\end{equation}
+两个类别的正常外观不同，因此分别建立特征库与阈值。测试标签仅用于最后评价，不参与特征库构建与候选选择。
+
+\subsection{图像特征处理（2.1）}
+\label{sec:task2-features}
+将图像缩放到 $256\times256$，按 ImageNet 预训练模型的通道均值和标准差归一化。使用冻结参数的 ResNet18 提取 \texttt{layer2} 与 \texttt{layer3} 中间特征。前者经自适应平均池化对齐后，与后者沿通道拼接，得到 $16\times16$ 个 384 维局部向量，并逐个执行 $\ell_2$ 归一化。局部表示能够保留细小缺陷的位置线索；与仅使用整图特征相比，也便于形成异常热力图。
+
+\subsection{检测模型及设计思路（2.2）}
+\label{sec:task2-method}
+方法借鉴 PatchCore 的正常图块记忆库思路\cite{roth2022patchcore}，但具体特征、采样和图像分数汇总由本实验实现，不声称完整复现原论文。每类从 200 张正常训练图中随机取 160 张建立记忆库，其余 40 张正常图与 50 张异常训练图组成验证集。首先随机取至多 12,000 个正常图块候选，再将其投影至 64 维，以最远优先选点保留至多 3,000 个代表性图块。设记忆库为 $\mathcal M_c$，测试图的第 $j$ 个单位长度特征为 $z_j$，其异常分数为
+\begin{equation}
+  d_j(x)=1-\max_{m\in\mathcal M_c} z_j^{\mathsf T}m.
+  \label{eq:patch-distance}
+\end{equation}
+初版将最高的一个局部分数作为整图分数；改进版对最高 $k$ 个局部分数取平均：
+\begin{equation}
+  s_c^{(k)}(x)=\frac1k\sum_{j\in\operatorname{TopK}(d(x),k)}d_j(x).
+  \label{eq:image-score}
+\end{equation}
+在验证集上比较输入尺寸 $256,384$ 和 $k\in\{1,3,5\}$ 的六种组合，优先选平均精度（AP）较高者，AP 相同时比较 F1；阈值在对应验证集上按 F1 选择。最终 hazelnut 选择 $256$ 像素、$k=3$，zipper 选择 $256$ 像素、$k=5$。热力图依据 $d_j$ 生成，逐图归一化仅用于位置展示，不参与式\eqref{eq:image-decision}的决策。
+
+\subsection{检测效果与分析（2.3）}
+\label{sec:task2-results}
+以图像级 AUROC、AP 衡量排序，以精确率、召回率和 $F_1=2PR/(P+R)$ 衡量固定阈值下的分类。表\ref{tab:image-main}给出同一测试集上的初版与优化版结果。两个类别各有 15 张异常图，因此单张漏检即可使召回率由 1 降为 0.933。
+
+\begin{table*}[t]
+\caption{图像异常检测的测试结果。TP、FP、FN、TN 分别表示真正例、假正例、假反例、真反例。}
+\label{tab:image-main}
+\centering\small
+\begin{tabular}{llrrrrrrl}
+\toprule
+类别 & 版本 & AUROC & AP & 精确率 & 召回率 & F1 & 测试数 & TP/FP/FN/TN\\
+\midrule
+hazelnut & 初版（top-1） & 1.000 & 1.000 & 1.000 & 0.933 & 0.966 & 55 & 14/0/1/40\\
+hazelnut & 优化（top-3） & 1.000 & 1.000 & 1.000 & 0.933 & 0.966 & 55 & 14/0/1/40\\
+zipper & 初版（top-1） & 0.948 & 0.905 & 0.609 & 0.933 & 0.737 & 47 & 14/9/1/23\\
+zipper & 优化（top-5） & 0.965 & 0.924 & 0.824 & 0.933 & 0.875 & 47 & 14/3/1/29\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+zipper 的误报从 9 张降至 3 张，异常检出仍为 14/15；其 F1 因而提高 0.138。hazelnut 已接近性能上限，优化后测试指标持平。图\ref{fig:image-scores}展示两类测试图的分数分布：hazelnut 的正常与异常排序完全分离，但验证阈值略高于最低异常分数，使 \texttt{hazelnut/test/004.png} 漏检；zipper 两类分数仍有重叠，剩余误报为 \texttt{013.png}、\texttt{023.png}、\texttt{036.png}，漏检为 \texttt{007.png}。图\ref{fig:image-cases}给出一张 zipper 误报与一张 hazelnut 漏检的原图及热力图。热力图颜色按单图缩放，不能跨图比较异常分数的绝对大小。
+
+\begin{figure}[tbp]
+  \centering\includegraphics[width=\columnwidth]{figures/image_scores.png}
+  \caption{优化模型的图像级异常分数分布。}
+  \Description{hazelnut 正常与异常图像分数基本分开；zipper 的两类分数仍有重叠。}
+  \label{fig:image-scores}
+\end{figure}
+
+\begin{figure*}[tbp]
+  \centering
+  \includegraphics[width=.23\textwidth]{figures/zipper_036_raw.png}\hfill
+  \includegraphics[width=.23\textwidth]{figures/zipper_036_heatmap.png}\hfill
+  \includegraphics[width=.23\textwidth]{figures/hazelnut_004_raw.png}\hfill
+  \includegraphics[width=.23\textwidth]{figures/hazelnut_004_heatmap.png}
+  \caption{错例分析：左侧两图为 zipper 正常样本 \texttt{036.png} 的原图及热力图（误报）；右侧两图为 hazelnut 异常样本 \texttt{004.png} 的原图及热力图（漏检）。}
+  \Description{四图依次为 zipper 原图、其局部异常响应、hazelnut 原图及其局部异常响应。}
+  \label{fig:image-cases}
+\end{figure*}
+
+为检查结果是否依赖单次随机划分，补充种子 $42,43,44$ 的验证实验；每个种子内固定划分和特征库，仅改变分数汇总规则。hazelnut 的平均验证 AP 从 top-1 的 0.9978 升至 top-3 的 0.9992；zipper 从 top-1 的 0.9700 升至 top-5 的 0.9847。三个种子中两类的 AP 和 F1 均提高。图\ref{fig:image-stability}展示逐种子 AP。这支持多图块汇总的稳定性，但三次划分共享同一原数据集，并非外部独立验证。
+\begin{figure}[tbp]
+  \centering\includegraphics[width=\columnwidth]{figures/image_stability.png}
+  \caption{三个随机种子下的验证集 AP。}
+  \Description{两个类别在种子 42、43、44 下，多图块汇总的 AP 均高于 top-1。}
+  \label{fig:image-stability}
+\end{figure}

@@ -1,4 +1,14 @@
-# BUAA 数据挖掘 2026：拓展一
+# BUAA 数据挖掘 2026
+
+## 必做任务二、三
+
+- [任务二：图像异常检测](task2/README.md)（[报告 PDF](task2/report/task2-report.pdf)）
+- [任务三：时间序列预测](task3/README.md)（[报告 PDF](task3/report/task3-report.pdf)）
+- [共用环境、Notebook 与报告 LaTeX 源码](task2-3-shared/README.md)
+
+两项任务的初版、受控优化和补充验证分别保留；原始课程数据、预训练权重与拟合模型不纳入仓库。
+
+## 拓展任务一
 
 工业图像与六维甲状腺表格的统一异常检测：模态适配、正常参考近邻评分、独立正常校准与三折集成。两类数据没有样本配对。
 

@@ -1,0 +1,110 @@
+\section{任务三：时间序列预测}
+\label{sec:task3}
+
+\subsection{问题的形式化描述（3.0）}
+\label{sec:task3-problem}
+数据记录德国某气象站约半年的观测，每 10 分钟一个时刻，共 26,200 行、21 项数值指标。令 $\boldsymbol{x}_t\in\mathbb R^{21}$ 表示时刻 $t$ 的全部指标（包括当时可观测的 CO2），令 $y_{t+1}$ 为下一时刻 CO2 浓度。任务规定仅用过去两小时，即 12 个时刻的信息进行单步预测：
+\begin{equation}
+  \widehat y_{t+1}=f(\boldsymbol{x}_{t-11},\ldots,\boldsymbol{x}_t).
+  \label{eq:forecast-task}
+\end{equation}
+预测目标的单位为 ppm。因为 $y_t$ 在预测时可见，首先采用持续值基线 $\widehat y_{t+1}^{\rm pers}=y_t$，并让主要模型预测变化量 $\Delta y_{t+1}=y_{t+1}-y_t$，最后还原为 $y_t+\widehat{\Delta y}_{t+1}$。
+
+\subsection{预处理与训练／测试划分（3.1）}
+\label{sec:task3-preprocess}
+将原始值 \texttt{-9999} 视作缺失；对输入指标按时间前向填充，序列开头无先前有效值时使用训练段均值。按时间顺序以前 70\%（18,340 行）训练、接下来 15\%（3,930 行）验证、最后 15\%（3,930 行）测试，绝不随机打乱。特征均值 $\mu_j$ 和标准差 $\sigma_j$ 仅用训练段估计，标准化为
+\begin{equation}
+  \widetilde x_{t,j}=(x_{t,j}-\mu_j)/\max(\sigma_j,10^{-6}).
+  \label{eq:standardize}
+\end{equation}
+目标或紧邻目标之前的 CO2 缺失时剔除对应窗口，最终得到训练 18,293、验证 3,930、测试 3,930 个样本。窗口的最后一行早于预测目标一行；验证和测试窗口允许使用边界之前已经发生的观测作为历史输入，但不会将未来目标引入特征。
+
+\subsection{预测模型与设计思路（3.2）}
+\label{sec:task3-method}
+初版比较持续值、将 $12\times21$ 输入展开的岭回归、读取 12 步序列的 GRU，以及 LightGBM\cite{ke2017lightgbm}。后续优化保持训练、验证、测试划分不变，以 LightGBM 为主模型逐步增加特征。V0 为每个指标的窗口末值、12 步均值、标准差、首尾变化、极差，共 $5\times21=105$ 维；V1 再加入 $12\times21=252$ 个原始滞后值；V2 再加入最近 3 步和 6 步的均值、标准差、首尾变化，共 $2\times3\times21=126$ 维，总计 483 维；V3 仅将 V2 的训练损失从 L2 改为 L1。所有衍生特征都由式\eqref{eq:forecast-task}允许的 12 行构造。
+
+LightGBM 使用学习率 0.03、最多 1,000 轮、叶子数 15、最大深度 5、叶节点最少 30 个样本及 L2 正则系数 1，随机种子为 42。依据验证集早停 50 轮；候选按验证 MAE 最低、再按 RMSE 最低选取。表\ref{tab:weather-ablation}显示验证结果，V3 的 MAE 最低，最佳轮次 887。V2 与 V3 的验证 MAE 只差 0.0002 ppm，单凭这一折不足以宣称 L1 目标明显更优。
+
+\begin{table}[tbp]
+\caption{LightGBM 受控优化的验证集结果；V0--V3 的每一步改动见正文。}
+\label{tab:weather-ablation}
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+候选 & 特征数 & MAE & RMSE\\
+\midrule
+V0 统计特征 & 105 & 1.4668 & 2.7071\\
+V1 加原始滞后值 & 357 & 1.4518 & 2.6980\\
+V2 加短窗口特征 & 483 & 1.4434 & \textbf{2.6658}\\
+V3 改为 L1 损失 & 483 & \textbf{1.4432} & 2.7145\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{预测效果与误差分析（3.3）}
+\label{sec:task3-results}
+在原始 CO2 单位上评价平均绝对误差与均方根误差：
+\begin{equation}
+  \operatorname{MAE}=\frac1N\sum_{i=1}^{N}|y_i-\hat y_i|,
+  \quad
+  \operatorname{RMSE}=\sqrt{\frac1N\sum_{i=1}^{N}(y_i-\hat y_i)^2}.
+  \label{eq:forecast-metrics}
+\end{equation}
+表\ref{tab:weather-test}给出最终测试段的结果。V3 的 MAE 为 1.8394 ppm，比持续值基线低约 5.7\%，比初版 LightGBM 低约 2.1\%；RMSE 的改善较小。首次 GRU 的总体误差高于简单方法，说明在该短窗口与数据量下，增加模型复杂度并不能保证收益。图\ref{fig:weather-curve}显示 V3 对整体走势的跟随情况。
+
+\begin{table}[tbp]
+\caption{同一测试集上的 CO2 单步预测误差（ppm，越低越好）。}
+\label{tab:weather-test}
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+方法 & MAE & RMSE\\
+\midrule
+持续值基线 & 1.9507 & 3.5079\\
+岭回归（初版） & 1.9301 & 3.4002\\
+GRU（初版） & 2.1721 & 3.6280\\
+LightGBM（初版） & 1.8786 & 3.3827\\
+LightGBM V3 & \textbf{1.8394} & \textbf{3.3629}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[tbp]
+  \centering\includegraphics[width=\columnwidth]{figures/weather_forecast.png}
+  \caption{测试集连续 288 个时刻的真实 CO2 与单步预测。}
+  \Description{优化模型追随总体趋势，快速上升和下降处仍有偏差。}
+  \label{fig:weather-curve}
+\end{figure}
+
+为区分平稳时刻与突变时刻，按测试集中真实的 $|y_{t+1}-y_t|$ 分组，结果见表\ref{tab:weather-change}。V3 在变化 1--5 ppm 的中等波动时表现最好；变化超过 5 ppm 时，它略逊于初版 LightGBM；变化不超过 1 ppm 时持续值基线仍最好。按真实变化分组只用于事后分析，不是预测时可使用的输入。图\ref{fig:weather-errors}显示这一误差结构。
+\begin{table}[tbp]
+\caption{按真实十分钟 CO2 变化幅度分组的测试 MAE（ppm）。}
+\label{tab:weather-change}
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+变化幅度/样本数 & 持续值 & 初版GBM & V3\\
+\midrule
+$\leq1$/2,240 & \textbf{0.433} & 0.504 & 0.464\\
+$(1,5]$/1,269 & 2.357 & 2.255 & \textbf{2.151}\\
+$>5$/421 & 8.801 & \textbf{8.057} & 8.221\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[tbp]
+  \centering\includegraphics[width=\columnwidth]{figures/weather_errors.png}
+  \caption{不同真实变化幅度下的测试 MAE。}
+  \Description{优化模型在中等变化时表现最好，而大幅变化仍具有较大误差。}
+  \label{fig:weather-errors}
+\end{figure}
+
+进一步进行三折滚动时间验证：前两折分别以原始行 $10{,}000$、$14{,}000$ 为训练终点，以 $14{,}000$、$18{,}340$ 为验证终点；第三折为原划分（训练终点 $18{,}340$，验证终点 $22{,}270$）。每折重新从当折训练数据估计标准化参数。图\ref{fig:weather-rolling}表明 V3 在三折的验证 MAE 均略低于 V2，但在后两折的验证 RMSE 较高。L1 目标因而具有 MAE 与大误差控制之间的取舍；由于训练区间重叠，三折不能视为独立样本。
+\begin{figure}[tbp]
+  \centering\includegraphics[width=\columnwidth]{figures/weather_rolling.png}
+  \caption{V2 与 V3 在三折滚动时间验证中的 MAE、RMSE。}
+  \Description{V3 的 MAE 三折均较低，而 RMSE 在后两折较高。}
+  \label{fig:weather-rolling}
+\end{figure}
+
+本次测试段为 2020 年 6 月 3 日至 7 月 1 日。模型在 6 月 18 日 04:50 的突降点预测 503.5 ppm，实际为 465.2 ppm，误差约 38.3 ppm，体现了对突变预测的不足。实验结论仅反映此气象站与时间段；新的盲测时间段或站点仍是检验泛化能力所必需的。

@@ -1,0 +1,26 @@
+% !TeX program = pdflatex
+% 任务三独立报告；由课程模板排版。
+\documentclass[sigconf,nonacm,screen]{styles/acmart}
+\usepackage{styles/course-report}
+\title[任务三实验报告]{数据挖掘导论课程大作业：任务三时间序列预测实验报告}
+\author{吴本昭\quad 张栩涛\quad 朱胥锦}
+\affiliation{\institution{数据挖掘导论2026课程项目}\city{任务三}}
+\renewcommand{\shortauthors}{吴本昭、张栩涛、朱胥锦}
+\makeatletter\def\@ACM@checkaffil{}\makeatother
+\begin{document}
+\begin{abstract}
+本文使用德国气象站过去 12 个十分钟时刻的 21 项指标，预测下一时刻二氧化碳浓度。按时间顺序划分数据、使用训练段参数标准化并构造滑动窗口后，比较持续值、岭回归、GRU 与 LightGBM。加入原始滞后值和短窗口统计量，并将优化版 LightGBM 改为 L1 目标后，测试集 MAE 为 1.8394 ppm，低于持续值基线的 1.9507 ppm。三折滚动验证显示 L1 目标在 MAE 上略优，但后两折 RMSE 较高；十分钟内的突变仍难预测。首次测试结果曾参与错误分析，后续测试对照属于探索性比较。
+
+\noindent\textbf{关键词}\quad 时间序列预测；二氧化碳浓度；LightGBM；滚动验证
+\par\medskip
+{\normalfont\zihao{5}\noindent\textbf{Abstract}\quad
+We forecast next-step CO2 concentration from the preceding twelve ten-minute observations of 21 indicators. A LightGBM model with lag and short-window features achieves a test MAE of 1.8394 ppm versus 1.9507 ppm for persistence. Rolling validation reveals a small MAE gain but an RMSE trade-off for the L1 objective. Abrupt changes remain difficult to predict.
+\par\noindent\textbf{Key words}\quad time-series forecasting; CO2; LightGBM; rolling validation\par}
+\end{abstract}
+\maketitle
+\input{sections/task3}
+\section{结论}
+在该气象站的单步预测中，多尺度历史特征降低了总体 MAE。最终 LightGBM V3 的测试 MAE 为 1.8394 ppm，较持续值基线降低约 5.7\%。L1 目标在三折验证中均略降 MAE，但对大误差的控制存在取舍；新的盲测时段或站点仍是检验泛化能力所必需的。
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{bib/course-report-references}
+\end{document}

@@ -1,0 +1,27 @@
+% !TeX program = pdflatex
+% 任务二独立报告；由课程模板排版。
+\documentclass[sigconf,nonacm,screen]{styles/acmart}
+\usepackage{styles/course-report}
+\title[任务二实验报告]{数据挖掘导论课程大作业：任务二图像异常检测实验报告}
+\author{吴本昭\quad 张栩涛\quad 朱胥锦}
+\affiliation{\institution{数据挖掘导论2026课程项目}\city{任务二}}
+\renewcommand{\shortauthors}{吴本昭、张栩涛、朱胥锦}
+\makeatletter\def\@ACM@checkaffil{}\makeatother
+\begin{document}
+\begin{abstract}
+针对 hazelnut 和 zipper 两类工业图像，本文构建基于预训练 ResNet18 局部特征与正常样本记忆库的图像级异常检测器。用验证集选择局部异常分数的汇总方式及分类阈值后，hazelnut 的测试 F1 为 0.966，zipper 的测试 F1 从初版的 0.737 提升至 0.875。三个随机种子的补充验证支持多图块分数汇总的稳定性。首次测试结果曾用于错误分析，因此后续新旧测试对照属于探索性比较。
+
+\noindent\textbf{关键词}\quad 图像异常检测；ResNet18；特征记忆库；受控实验
+\par\medskip
+{\normalfont\zihao{5}\noindent\textbf{Abstract}\quad
+We build an image-level anomaly detector for hazelnut and zipper using pretrained ResNet18 patch features and a normal-patch memory bank. Validation-based score aggregation yields test F1 scores of 0.966 and 0.875, respectively. Three validation seeds support the stability of top-k aggregation. The later test comparison remains exploratory because initial test results informed error analysis.
+\par\noindent\textbf{Key words}\quad anomaly detection; patch memory bank; ResNet18\par}
+\end{abstract}
+\maketitle
+\input{sections/task2}
+\FloatBarrier
+\section{结论}
+局部特征记忆库能有效区分两类图像中的多数异常。多图块均值使 zipper 的测试误报从 9 张降至 3 张，漏检仍为 1 张；hazelnut 的测试 F1 保持 0.966。三次重新划分的验证结果支持该评分规则的稳定性，但数据类别和测试图像数量有限。进一步推广需要新的盲测图像与类别。
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{bib/course-report-references}
+\end{document}

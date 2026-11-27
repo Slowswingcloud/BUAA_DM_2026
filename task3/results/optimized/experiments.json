@@ -1,0 +1,69 @@
+{
+  "candidates": [
+    {
+      "variant": "stats",
+      "objective": "regression",
+      "feature_count": 105,
+      "best_iteration": 139,
+      "validation": {
+        "mae": 1.4667619343667495,
+        "rmse": 2.7070965930511544
+      }
+    },
+    {
+      "variant": "lags",
+      "objective": "regression",
+      "feature_count": 357,
+      "best_iteration": 76,
+      "validation": {
+        "mae": 1.4517749515899117,
+        "rmse": 2.6980440695570986
+      }
+    },
+    {
+      "variant": "multiscale",
+      "objective": "regression",
+      "feature_count": 483,
+      "best_iteration": 122,
+      "validation": {
+        "mae": 1.4433889342595139,
+        "rmse": 2.6658067257249427
+      }
+    },
+    {
+      "variant": "multiscale_l1",
+      "objective": "regression_l1",
+      "feature_count": 483,
+      "best_iteration": 887,
+      "validation": {
+        "mae": 1.4431686197318436,
+        "rmse": 2.71452960659785
+      }
+    }
+  ],
+  "selected": {
+    "variant": "multiscale_l1",
+    "objective": "regression_l1",
+    "feature_count": 483,
+    "best_iteration": 887,
+    "validation": {
+      "mae": 1.4431686197318436,
+      "rmse": 2.71452960659785
+    }
+  },
+  "counts": {
+    "train": 18293,
+    "val": 3930,
+    "test": 3930
+  },
+  "test": {
+    "lightgbm": {
+      "mae": 1.8393774091916872,
+      "rmse": 3.3629264800923244
+    },
+    "persistence": {
+      "mae": 1.950737714767456,
+      "rmse": 3.5079219341278076
+    }
+  }
+}

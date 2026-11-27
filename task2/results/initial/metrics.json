@@ -1,0 +1,38 @@
+{
+  "hazelnut": {
+    "test_count": 55,
+    "validation_count": 90,
+    "ranking": {
+      "auroc": 1.0,
+      "ap": 1.0
+    },
+    "classification": {
+      "threshold": 0.3244461417198181,
+      "precision": 1.0,
+      "recall": 0.9333333333333333,
+      "f1": 0.9655172413793104,
+      "tp": 14,
+      "fp": 0,
+      "fn": 1,
+      "tn": 40
+    }
+  },
+  "zipper": {
+    "test_count": 47,
+    "validation_count": 90,
+    "ranking": {
+      "auroc": 0.9479166666666666,
+      "ap": 0.905456487956488
+    },
+    "classification": {
+      "threshold": 0.12339800596237183,
+      "precision": 0.6086956521739131,
+      "recall": 0.9333333333333333,
+      "f1": 0.7368421052631579,
+      "tp": 14,
+      "fp": 9,
+      "fn": 1,
+      "tn": 23
+    }
+  }
+}
