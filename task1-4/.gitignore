@@ -1,0 +1,34 @@
+# Course data and source handout
+/Cluster/
+/thyroid/
+/作业说明_2026.pdf
+/tmp/
+
+# Generated experiment artifacts
+/artifacts/*
+!/artifacts/.gitkeep
+/reports/figures/task1/*
+!/reports/figures/task1/.gitkeep
+/reports/figures/task4/*
+!/reports/figures/task4/.gitkeep
+/reports/tables/*
+!/reports/tables/.gitkeep
+/models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

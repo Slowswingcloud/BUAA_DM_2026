@@ -1,5 +1,12 @@
 # BUAA 数据挖掘 2026
 
+## 必做任务一、四
+
+- [任务一 图像无监督聚类与任务四 无监督疾病判断](task1-4/README.md)
+- [实验报告](task1-4/reports/REPORT_TASKS_1_4.md) · [结果表](task1-4/docs/RESULTS.md)
+
+进入 `task1-4/` 后按该目录的 README 准备课程数据、安装依赖并运行实验。报告插图由实验脚本在本地生成。
+
 ## 必做任务二、三
 
 - [任务二：图像异常检测](task2/README.md)（[报告 PDF](task2/report/task2-report.pdf)）
