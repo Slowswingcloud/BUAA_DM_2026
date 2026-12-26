@@ -1,0 +1,13 @@
+{
+  "seed": 2026,
+  "image_dir": "Cluster/Cluster/dataset",
+  "label_file": "Cluster/Cluster/cluster_labels.json",
+  "n_clusters": 6,
+  "feature_extractor": "handcrafted",
+  "pca_variance": 0.95,
+  "pca_max_components": 128,
+  "kmeans_n_init": 50,
+  "artifacts_dir": "artifacts/task1",
+  "figures_dir": "report/figures",
+  "tables_dir": "results"
+}

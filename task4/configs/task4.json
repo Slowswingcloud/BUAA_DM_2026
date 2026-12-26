@@ -1,0 +1,13 @@
+{
+  "seed": 2026,
+  "train_file": "thyroid/thyroid/train-set.csv",
+  "test_file": "thyroid/thyroid/test-set.csv",
+  "label_column": "label",
+  "calibration_fraction": 0.2,
+  "scaler": "robust",
+  "primary_model": "isolation_forest",
+  "threshold_quantile": 0.95,
+  "artifacts_dir": "artifacts/task4",
+  "figures_dir": "report/figures",
+  "tables_dir": "results"
+}

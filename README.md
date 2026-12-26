@@ -2,10 +2,10 @@
 
 ## 必做任务一、四
 
-- [任务一 图像无监督聚类与任务四 无监督疾病判断](task1-4/README.md)
-- [实验报告](task1-4/reports/REPORT_TASKS_1_4.md) · [结果表](task1-4/docs/RESULTS.md)
+- [任务一：图像无监督聚类](task1/README.md)（[报告 PDF](task1/report/task1-report.pdf)）
+- [任务四：无监督疾病判断](task4/README.md)（[报告 PDF](task4/report/task4-report.pdf)）
 
-进入 `task1-4/` 后按该目录的 README 准备课程数据、安装依赖并运行实验。报告插图由实验脚本在本地生成。
+两题均附完整图表和指标明细，可在各自目录下按 README 独立运行。
 
 ## 必做任务二、三
 
