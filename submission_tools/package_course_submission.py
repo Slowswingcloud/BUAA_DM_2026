@@ -61,7 +61,7 @@ def pdf(path,story):
 
 def eligible_files():
     skipped={'.git','.venv','venv','__pycache__','.pytest_cache','cache','weights','artifacts','build','report-build','qa','clean_rebuild_fixture','deliverables'}
-    allowed={'.md','.py','.toml','.json','.jsonl','.csv','.npz','.png','.pdf','.tex','.bib','.txt','.ipynb','.fd','.sfd'}
+    allowed={'.md','.py','.toml','.json','.jsonl','.csv','.npz','.png','.pdf','.tex','.bib','.sty','.txt','.ipynb','.fd','.sfd'}
     raw={'weather.csv','Cluster.zip','thyroid.zip','Image_Anomaly_Detection.zip','FinanceQA.zip','course-report-template.zip'}
     for path in sorted(ROOT.rglob('*')):
         if not path.is_file():continue
