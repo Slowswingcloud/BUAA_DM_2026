@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "Pillow": "11.1.0"
+  },
+  "seed": 2026,
+  "normal_fit": 1471,
+  "normal_calibration": 368,
+  "test_count": 1933,
+  "threshold_quantile": 0.95,
+  "test_labels_used_for_fitting_or_threshold": false,
+  "primary": "isolation_forest",
+  "results_version": "verified-rerun-final",
+  "historical_table": "history_before_audit/task4_model_metrics.csv",
+  "predictions_sha256": "fb376eb167d7c64babef99952cee4f3460a357253c67c1e506b1dacb8fa302c0",
+  "metrics_sha256": "1974df5e0a31c0b2037b87fa134f42bfada03b56e4693498ec95a8617c681915"
+}

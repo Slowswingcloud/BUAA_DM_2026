@@ -2,6 +2,7 @@
 % 任务三独立报告；由课程模板排版。
 \documentclass[sigconf,nonacm,screen]{styles/acmart}
 \usepackage{styles/course-report}
+\usepackage{balance}
 \title[任务三实验报告]{数据挖掘导论课程大作业：任务三时间序列预测实验报告}
 \author{吴本昭\quad 张栩涛\quad 朱胥锦}
 \affiliation{\institution{数据挖掘导论2026课程项目}\city{任务三}}
@@ -20,7 +21,8 @@ We forecast next-step CO2 concentration from the preceding twelve ten-minute obs
 \maketitle
 \input{sections/task3}
 \section{结论}
-在该气象站的单步预测中，多尺度历史特征降低了总体 MAE。最终 LightGBM V3 的测试 MAE 为 1.8394 ppm，较持续值基线降低约 5.7\%。L1 目标在三折验证中均略降 MAE，但对大误差的控制存在取舍；新的盲测时段或站点仍是检验泛化能力所必需的。
+严格时间轴下的12步模型完成了本题的单步预测。V3测试MAE为1.8394 ppm，仍有突变误差；独立时段与站点验证留待后续工作。
+\balance
 \bibliographystyle{ACM-Reference-Format}
 \bibliography{bib/course-report-references}
 \end{document}

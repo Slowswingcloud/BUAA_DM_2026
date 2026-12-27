@@ -3,6 +3,9 @@ import argparse
 import csv
 import json
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from temporal_windows import regular_window_mask,timestamp_audit
 
 import numpy as np
 import torch
@@ -100,7 +103,7 @@ def main():
     scaled = (filled - mean) / std
     x, _, indices = make_windows(scaled, target, a.lookback)
     y = raw[indices, target]
-    valid = np.isfinite(y) & np.isfinite(raw[indices-1, target])
+    valid = np.isfinite(y) & np.isfinite(raw[indices-1, target]) & regular_window_mask(dates,indices,a.lookback)
     train = (indices < train_end) & valid
     val = (indices >= train_end) & (indices < val_end) & valid
     test = (indices >= val_end) & valid
@@ -109,6 +112,7 @@ def main():
     result = {"rows": len(raw), "features": len(columns), "lookback": a.lookback,
               "split": {"train_end": train_end, "val_end": val_end},
               "counts": {"train": int(train.sum()), "val": int(val.sum()), "test": int(test.sum())}}
+    result['timestamp_audit']=timestamp_audit(dates,indices,a.lookback)
     # Persistence: last known CO2.
     baseline = raw[indices[test]-1, target]
     result["persistence"] = metrics(y[test], baseline)

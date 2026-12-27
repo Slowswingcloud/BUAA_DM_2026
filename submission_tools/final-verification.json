@@ -1,0 +1,101 @@
+{
+  "ready_for_course_packaging": true,
+  "date": "2026-12-27",
+  "tests_passed": 51,
+  "test_groups": {
+    "task1_task4": 10,
+    "task2_task3": 17,
+    "extension1": 24
+  },
+  "test_scope": "Completed code/protocol suites; does not imply course grade.",
+  "weather_counts": {
+    "train": 18293,
+    "val": 3906,
+    "test": 3930
+  },
+  "excluded_irregular_validation_windows": 24,
+  "weather_recomputed_metrics": {
+    "lightgbm": {
+      "mae": 1.8393776468094714,
+      "rmse": 3.3629267325967573
+    },
+    "persistence": {
+      "mae": 1.950737913486005,
+      "rmse": 3.5079219688357104
+    }
+  },
+  "thyroid_recomputed_metrics": {
+    "isolation_forest": {
+      "roc_auc": 0.9803489407980748,
+      "average_precision": 0.812004895437909,
+      "precision": 0.3760330578512397,
+      "recall": 0.9680851063829787,
+      "f1": 0.5416666666666666,
+      "balanced_accuracy": 0.942987632038689,
+      "tn": 1688,
+      "fp": 151,
+      "fn": 3,
+      "tp": 91
+    },
+    "local_outlier_factor": {
+      "roc_auc": 0.9565906540326032,
+      "average_precision": 0.7386963926990651,
+      "precision": 0.31153846153846154,
+      "recall": 0.8617021276595744,
+      "f1": 0.4576271186440678,
+      "balanced_accuracy": 0.8821833096155404,
+      "tn": 1660,
+      "fp": 179,
+      "fn": 13,
+      "tp": 81
+    },
+    "one_class_svm": {
+      "roc_auc": 0.980152256661229,
+      "average_precision": 0.7973175719828657,
+      "precision": 0.3786008230452675,
+      "recall": 0.9787234042553191,
+      "f1": 0.5459940652818991,
+      "balanced_accuracy": 0.9483067809748591,
+      "tn": 1688,
+      "fp": 151,
+      "fn": 2,
+      "tp": 92
+    },
+    "robust_covariance": {
+      "roc_auc": 0.9750847477236704,
+      "average_precision": 0.7957224461401841,
+      "precision": 0.37083333333333335,
+      "recall": 0.9468085106382979,
+      "f1": 0.5329341317365269,
+      "balanced_accuracy": 0.9323493341663485,
+      "tn": 1688,
+      "fp": 151,
+      "fn": 5,
+      "tp": 89
+    }
+  },
+  "pdfs": {
+    "task1": {
+      "pages": 2,
+      "sha256": "4b96901dfe63ed61dda4915c875e95b2918a50e6dafcca83d2a059a3de7c06a2"
+    },
+    "task2": {
+      "pages": 3,
+      "sha256": "de9ccf854336e2bba89d64df4f68a8b0c79df749b812ebb75b2d5b678d33571c"
+    },
+    "task3": {
+      "pages": 2,
+      "sha256": "910b368cbc36e158b71a24ecf09610e8549a5a5af3f98c78bd0e0a14f9f5f2e1"
+    },
+    "task4": {
+      "pages": 2,
+      "sha256": "e86142c4ff98621bb435c7e9df33298e4d6411229eeb5efd045272aa8fbcf69a"
+    },
+    "extension1": {
+      "pages": 5,
+      "sha256": "8a8e768821730e7df8705196c09b092c3917e33068a6bfd01b5143414e9b5fe2"
+    }
+  },
+  "latex_build_warnings": 0,
+  "visual_review": "Rendered updated task3 and task4 PDFs; checked labels, tables, figures and page layout."
+}

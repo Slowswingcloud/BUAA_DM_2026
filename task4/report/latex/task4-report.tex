@@ -1,0 +1,83 @@
+% !TeX program = pdflatex
+\documentclass[sigconf,nonacm,screen]{styles/acmart}
+\usepackage{styles/course-report}
+\usepackage{balance}
+\graphicspath{{figures/}{../figures/}}
+\title[任务四实验报告]{数据挖掘导论课程大作业：任务四无监督疾病判断实验报告}
+\author{吴本昭\quad 张栩涛\quad 朱胥锦}
+\affiliation{\institution{数据挖掘导论2026课程项目}\city{任务四}}
+\renewcommand{\shortauthors}{吴本昭、张栩涛、朱胥锦}
+\makeatletter\def\@ACM@checkaffil{}\makeatother
+\begin{document}
+\begin{abstract}
+仅使用正常训练样本，比较孤立森林、单类支持向量机、稳健协方差与局部离群因子。预先指定的主模型孤立森林在1933条测试记录上的AUROC为0.9803，AP为0.8120；正常校准确定的固定阈值下检出94例异常中的91例，误报151例。本报告以2026年12月27日复核后的统一指标和图为准，并保存逐样本预测与依赖版本。
+
+\noindent\textbf{关键词}\quad 无监督异常检测；正常样本；孤立森林；独立校准
+\par\medskip
+{\normalfont\zihao{5}\noindent\textbf{Abstract}\quad
+Four normal-only detectors are compared on the six-dimensional thyroid task. The predeclared Isolation Forest achieves AUROC 0.9803 and AP 0.8120, detecting 91 of 94 anomalies with 151 false positives. Final tables, figures and sample-level predictions use one verified rerun version.\par}
+\end{abstract}
+\maketitle
+\section{问题的形式化描述（4.0）}
+训练集包含1839条正常记录，测试集包含1839条正常与94条异常记录；每条记录有6个脱敏连续特征。将疾病判断建模为单类学习：只从正常数据学习统计规律，计算异常分数$s(x)$，分数越大表示偏离正常模式越明显。阈值为$\tau$时，判断规则为
+\begin{equation}
+ \widehat y(x)=\mathbf 1\{s(x)>\tau\}.
+\end{equation}
+测试标签仅在模型、尺度和阈值固定后用于评价，不参与任何拟合或选择。脱敏特征没有已知医学名称或单位，结果解释为统计异常判断。
+\section{数据特点与方法选择（4.1）}
+训练和测试共3772条，数据完整且为数值型；异常占测试集约4.86\%，因此准确率不能单独反映异常检出能力。固定种子2026，将正常训练集随机拆为1471条拟合和368条校准。仅在拟合集估计中位数与四分位距：
+\begin{equation}
+ x'_{ij}=\frac{x_{ij}-\operatorname{median}(x_j)}{Q_{0.75}(x_j)-Q_{0.25}(x_j)}.
+\end{equation}
+变换后以相同参数处理正常校准与测试记录。
+
+主模型预先指定为Isolation Forest。随机选特征和切分值构建隔离树，稀疏异常通常具有较短隔离路径；不要求正常分布是单一高斯，因此适合作为低维连续数据的稳健基线。使用500棵树、\texttt{max\_samples=auto}、随机种子2026。
+
+对照模型为：稳健协方差，通过正常分布的稳健马氏距离评分；RBF单类SVM，设置$\nu=0.05$学习正常边界；LOF采用novelty模式和35个邻居，比较局部密度。各模型均取\texttt{decision\_function}的相反数，统一为异常越大分数越高。
+\section{训练与正常阈值校准（4.2）}
+所有缩放器与检测模型只拟合1471条正常记录。再对368条独立正常校准记录评分，以固定95\%分位数设定阈值：
+\begin{equation}
+ \tau=Q_{0.95}(\{s(x):x\in\mathcal X_{\mathrm{cal}}\}).
+\end{equation}
+没有使用异常比例或测试标签选择分位数。主孤立森林阈值约为0.01748。此阈值只表达校准分布的名义尾部位置，不保证测试正常样本误报恰为5\%。
+
+四种模型的最终表、ROC/PR图和逐样本预测采用同一复核版本。Python 3.13.5、NumPy 2.1.3、scikit-learn 1.6.1等精确依赖及数据划分记录已保存。稳健协方差旧表与复跑有小差异，因此统一为当前可验证结果；旧表独立归档，未根据测试结果修改其算法参数。主模型及另外两个对照的结果匹配原记录。不同数值库和硬件不承诺浮点逐位相同。
+\section{评价指标与实验结果（4.3）}
+AUROC评价异常分数排序，AP重视少数类精确率与召回率；Precision、Recall及F1评价固定阈值判断，Balanced Accuracy对正常与异常召回率等权。所有指标在1933条测试记录上计算，表中完整报告四个方法，不以测试最高分倒换主模型。
+
+孤立森林的AUROC和AP最高；单类SVM在固定正常阈值下F1略高。主模型正确识别1688条正常和91条异常，误报151条、漏报3条。召回率为96.81\%，精确率为37.60\%；正常误报率8.21\%，高于名义5\%。阈值迁移仍受有限样本和分布差异影响。
+\onecolumn
+\section*{结果图表与复现说明}
+\begin{center}
+\captionof{table}{统一复跑的测试指标，所有阈值仅由正常校准记录确定。}
+\small\begin{tabular}{lrrrrrr}
+
+\toprule
+模型 & AUROC & AP & Precision & Recall & F1 & Balanced Accuracy\\
+\midrule
+Isolation Forest & 0.9803 & 0.8120 & 0.3760 & 0.9681 & 0.5417 & 0.9430 \\
+One-Class SVM & 0.9802 & 0.7973 & 0.3786 & 0.9787 & 0.5460 & 0.9483 \\
+Robust Covariance & 0.9751 & 0.7957 & 0.3708 & 0.9468 & 0.5329 & 0.9323 \\
+LOF & 0.9566 & 0.7387 & 0.3115 & 0.8617 & 0.4576 & 0.8822 \\
+\bottomrule
+
+\end{tabular}
+\end{center}
+\begin{center}
+\includegraphics[width=.94\textwidth,height=55mm,keepaspectratio]{roc_pr_curves.png}
+\captionof{figure}{四种模型的ROC与精确率--召回率曲线。}
+\end{center}
+\noindent\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[width=\linewidth,height=38mm,keepaspectratio]{confusion_matrix.png}
+\captionof{figure}{主孤立森林的测试混淆矩阵。}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\centering
+\includegraphics[width=\linewidth,height=38mm,keepaspectratio]{score_distribution.png}
+\captionof{figure}{异常分数分布及固定校准阈值。}
+\end{minipage}
+\begin{center}
+\includegraphics[width=.66\textwidth,height=35mm,keepaspectratio]{threshold_sensitivity.png}
+\captionof{figure}{阈值敏感性仅作事后解释，未用于重选正式阈值。}
+\end{center}
+仅正常样本学习的主模型检出91/94异常，但高排序指标仍伴随误报。测试异常只有94条，结论限定于给定数据。源码、最终CSV、逐样本分数、图与精确依赖版本相互对应，可按任务四README复跑。当前表格采用统一复核版本，旧对照表独立归档。模型仅判断脱敏数值中的统计异常，不作临床诊断。
+\end{document}

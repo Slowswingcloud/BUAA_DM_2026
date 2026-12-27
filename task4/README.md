@@ -17,13 +17,16 @@
 
 ## 安装及复现
 
-在 `task4/` 目录中使用 PowerShell 执行以下命令。实验使用 Python 3.12 和 CPU，随机种子为 2026。单元测试使用合成数据。
+在 `task4/` 目录中使用 PowerShell 执行以下命令。最终复核使用 Python 3.13.5 和 CPU，随机种子为 2026。单元测试使用合成数据。
 
 ```powershell
 python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-reproducible.txt
 .\.venv\Scripts\python.exe -m pip install -e ".[dev]"
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m dm_task4.run --config configs\task4.json
 ```
 
 运行后更新 `report/figures/` 和 `results/`，拟合模型、逐样本异常分数和预测与运行摘要保存在 `artifacts/task4/`。
+
+最终数值以 [results/reproducibility.json](results/reproducibility.json)及[逐样本预测](results/test_predictions.csv)为准。2026-12-27已统一稳健协方差对照的CSV、图和报告，历史表单独保留；主孤立森林结论不变。

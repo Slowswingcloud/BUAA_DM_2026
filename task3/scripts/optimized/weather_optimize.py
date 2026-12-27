@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-from weather_core import fit_scaler, make_windows, metrics, read_csv, split_bounds, tabular_features
+from weather_core import fit_scaler, make_windows, metrics, read_csv, split_bounds, tabular_features, regular_window_mask, timestamp_audit
 
 
 def feature_set(windows, variant):
@@ -36,7 +36,7 @@ def prepare(path, lookback=12):
             else: filled[i, j] = last
     x, _, indices = make_windows((filled-mean)/std, target, lookback)
     y = raw[indices, target]
-    valid = np.isfinite(y) & np.isfinite(raw[indices-1, target])
+    valid = np.isfinite(y) & np.isfinite(raw[indices-1, target]) & regular_window_mask(dates,indices,lookback)
     masks = {"train": (indices < train_end) & valid,
              "val": (indices >= train_end) & (indices < val_end) & valid,
              "test": (indices >= val_end) & valid}
@@ -72,6 +72,7 @@ def main():
     _, selected, model, features = best
     result = {"candidates": candidates, "selected": selected,
               "counts": {k:int(v.sum()) for k,v in masks.items()}}
+    result['timestamp_audit']=timestamp_audit(dates,indices,12)
     if not a.skip_test:
         test = masks["test"]
         pred = previous[test] + model.predict(features[test], num_iteration=model.best_iteration_)

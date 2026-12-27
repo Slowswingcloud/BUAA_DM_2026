@@ -6,8 +6,8 @@
       "feature_count": 105,
       "best_iteration": 139,
       "validation": {
-        "mae": 1.4667619343667495,
-        "rmse": 2.7070965930511544
+        "mae": 1.4710085106457835,
+        "rmse": 2.713035510772201
       }
     },
     {
@@ -16,8 +16,8 @@
       "feature_count": 357,
       "best_iteration": 76,
       "validation": {
-        "mae": 1.4517749515899117,
-        "rmse": 2.6980440695570986
+        "mae": 1.456766605797335,
+        "rmse": 2.7041826521931758
       }
     },
     {
@@ -26,8 +26,8 @@
       "feature_count": 483,
       "best_iteration": 122,
       "validation": {
-        "mae": 1.4433889342595139,
-        "rmse": 2.6658067257249427
+        "mae": 1.4484539207348126,
+        "rmse": 2.671883068911254
       }
     },
     {
@@ -36,8 +36,8 @@
       "feature_count": 483,
       "best_iteration": 887,
       "validation": {
-        "mae": 1.4431686197318436,
-        "rmse": 2.71452960659785
+        "mae": 1.4481762121550354,
+        "rmse": 2.720910752300395
       }
     }
   ],
@@ -47,14 +47,60 @@
     "feature_count": 483,
     "best_iteration": 887,
     "validation": {
-      "mae": 1.4431686197318436,
-      "rmse": 2.71452960659785
+      "mae": 1.4481762121550354,
+      "rmse": 2.720910752300395
     }
   },
   "counts": {
     "train": 18293,
-    "val": 3930,
+    "val": 3906,
     "test": 3930
+  },
+  "timestamp_audit": {
+    "policy": "Require all12 edges from earliest input through target to be exactly600 seconds; keep original row-based split boundaries and exclude irregular windows.",
+    "lookback": 12,
+    "interval_seconds": 600,
+    "irregular_steps": [
+      {
+        "row_index": 19044,
+        "previous": "2020/5/12 6:00",
+        "current": "2020/5/12 6:00",
+        "gap_minutes": 0.0
+      },
+      {
+        "row_index": 21514,
+        "previous": "2020/5/29 9:30",
+        "current": "2020/5/29 11:10",
+        "gap_minutes": 100.0
+      }
+    ],
+    "excluded_window_indices": [
+      19044,
+      19045,
+      19046,
+      19047,
+      19048,
+      19049,
+      19050,
+      19051,
+      19052,
+      19053,
+      19054,
+      19055,
+      21514,
+      21515,
+      21516,
+      21517,
+      21518,
+      21519,
+      21520,
+      21521,
+      21522,
+      21523,
+      21524,
+      21525
+    ],
+    "excluded_window_count": 24
   },
   "test": {
     "lightgbm": {

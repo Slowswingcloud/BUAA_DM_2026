@@ -1,0 +1,46 @@
+{
+  "policy": "Require all12 edges from earliest input through target to be exactly600 seconds; keep original row-based split boundaries and exclude irregular windows.",
+  "lookback": 12,
+  "interval_seconds": 600,
+  "irregular_steps": [
+    {
+      "row_index": 19044,
+      "previous": "2020/5/12 6:00",
+      "current": "2020/5/12 6:00",
+      "gap_minutes": 0.0
+    },
+    {
+      "row_index": 21514,
+      "previous": "2020/5/29 9:30",
+      "current": "2020/5/29 11:10",
+      "gap_minutes": 100.0
+    }
+  ],
+  "excluded_window_indices": [
+    19044,
+    19045,
+    19046,
+    19047,
+    19048,
+    19049,
+    19050,
+    19051,
+    19052,
+    19053,
+    19054,
+    19055,
+    21514,
+    21515,
+    21516,
+    21517,
+    21518,
+    21519,
+    21520,
+    21521,
+    21522,
+    21523,
+    21524,
+    21525
+  ],
+  "excluded_window_count": 24
+}

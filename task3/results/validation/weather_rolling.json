@@ -71,12 +71,12 @@
       "train_end": 18340,
       "val_end": 22270,
       "train_count": 18293,
-      "val_count": 3930,
+      "val_count": 3906,
       "variant": "multiscale",
       "best_iteration": 122,
       "validation": {
-        "mae": 1.4433889342595139,
-        "rmse": 2.6658067257249427
+        "mae": 1.4484539207348126,
+        "rmse": 2.671883068911254
       }
     },
     {
@@ -84,12 +84,12 @@
       "train_end": 18340,
       "val_end": 22270,
       "train_count": 18293,
-      "val_count": 3930,
+      "val_count": 3906,
       "variant": "multiscale_l1",
       "best_iteration": 887,
       "validation": {
-        "mae": 1.4431686197318436,
-        "rmse": 2.71452960659785
+        "mae": 1.4481762121550354,
+        "rmse": 2.720910752300395
       }
     }
   ],

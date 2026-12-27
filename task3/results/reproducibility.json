@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-27",
+  "python": "3.10.18",
+  "packages": {
+    "numpy": "2.1.2",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "torch": "2.7.1+cu118",
+    "torchvision": "0.22.1+cu118",
+    "lightgbm": "4.6.0"
+  },
+  "seed": 42,
+  "time_grid_policy": "Require all12 edges from earliest input through target to be exactly600 seconds; keep original row-based split boundaries and exclude irregular windows.",
+  "counts": {
+    "train": 18293,
+    "val": 3906,
+    "test": 3930
+  },
+  "selection": "minimum chronological validation MAE, RMSE tie-break; test does not select candidates",
+  "selected": {
+    "variant": "multiscale_l1",
+    "objective": "regression_l1",
+    "feature_count": 483,
+    "best_iteration": 887,
+    "validation": {
+      "mae": 1.4481762121550354,
+      "rmse": 2.720910752300395
+    }
+  },
+  "test_metrics": {
+    "lightgbm": {
+      "mae": 1.8393774091916872,
+      "rmse": 3.3629264800923244
+    },
+    "persistence": {
+      "mae": 1.950737714767456,
+      "rmse": 3.5079219341278076
+    }
+  },
+  "prediction_sha256": "63101408094ab36b6f9370255bead20aca3c7235f8bcfc923e7216655ab7cf60",
+  "history": "results/history_before_time_grid",
+  "initial_gru_retrained": true,
+  "rolling_validation_retrained": true
+}

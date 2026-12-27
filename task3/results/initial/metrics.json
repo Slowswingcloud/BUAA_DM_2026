@@ -8,16 +8,62 @@
   },
   "counts": {
     "train": 18293,
-    "val": 3930,
+    "val": 3906,
     "test": 3930
+  },
+  "timestamp_audit": {
+    "policy": "Require all12 edges from earliest input through target to be exactly600 seconds; keep original row-based split boundaries and exclude irregular windows.",
+    "lookback": 12,
+    "interval_seconds": 600,
+    "irregular_steps": [
+      {
+        "row_index": 19044,
+        "previous": "2020/5/12 6:00",
+        "current": "2020/5/12 6:00",
+        "gap_minutes": 0.0
+      },
+      {
+        "row_index": 21514,
+        "previous": "2020/5/29 9:30",
+        "current": "2020/5/29 11:10",
+        "gap_minutes": 100.0
+      }
+    ],
+    "excluded_window_indices": [
+      19044,
+      19045,
+      19046,
+      19047,
+      19048,
+      19049,
+      19050,
+      19051,
+      19052,
+      19053,
+      19054,
+      19055,
+      21514,
+      21515,
+      21516,
+      21517,
+      21518,
+      21519,
+      21520,
+      21521,
+      21522,
+      21523,
+      21524,
+      21525
+    ],
+    "excluded_window_count": 24
   },
   "persistence": {
     "mae": 1.950737714767456,
     "rmse": 3.5079219341278076
   },
   "ridge": {
-    "mae": 1.9300802064036156,
-    "rmse": 3.400191146197921,
+    "mae": 1.930080206407111,
+    "rmse": 3.4001911461992496,
     "alpha": 1.0
   },
   "lightgbm": {
@@ -26,7 +72,7 @@
     "best_iteration": 139
   },
   "gru": {
-    "mae": 2.1720786094665527,
-    "rmse": 3.6279702186584473
+    "mae": 2.1719768047332764,
+    "rmse": 3.6278750896453857
   }
 }

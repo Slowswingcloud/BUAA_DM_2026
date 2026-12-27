@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "group": "<=1 ppm",
+      "count": 2240,
+      "persistence": 0.43325892857142806,
+      "lightgbm": 0.5042902486327874,
+      "selected_lightgbm": 0.46373532488796576
+    },
+    {
+      "group": "1-5 ppm",
+      "count": 1269,
+      "persistence": 2.356737588652483,
+      "lightgbm": 2.254872952456307,
+      "selected_lightgbm": 2.1504689171090563
+    },
+    {
+      "group": ">5 ppm",
+      "count": 421,
+      "persistence": 8.800950118764845,
+      "lightgbm": 8.05705436495567,
+      "selected_lightgbm": 8.221002300239398
+    }
+  ],
+  "largest_error": {
+    "date": "2020/6/18 4:50",
+    "actual": 465.2,
+    "predicted": 503.5281571272352,
+    "absolute_error": 38.328157127235215
+  },
+  "source": "Published final prediction CSVs; grouped by observed change after evaluation, never used as model input."
+}

@@ -36,7 +36,7 @@ class OptimizationTests(unittest.TestCase):
         _, x, y, previous, indices, masks = prepare(data)
         self.assertEqual(x.shape[1:], (12, 21))
         self.assertEqual((int(masks["train"].sum()), int(masks["val"].sum()), int(masks["test"].sum())),
-                         (18293, 3930, 3930))
+                         (18293, 3906, 3930))
         self.assertFalse((masks["train"] & masks["test"]).any())
 
     def test_rolling_fold_cuts_off_future_rows(self):

@@ -5,14 +5,14 @@ from pathlib import Path
 
 import numpy as np
 
-from weather_core import fit_scaler, make_windows, metrics, read_csv
+from weather_core import fit_scaler, make_windows, metrics, read_csv,regular_window_mask
 from weather_optimize import feature_set
 
 
 FOLDS = [(10000, 14000), (14000, 18340), (18340, 22270)]
 
 
-def prepare_fold(raw, target, train_end, val_end, lookback=12):
+def prepare_fold(raw, target, train_end, val_end, lookback=12,dates=None):
     subset = raw[:val_end].copy()
     mean, std = fit_scaler(subset[:train_end])
     for j in range(subset.shape[1]):
@@ -24,6 +24,7 @@ def prepare_fold(raw, target, train_end, val_end, lookback=12):
     y = raw[indices, target]
     previous = raw[indices-1, target]
     valid = np.isfinite(y) & np.isfinite(previous)
+    if dates is not None:valid &= regular_window_mask(dates[:val_end],indices,lookback)
     return x, y, previous, (indices < train_end) & valid, (indices >= train_end) & valid
 
 
@@ -31,10 +32,10 @@ def main():
     p = argparse.ArgumentParser(); p.add_argument("--data", required=True); p.add_argument("--out", required=True)
     a = p.parse_args(); out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     import lightgbm as lgb
-    _, columns, raw = read_csv(a.data); target = columns.index("CO2 (ppm)")
+    dates, columns, raw = read_csv(a.data); target = columns.index("CO2 (ppm)")
     records = []
     for fold, (train_end, val_end) in enumerate(FOLDS, 1):
-        x, y, previous, train, val = prepare_fold(raw, target, train_end, val_end)
+        x, y, previous, train, val = prepare_fold(raw, target, train_end, val_end,dates=dates)
         delta = y - previous
         for variant in ("multiscale", "multiscale_l1"):
             features = feature_set(x, variant).astype(np.float32)
