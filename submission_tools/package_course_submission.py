@@ -115,7 +115,7 @@ def main():
     story.append(Paragraph('贡献比例说明',s['heading']))
     story.append(Paragraph('三人贡献比例由团队明确确认为1:1:1。每人精确贡献为1/3，合计100%；表中33.33%为四舍五入显示值，不能将显示舍入误差理解为贡献未分配。',s['body']))
     story.append(Paragraph('职责与验收',s['heading']))
-    story.append(Paragraph('张栩涛负责图像聚类和正常样本疾病判断的实现、结果与报告；朱胥锦负责工业图像异常检测和CO₂预测的实现、优化与报告；吴本昭负责跨模态异常检测拓展、对照实验及说明。各任务代码、结果与分题报告均纳入总报告和源码交付。',s['body']))
+    story.append(Paragraph('张栩涛负责图像聚类和正常样本疾病判断的实现、结果与报告；朱胥锦负责工业图像异常检测和CO2预测的实现、优化与报告；吴本昭负责跨模态异常检测拓展、对照实验及说明。各任务代码、结果与分题报告均纳入总报告和源码交付。',s['body']))
     story.append(Paragraph('本表依据团队此次提供的姓名、学号、负责范围及等额贡献确认生成，覆盖整份课程作业。',s['small']))
     pdf(division,story);assert len(PdfReader(division).pages)==1
     team_lines='\n'.join(f'- {t["name"]}，{t["student_id"]}：{t["responsibility"]}；贡献1/3（约33.33%）。' for t in team)
